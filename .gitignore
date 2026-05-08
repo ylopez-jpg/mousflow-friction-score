@@ -1,0 +1,11 @@
+node_modules/
+.env
+service-account.json
+*.log
+.DS_Store
+.claude/
+.playwright-mcp/
+last_sessions.json
+mouseflow_sessions_raw.json
+gemini_results.json
+report_rows.json

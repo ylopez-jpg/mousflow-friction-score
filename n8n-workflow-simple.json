@@ -1,0 +1,73 @@
+{
+  "name": "Mouseflow Pipeline Diario - Simple",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "value": 9
+            }
+          ]
+        }
+      },
+      "id": "trigger-1",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [250, 300],
+      "webhookId": "schedule"
+    },
+    {
+      "parameters": {
+        "command": "cd C:\\Users\\DianaCruzRosales\\Desktop\\Proyectos\\mouseflow-friction-score && npm run pipeline",
+        "cwd": "C:\\Users\\DianaCruzRosales\\Desktop\\Proyectos\\mouseflow-friction-score"
+      },
+      "id": "exec-1",
+      "name": "Ejecutar Pipeline",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const exitCode = $input.first().json.exitCode || 1;\nconst stdout = $input.first().json.stdout || '';\nconst stderr = $input.first().json.stderr || '';\nconst success = exitCode === 0;\n\nreturn [{\n  json: {\n    success,\n    exitCode,\n    summary: success ? 'Pipeline completado' : 'Pipeline falló',\n    output: stdout.substring(0, 500),\n    error: stderr.substring(0, 500),\n    timestamp: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "code-1",
+      "name": "Procesar Resultado",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [650, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Ejecutar Pipeline",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ejecutar Pipeline": {
+      "main": [
+        [
+          {
+            "node": "Procesar Resultado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Mexico_City"
+  },
+  "tags": ["mouseflow", "pipeline", "daily"]
+}

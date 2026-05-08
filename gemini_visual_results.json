@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-05-07T19:11:59.978Z",
+  "model": "gemini-2.5-flash",
+  "totalCaptures": 11,
+  "processed": 3,
+  "errors": 0,
+  "results": [
+    {
+      "sessionId": "0ed1a3bcd9d872d43693d15ae8303c85",
+      "geminiOutput": {
+        "sessionId": "0ed1a3bcd9d872d43693d15ae8303c85",
+        "producto": "Mascotas",
+        "plataforma": "Movil",
+        "so": "Android",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "Dead click",
+        "detalles": "Usuario hizo clic en un CTA para ver paquetes, lo que resultó en 'dead click' y fricción en la página de selección posterior.",
+        "visualSummary": "Los botones '¡LO QUIERO!' en la captura aparentan ser funcionales, pero el 'dead click' en la siguiente página frustra la progresión del usuario.",
+        "confidence": "alta",
+        "evidence": [
+          "La URL de la sesión (https://seguromascotas.woowtodobien.com/gnp) y el contenido visual se refieren a un seguro para mascotas.",
+          "El dispositivo 'Phone' y el 'Viewport' de 390x844 confirman que es una plataforma 'Movil'.",
+          "La etapa 'Antes de registro' se infiere de la página de aterrizaje de producto que muestra paquetes y CTAs para avanzar.",
+          "El tag 'dead-click' y el evento 'dead-click' en 'https://mascotas.woowtodobien.com/paquetes' (una URL esperada tras clicar un CTA en esta página) son la principal evidencia de fricción.",
+          "El 'FrictionScore: 1' y el evento 'page-friction' refuerzan la existencia de un problema.",
+          "Los botones '¡LO QUIERO!' visibles en la captura son los puntos de entrada visuales hacia la página donde ocurrió el 'dead click'."
+        ]
+      },
+      "rawText": "```json\n{\n  \"sessionId\": \"0ed1a3bcd9d872d43693d15ae8303c85\",\n  \"producto\": \"Mascotas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario hizo clic en un CTA para ver paquetes, lo que resultó en 'dead click' y fricción en la página de selección posterior.\",\n  \"visualSummary\": \"Los botones '¡LO QUIERO!' en la captura aparentan ser funcionales, pero el 'dead click' en la siguiente página frustra la progresión del usuario.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"La URL de la sesión (https://seguromascotas.woowtodobien.com/gnp) y el contenido visual se refieren a un seguro para mascotas.\",\n    \"El dispositivo 'Phone' y el 'Viewport' de 390x844 confirman que es una plataforma 'Movil'.\",\n    \"La etapa 'Antes de registro' se infiere de la página de aterrizaje de producto que muestra paquetes y CTAs para avanzar.\",\n    \"El tag 'dead-click' y el evento 'dead-click' en 'https://mascotas.woowtodobien.com/paquetes' (una URL esperada tras clicar un CTA en esta página) son la principal evidencia de fricción.\",\n    \"El 'FrictionScore: 1' y el evento 'page-friction' refuerzan la existencia de un problema.\",\n    \"Los botones '¡LO QUIERO!' visibles en la captura son los puntos de entrada visuales hacia la página donde ocurrió el 'dead click'.\"\n  ]\n}\n```",
+      "screenshot": "capturas\\0ed1a3bcd9d872d43693d15ae8303c85_seguromascotas_woowtodobien_com_gnp.png",
+      "processedAt": "2026-05-07T19:11:32.061Z"
+    },
+    {
+      "sessionId": "eaee412f69e67af3b86ea1ad8f7d481d",
+      "geminiOutput": {
+        "sessionId": "eaee412f69e67af3b86ea1ad8f7d481d",
+        "producto": "Moto",
+        "plataforma": "Movil",
+        "so": "Android",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "Error visual",
+        "detalles": "Los botones de acción 'REGISTRARME' y 'YA TENGO CUENTA' están visualmente cortados, lo que coincide con los 'dead-clicks' en la sesión.",
+        "visualSummary": "Los botones principales 'REGISTRARME' y 'YA TENGO CUENTA' aparecen truncados en el borde derecho de la pantalla, impidiendo la lectura completa de su texto en el viewport móvil.",
+        "confidence": "alta",
+        "evidence": [
+          "Captura de pantalla: Botones 'REGISTRARME' y 'YA TENGO CUENTA' visiblemente cortados en el lado derecho.",
+          "Metadata: 'dead-click' (x2) y 'form-interact' (x3) en la misma URL, sugiriendo problemas de interacción con elementos de formulario/botones.",
+          "Metadata: Dispositivo 'Phone' y Viewport '390x844' confirman el entorno móvil donde ocurre el recorte.",
+          "URL: 'https://woowautos.com.mx/?vehiculo=MOT&tipo=particular' para el contexto del producto."
+        ]
+      },
+      "rawText": "```json\n{\n  \"sessionId\": \"eaee412f69e67af3b86ea1ad8f7d481d\",\n  \"producto\": \"Moto\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Error visual\",\n  \"detalles\": \"Los botones de acción 'REGISTRARME' y 'YA TENGO CUENTA' están visualmente cortados, lo que coincide con los 'dead-clicks' en la sesión.\",\n  \"visualSummary\": \"Los botones principales 'REGISTRARME' y 'YA TENGO CUENTA' aparecen truncados en el borde derecho de la pantalla, impidiendo la lectura completa de su texto en el viewport móvil.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Captura de pantalla: Botones 'REGISTRARME' y 'YA TENGO CUENTA' visiblemente cortados en el lado derecho.\",\n    \"Metadata: 'dead-click' (x2) y 'form-interact' (x3) en la misma URL, sugiriendo problemas de interacción con elementos de formulario/botones.\",\n    \"Metadata: Dispositivo 'Phone' y Viewport '390x844' confirman el entorno móvil donde ocurre el recorte.\",\n    \"URL: 'https://woowautos.com.mx/?vehiculo=MOT&tipo=particular' para el contexto del producto.\"\n  ]\n}\n```",
+      "screenshot": "capturas\\eaee412f69e67af3b86ea1ad8f7d481d_woowautos_com_mx_.png",
+      "processedAt": "2026-05-07T19:11:42.293Z"
+    },
+    {
+      "sessionId": "e8ee8a16fbde9c1b9d2c7d3a42d029a7",
+      "geminiOutput": {
+        "sessionId": "e8ee8a16fbde9c1b9d2c7d3a42d029a7",
+        "producto": "Autos",
+        "plataforma": "Desktop",
+        "so": "Windows",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "Dead click",
+        "detalles": "Usuario experimentó un dead click y abandono. El menú 'PRODUCTOS' abierto se superpone a elementos clave.",
+        "visualSummary": "El menú desplegable 'PRODUCTOS' está abierto y superpone al botón 'COTIZAR AHORA' y parte del título principal 'Asegura tu auto a tu manera' en la cabecera, obstruyendo la visibilidad y funcionalidad.",
+        "confidence": "alta",
+        "evidence": [
+          "Menú desplegable 'PRODUCTOS' visible en la captura de pantalla, superpuesto sobre el CTA 'COTIZAR AHORA' y el texto principal.",
+          "Tag de Mouseflow: 'dead-click'.",
+          "Evento de fricción de Mouseflow: 'mouse-out'.",
+          "FrictionScore: 1."
+        ]
+      },
+      "rawText": "```json\n{\n  \"sessionId\": \"e8ee8a16fbde9c1b9d2c7d3a42d029a7\",\n  \"producto\": \"Autos\",\n  \"plataforma\": \"Desktop\",\n  \"so\": \"Windows\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario experimentó un dead click y abandono. El menú 'PRODUCTOS' abierto se superpone a elementos clave.\",\n  \"visualSummary\": \"El menú desplegable 'PRODUCTOS' está abierto y superpone al botón 'COTIZAR AHORA' y parte del título principal 'Asegura tu auto a tu manera' en la cabecera, obstruyendo la visibilidad y funcionalidad.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Menú desplegable 'PRODUCTOS' visible en la captura de pantalla, superpuesto sobre el CTA 'COTIZAR AHORA' y el texto principal.\",\n    \"Tag de Mouseflow: 'dead-click'.\",\n    \"Evento de fricción de Mouseflow: 'mouse-out'.\",\n    \"FrictionScore: 1.\"\n  ]\n}\n```",
+      "screenshot": "capturas\\e8ee8a16fbde9c1b9d2c7d3a42d029a7_seguroauto_woowtodobien_com_.png",
+      "processedAt": "2026-05-07T19:11:59.978Z"
+    }
+  ],
+  "errorLog": []
+}

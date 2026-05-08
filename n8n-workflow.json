@@ -1,0 +1,132 @@
+{
+  "name": "Mouseflow Pipeline Diario",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "value": 9
+            }
+          ]
+        }
+      },
+      "id": "trigger-1",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [250, 300],
+      "webhookId": "schedule"
+    },
+    {
+      "parameters": {
+        "command": "cd C:\\Users\\DianaCruzRosales\\Desktop\\Proyectos\\mouseflow-friction-score && npm run pipeline",
+        "cwd": "C:\\Users\\DianaCruzRosales\\Desktop\\Proyectos\\mouseflow-friction-score"
+      },
+      "id": "exec-1",
+      "name": "Ejecutar Pipeline",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "cond-1",
+              "leftValue": "={{ $json.exitCode }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "equals"
+              }
+            }
+          ]
+        }
+      },
+      "id": "if-1",
+      "name": "¿Exitoso?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [650, 300]
+    },
+    {
+      "parameters": {
+        "subject": "✅ Mouseflow Pipeline - Reporte generado",
+        "message": "={{ $json.stdout }}",
+        "toEmail": "{{ $env.EMAIL_NOTIFICATION || 'ylopez@tiprotec.com' }}"
+      },
+      "id": "email-ok",
+      "name": "Email Éxito",
+      "type": "n8n-nodes-base.sendEmail",
+      "typeVersion": 1,
+      "position": [850, 200]
+    },
+    {
+      "parameters": {
+        "subject": "❌ Mouseflow Pipeline - Error",
+        "message": "={{ $json.stderr }}",
+        "toEmail": "{{ $env.EMAIL_NOTIFICATION || 'ylopez@tiprotec.com' }}"
+      },
+      "id": "email-fail",
+      "name": "Email Error",
+      "type": "n8n-nodes-base.sendEmail",
+      "typeVersion": 1,
+      "position": [850, 400]
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Ejecutar Pipeline",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ejecutar Pipeline": {
+      "main": [
+        [
+          {
+            "node": "¿Exitoso?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Exitoso?": {
+      "main": [
+        [
+          {
+            "node": "Email Éxito",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Email Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Mexico_City"
+  },
+  "tags": ["mouseflow", "pipeline", "daily"]
+}

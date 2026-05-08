@@ -1,0 +1,144 @@
+import { readFileSync, writeFileSync } from 'fs';
+
+// --- 1. Leer el archivo fuente ---
+const SOURCE_FILE = 'mouseflow_sessions_raw.json';
+const OUTPUT_FILE = 'last_sessions.json';
+
+let rawInput;
+try {
+  rawInput = JSON.parse(readFileSync(SOURCE_FILE, 'utf8'));
+} catch (err) {
+  if (err.code === 'ENOENT') {
+    console.error(`Error: no existe el archivo ${SOURCE_FILE}. Ejecuta primero: node mouseflow.js`);
+  } else if (err instanceof SyntaxError) {
+    console.error(`Error: ${SOURCE_FILE} no es un JSON válido.`);
+  } else {
+    console.error('Error al leer el archivo:', err.message);
+  }
+  process.exit(1);
+}
+
+// --- 2. Extraer sesiones de cualquier formato ---
+function extractSessions(input) {
+  if (!input) return [];
+
+  if (Array.isArray(input)) {
+    return input;
+  }
+
+  // Soportar wrappers: sessions, data, recordings
+  const wrappers = ['sessions', 'data', 'recordings'];
+  for (const key of wrappers) {
+    if (Array.isArray(input[key])) {
+      return input[key];
+    }
+  }
+
+  return [];
+}
+
+const sessions = extractSessions(rawInput);
+
+if (sessions.length === 0) {
+  console.error('Error: no se detectaron sesiones en el archivo fuente.');
+  process.exit(1);
+}
+
+// --- 3. Criterios de alta fricción ---
+const HIGH_FRICTION_LABELS = ['Very Unhappy', 'Unhappy'];
+const HIGH_FRICTION_TAGS = ['Very Unhappy', 'Unhappy', 'friction', 'rage', 'dead'];
+const HIGH_FRICTION_EVENTS = ['dead click', 'rage click', 'error', 'friction', 'mouse out', 'abandon', 'back', 'scroll'];
+
+function hasHighFriction(session) {
+  const label = session?.frictionLabel || '';
+  const score = Number(session?.frictionScore ?? 0);
+  const tags = session?.tags || [];
+  const events = session?.frictionEvents || [];
+
+  // Criterio 1: frictionLabel contiene Very Unhappy o Unhappy
+  if (HIGH_FRICTION_LABELS.some(l => label.toLowerCase().includes(l.toLowerCase()))) {
+    return true;
+  }
+
+  // Criterio 2: frictionScore >= 4
+  if (!Number.isNaN(score) && score >= 4) {
+    return true;
+  }
+
+  // Criterio 3: tags contiene palabras clave
+  if (Array.isArray(tags) && tags.some(tag =>
+    HIGH_FRICTION_TAGS.some(keyword =>
+      String(tag).toLowerCase().includes(keyword.toLowerCase())
+    )
+  )) {
+    return true;
+  }
+
+  // Criterio 4: frictionEvents contiene palabras clave
+  if (Array.isArray(events) && events.some(event => {
+    const eventType = typeof event === 'string' ? event : (event?.type || '');
+    return HIGH_FRICTION_EVENTS.some(keyword =>
+      String(eventType).toLowerCase().includes(keyword.toLowerCase())
+    );
+  })) {
+    return true;
+  }
+
+  return false;
+}
+
+// --- 4. Normalizar sesión filtrada ---
+function normalizeFilteredSession(session) {
+  return {
+    sessionId:       session?.sessionId        || session?.id        || null,
+    recordingUrl:    session?.recordingUrl     || session?.playbackUrl  || null,
+    date:            session?.date             || null,
+    frictionScore:   session?.frictionScore    ?? 0,
+    frictionLabel:   session?.frictionLabel    || 'unknown',
+    frictionEvents:  session?.frictionEvents   || [],
+    device:          session?.device           || null,
+    os:              session?.os               || null,
+    browser:         session?.browser          || null,
+    pagesCount:      session?.pagesCount       ?? 0,
+    visitedUrls:     session?.visitedUrls      || [],
+    duration:        session?.duration         ?? 0,
+    tags:            session?.tags             || [],
+    mediaUrl:        session?.mediaUrl         || session?.recordingUrl || null,
+    hasMedia:        Boolean(session?.hasMedia  || session?.recordingUrl),
+    raw:             session?.raw              || session
+  };
+}
+
+// --- 5. Filtrar ---
+const filtered = sessions.filter(hasHighFriction).map(normalizeFilteredSession);
+
+// --- 6. Guardar resultado ---
+const output = {
+  generatedAt: new Date().toISOString(),
+  sourceFile: SOURCE_FILE,
+  totalRead: sessions.length,
+  highFrictionCount: filtered.length,
+  sessions: filtered
+};
+
+writeFileSync(OUTPUT_FILE, JSON.stringify(output, null, 2));
+
+// --- 7. Imprimir resumen ---
+console.log('========================================');
+console.log('Mouseflow UX Analyzer - Paso 7');
+console.log('Filtrado de sesiones con alta fricción');
+console.log('========================================\n');
+console.log('Sesiones totales leídas:', sessions.length);
+console.log('Sesiones con fricción alta:', filtered.length);
+console.log('Porcentaje de fricción:', sessions.length > 0
+  ? ((filtered.length / sessions.length) * 100).toFixed(2) + '%'
+  : 'N/A'
+);
+
+if (filtered.length === 0) {
+  console.log('\nNo se encontraron sesiones con fricción alta para este período.');
+} else {
+  console.log('\nPrimeros 3 resultados filtrados:');
+  console.log(JSON.stringify(filtered.slice(0, 3), null, 2));
+  console.log(`\nGuardado en: ${OUTPUT_FILE}`);
+}

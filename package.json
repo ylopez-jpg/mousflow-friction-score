@@ -1,0 +1,28 @@
+{
+  "name": "mouseflow-friction-score",
+  "version": "1.0.0",
+  "description": "Mouseflow UX Analyzer - Paso 2: Normalización de metadata de sesiones",
+  "type": "module",
+  "scripts": {
+    "test:mouseflow": "node mouseflow.js",
+    "check:env": "node check-env.js",
+    "filter:friction": "node filter-friction.js",
+    "build:report": "node build-report.js",
+    "analyze:gemini": "node gemini.js",
+    "export:sheets": "node google-sheets.js",
+    "extract:frames": "python extract_midpoint_frames.py recordings frames_extraidos",
+    "capture:screenshots": "node capture-screenshots.js",
+    "analyze:gemini:visual": "node gemini-visual.js",
+    "build:report:visual": "node build-report-visual.js",
+    "export:sheets:visual": "node google-sheets.js report_rows_enriched.json",
+    "pipeline": "node run-pipeline.js",
+    "pipeline:fast": "node run-pipeline.js --fast"
+  },
+  "dependencies": {
+    "@google/genai": "^1.51.0",
+    "dotenv": "^16.0.0",
+    "googleapis": "^171.4.0",
+    "playwright": "^1.59.1",
+    "xlsx": "^0.18.5"
+  }
+}
