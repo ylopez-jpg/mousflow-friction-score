@@ -12,17 +12,27 @@
     "export:sheets": "node google-sheets.js",
     "extract:frames": "python extract_midpoint_frames.py recordings frames_extraidos",
     "capture:screenshots": "node capture-screenshots.js",
+    "capture:screenshots:cdp": "node capture-screenshots-cdp.js",
+    "capture:agent-browser": "node capture-agent-browser.js",
+    "open:browser": "node open-browser.js",
     "analyze:gemini:visual": "node gemini-visual.js",
     "build:report:visual": "node build-report-visual.js",
     "export:sheets:visual": "node google-sheets.js report_rows_enriched.json",
+    "detect:urls": "node detect-new-urls.js",
+    "step1:metadata": "node mouseflow.js && node filter-friction.js && node build-report.js",
+    "step2:visual": "node capture-screenshots.js && node gemini-visual.js",
+    "step3:analysis": "node analyze-consolidated.js && node google-sheets.js report_rows_enriched.json",
     "pipeline": "node run-pipeline.js",
-    "pipeline:fast": "node run-pipeline.js --fast"
+    "pipeline:fast": "node run-pipeline.js --fast",
+    "pipeline:range:two-per-day": "node run-pipeline-range-two-per-day.js",
+    "pipeline:range:three-per-day": "node run-pipeline-range-three-per-day.js"
   },
   "dependencies": {
     "@google/genai": "^1.51.0",
     "dotenv": "^16.0.0",
     "googleapis": "^171.4.0",
     "playwright": "^1.59.1",
+    "sharp": "^0.34.5",
     "xlsx": "^0.18.5"
   }
 }
