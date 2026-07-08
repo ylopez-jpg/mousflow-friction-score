@@ -1,80 +1,282 @@
 {
-  "generatedAt": "2026-05-07T19:11:59.978Z",
-  "model": "gemini-2.5-flash",
-  "totalCaptures": 11,
-  "processed": 3,
+  "generatedAt": "2026-07-07T21:23:17.310Z",
+  "model": "gemini-3.1-flash-lite",
+  "totalCaptures": 12,
+  "processed": 12,
   "errors": 0,
   "results": [
     {
-      "sessionId": "0ed1a3bcd9d872d43693d15ae8303c85",
+      "sessionId": "4c74032ea953fbe25d7b8bb464b6a2d7",
       "geminiOutput": {
-        "sessionId": "0ed1a3bcd9d872d43693d15ae8303c85",
-        "producto": "Mascotas",
-        "plataforma": "Movil",
-        "so": "Android",
-        "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "Usuario hizo clic en un CTA para ver paquetes, lo que resultó en 'dead click' y fricción en la página de selección posterior.",
-        "visualSummary": "Los botones '¡LO QUIERO!' en la captura aparentan ser funcionales, pero el 'dead click' en la siguiente página frustra la progresión del usuario.",
-        "confidence": "alta",
-        "evidence": [
-          "La URL de la sesión (https://seguromascotas.woowtodobien.com/gnp) y el contenido visual se refieren a un seguro para mascotas.",
-          "El dispositivo 'Phone' y el 'Viewport' de 390x844 confirman que es una plataforma 'Movil'.",
-          "La etapa 'Antes de registro' se infiere de la página de aterrizaje de producto que muestra paquetes y CTAs para avanzar.",
-          "El tag 'dead-click' y el evento 'dead-click' en 'https://mascotas.woowtodobien.com/paquetes' (una URL esperada tras clicar un CTA en esta página) son la principal evidencia de fricción.",
-          "El 'FrictionScore: 1' y el evento 'page-friction' refuerzan la existencia de un problema.",
-          "Los botones '¡LO QUIERO!' visibles en la captura son los puntos de entrada visuales hacia la página donde ocurrió el 'dead click'."
-        ]
-      },
-      "rawText": "```json\n{\n  \"sessionId\": \"0ed1a3bcd9d872d43693d15ae8303c85\",\n  \"producto\": \"Mascotas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario hizo clic en un CTA para ver paquetes, lo que resultó en 'dead click' y fricción en la página de selección posterior.\",\n  \"visualSummary\": \"Los botones '¡LO QUIERO!' en la captura aparentan ser funcionales, pero el 'dead click' en la siguiente página frustra la progresión del usuario.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"La URL de la sesión (https://seguromascotas.woowtodobien.com/gnp) y el contenido visual se refieren a un seguro para mascotas.\",\n    \"El dispositivo 'Phone' y el 'Viewport' de 390x844 confirman que es una plataforma 'Movil'.\",\n    \"La etapa 'Antes de registro' se infiere de la página de aterrizaje de producto que muestra paquetes y CTAs para avanzar.\",\n    \"El tag 'dead-click' y el evento 'dead-click' en 'https://mascotas.woowtodobien.com/paquetes' (una URL esperada tras clicar un CTA en esta página) son la principal evidencia de fricción.\",\n    \"El 'FrictionScore: 1' y el evento 'page-friction' refuerzan la existencia de un problema.\",\n    \"Los botones '¡LO QUIERO!' visibles en la captura son los puntos de entrada visuales hacia la página donde ocurrió el 'dead click'.\"\n  ]\n}\n```",
-      "screenshot": "capturas\\0ed1a3bcd9d872d43693d15ae8303c85_seguromascotas_woowtodobien_com_gnp.png",
-      "processedAt": "2026-05-07T19:11:32.061Z"
-    },
-    {
-      "sessionId": "eaee412f69e67af3b86ea1ad8f7d481d",
-      "geminiOutput": {
-        "sessionId": "eaee412f69e67af3b86ea1ad8f7d481d",
+        "sessionId": "4c74032ea953fbe25d7b8bb464b6a2d7",
         "producto": "Moto",
         "plataforma": "Movil",
         "so": "Android",
         "etapa": "Antes de registro",
-        "tipoFriccion": "Error visual",
-        "detalles": "Los botones de acción 'REGISTRARME' y 'YA TENGO CUENTA' están visualmente cortados, lo que coincide con los 'dead-clicks' en la sesión.",
-        "visualSummary": "Los botones principales 'REGISTRARME' y 'YA TENGO CUENTA' aparecen truncados en el borde derecho de la pantalla, impidiendo la lectura completa de su texto en el viewport móvil.",
+        "tipoFriccion": "Dead click",
+        "detalles": "El usuario intenta interactuar repetidamente con botones sin respuesta, evidenciado por múltiples eventos de 'dead-click' y fricción constante.",
+        "visualSummary": "El usuario hace clics reiterados en áreas de la interfaz (seguros, landing) que no generan la acción esperada, sugiriendo fallos de respuesta.",
         "confidence": "alta",
         "evidence": [
-          "Captura de pantalla: Botones 'REGISTRARME' y 'YA TENGO CUENTA' visiblemente cortados en el lado derecho.",
-          "Metadata: 'dead-click' (x2) y 'form-interact' (x3) en la misma URL, sugiriendo problemas de interacción con elementos de formulario/botones.",
-          "Metadata: Dispositivo 'Phone' y Viewport '390x844' confirman el entorno móvil donde ocurre el recorte.",
-          "URL: 'https://woowautos.com.mx/?vehiculo=MOT&tipo=particular' para el contexto del producto."
+          "Tags: dead-click",
+          "FrictionScore: 10",
+          "FrictionEvents: multiple dead-click instances",
+          "Visual: cursor (hand icon) sobre elementos no responsivos"
         ]
       },
-      "rawText": "```json\n{\n  \"sessionId\": \"eaee412f69e67af3b86ea1ad8f7d481d\",\n  \"producto\": \"Moto\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Error visual\",\n  \"detalles\": \"Los botones de acción 'REGISTRARME' y 'YA TENGO CUENTA' están visualmente cortados, lo que coincide con los 'dead-clicks' en la sesión.\",\n  \"visualSummary\": \"Los botones principales 'REGISTRARME' y 'YA TENGO CUENTA' aparecen truncados en el borde derecho de la pantalla, impidiendo la lectura completa de su texto en el viewport móvil.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Captura de pantalla: Botones 'REGISTRARME' y 'YA TENGO CUENTA' visiblemente cortados en el lado derecho.\",\n    \"Metadata: 'dead-click' (x2) y 'form-interact' (x3) en la misma URL, sugiriendo problemas de interacción con elementos de formulario/botones.\",\n    \"Metadata: Dispositivo 'Phone' y Viewport '390x844' confirman el entorno móvil donde ocurre el recorte.\",\n    \"URL: 'https://woowautos.com.mx/?vehiculo=MOT&tipo=particular' para el contexto del producto.\"\n  ]\n}\n```",
-      "screenshot": "capturas\\eaee412f69e67af3b86ea1ad8f7d481d_woowautos_com_mx_.png",
-      "processedAt": "2026-05-07T19:11:42.293Z"
+      "rawText": "{\n  \"sessionId\": \"4c74032ea953fbe25d7b8bb464b6a2d7\",\n  \"producto\": \"Moto\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El usuario intenta interactuar repetidamente con botones sin respuesta, evidenciado por múltiples eventos de 'dead-click' y fricción constante.\",\n  \"visualSummary\": \"El usuario hace clics reiterados en áreas de la interfaz (seguros, landing) que no generan la acción esperada, sugiriendo fallos de respuesta.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Tags: dead-click\",\n    \"FrictionScore: 10\",\n    \"FrictionEvents: multiple dead-click instances\",\n    \"Visual: cursor (hand icon) sobre elementos no responsivos\"\n  ]\n}",
+      "screenshot": "capturas\\4c74032ea953fbe25d7b8bb464b6a2d7_recording_collage.png",
+      "processedAt": "2026-07-07T21:22:34.843Z"
     },
     {
-      "sessionId": "e8ee8a16fbde9c1b9d2c7d3a42d029a7",
+      "sessionId": "120088373167d2f776385b503c902546",
       "geminiOutput": {
-        "sessionId": "e8ee8a16fbde9c1b9d2c7d3a42d029a7",
-        "producto": "Autos",
-        "plataforma": "Desktop",
-        "so": "Windows",
+        "sessionId": "120088373167d2f776385b503c902546",
+        "producto": "Moto",
+        "plataforma": "Movil",
+        "so": "iOS",
         "etapa": "Antes de registro",
         "tipoFriccion": "Dead click",
-        "detalles": "Usuario experimentó un dead click y abandono. El menú 'PRODUCTOS' abierto se superpone a elementos clave.",
-        "visualSummary": "El menú desplegable 'PRODUCTOS' está abierto y superpone al botón 'COTIZAR AHORA' y parte del título principal 'Asegura tu auto a tu manera' en la cabecera, obstruyendo la visibilidad y funcionalidad.",
+        "detalles": "El usuario intenta interactuar con elementos no clicables en la página de cotización tras varios intentos de login fallidos.",
+        "visualSummary": "Se observan múltiples 'dead clicks' en áreas de la pantalla de cotización que no responden, sugiriendo una falla de funcionalidad.",
         "confidence": "alta",
         "evidence": [
-          "Menú desplegable 'PRODUCTOS' visible en la captura de pantalla, superpuesto sobre el CTA 'COTIZAR AHORA' y el texto principal.",
-          "Tag de Mouseflow: 'dead-click'.",
-          "Evento de fricción de Mouseflow: 'mouse-out'.",
-          "FrictionScore: 1."
+          "dead-click tag",
+          "page-friction events en la URL de cotización",
+          "captura muestra clics repetidos en áreas inactivas de la interfaz"
         ]
       },
-      "rawText": "```json\n{\n  \"sessionId\": \"e8ee8a16fbde9c1b9d2c7d3a42d029a7\",\n  \"producto\": \"Autos\",\n  \"plataforma\": \"Desktop\",\n  \"so\": \"Windows\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario experimentó un dead click y abandono. El menú 'PRODUCTOS' abierto se superpone a elementos clave.\",\n  \"visualSummary\": \"El menú desplegable 'PRODUCTOS' está abierto y superpone al botón 'COTIZAR AHORA' y parte del título principal 'Asegura tu auto a tu manera' en la cabecera, obstruyendo la visibilidad y funcionalidad.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Menú desplegable 'PRODUCTOS' visible en la captura de pantalla, superpuesto sobre el CTA 'COTIZAR AHORA' y el texto principal.\",\n    \"Tag de Mouseflow: 'dead-click'.\",\n    \"Evento de fricción de Mouseflow: 'mouse-out'.\",\n    \"FrictionScore: 1.\"\n  ]\n}\n```",
-      "screenshot": "capturas\\e8ee8a16fbde9c1b9d2c7d3a42d029a7_seguroauto_woowtodobien_com_.png",
-      "processedAt": "2026-05-07T19:11:59.978Z"
+      "rawText": "{\n  \"sessionId\": \"120088373167d2f776385b503c902546\",\n  \"producto\": \"Moto\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El usuario intenta interactuar con elementos no clicables en la página de cotización tras varios intentos de login fallidos.\",\n  \"visualSummary\": \"Se observan múltiples 'dead clicks' en áreas de la pantalla de cotización que no responden, sugiriendo una falla de funcionalidad.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"dead-click tag\",\n    \"page-friction events en la URL de cotización\",\n    \"captura muestra clics repetidos en áreas inactivas de la interfaz\"\n  ]\n}",
+      "screenshot": "capturas\\120088373167d2f776385b503c902546_recording_collage.png",
+      "processedAt": "2026-07-07T21:22:38.802Z"
+    },
+    {
+      "sessionId": "23e766969e3291b4453ce4c3429950db",
+      "geminiOutput": {
+        "sessionId": "23e766969e3291b4453ce4c3429950db",
+        "producto": "Seguro Medico",
+        "plataforma": "Movil",
+        "so": "iOS",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "Dead click",
+        "detalles": "Usuario intenta interactuar con elementos no clicables en formularios y navegación, generando múltiples dead clicks registrados en Mouseflow.",
+        "visualSummary": "El usuario hace clics repetidos en áreas de contenido estático o botones que no responden, posiblemente frustrado por la navegación.",
+        "confidence": "alta",
+        "evidence": [
+          "FrictionScore: 3",
+          "Tags: dead-click",
+          "FrictionEvents: dead-click en múltiples URLs",
+          "Capturas muestran navegación en páginas de seguros médicos donde el usuario intenta interactuar sin respuesta"
+        ]
+      },
+      "rawText": "{\n  \"sessionId\": \"23e766969e3291b4453ce4c3429950db\",\n  \"producto\": \"Seguro Medico\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta interactuar con elementos no clicables en formularios y navegación, generando múltiples dead clicks registrados en Mouseflow.\",\n  \"visualSummary\": \"El usuario hace clics repetidos en áreas de contenido estático o botones que no responden, posiblemente frustrado por la navegación.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"FrictionScore: 3\",\n    \"Tags: dead-click\",\n    \"FrictionEvents: dead-click en múltiples URLs\",\n    \"Capturas muestran navegación en páginas de seguros médicos donde el usuario intenta interactuar sin respuesta\"\n  ]\n}",
+      "screenshot": "capturas\\23e766969e3291b4453ce4c3429950db_recording_collage.png",
+      "processedAt": "2026-07-07T21:22:42.411Z"
+    },
+    {
+      "sessionId": "6268acc7ab6ceed9a383903b3ab2cd56",
+      "geminiOutput": {
+        "sessionId": "6268acc7ab6ceed9a383903b3ab2cd56",
+        "producto": "Mascotas",
+        "plataforma": "Movil",
+        "so": "iOS",
+        "etapa": "Después de registro",
+        "tipoFriccion": "Dead click",
+        "detalles": "Usuario intenta interactuar con elementos en pantallas de paquetes y detalles sin respuesta, generando múltiples dead clicks registrados.",
+        "visualSummary": "El layout es funcional, pero existe un bloqueo en la navegación hacia la conversión. Los dead clicks sugieren que los elementos interactivos no disparan acciones.",
+        "confidence": "Alta",
+        "evidence": [
+          "Tags: dead-click, form-interact",
+          "URLs: /paquetes, /detalles",
+          "FrictionScore: 3",
+          "Capturas muestran scroll continuo sin progreso hacia la contratación"
+        ]
+      },
+      "rawText": "{\n  \"sessionId\": \"6268acc7ab6ceed9a383903b3ab2cd56\",\n  \"producto\": \"Mascotas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Después de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta interactuar con elementos en pantallas de paquetes y detalles sin respuesta, generando múltiples dead clicks registrados.\",\n  \"visualSummary\": \"El layout es funcional, pero existe un bloqueo en la navegación hacia la conversión. Los dead clicks sugieren que los elementos interactivos no disparan acciones.\",\n  \"confidence\": \"Alta\",\n  \"evidence\": [\n    \"Tags: dead-click, form-interact\",\n    \"URLs: /paquetes, /detalles\",\n    \"FrictionScore: 3\",\n    \"Capturas muestran scroll continuo sin progreso hacia la contratación\"\n  ]\n}",
+      "screenshot": "capturas\\6268acc7ab6ceed9a383903b3ab2cd56_recording_collage.png",
+      "processedAt": "2026-07-07T21:22:45.829Z"
+    },
+    {
+      "sessionId": "3651834cb51f33343356c1376b55ca34",
+      "geminiOutput": {
+        "sessionId": "3651834cb51f33343356c1376b55ca34",
+        "producto": "Moto",
+        "plataforma": "Movil",
+        "so": "iOS",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "Dead click",
+        "detalles": "Usuario intenta iniciar sesión con Google/Facebook, pero el botón no responde, generando eventos de dead click en la pantalla.",
+        "visualSummary": "Los botones de autenticación social (Google/Facebook) en la pantalla de login no ejecutan acción, provocando frustración al usuario.",
+        "confidence": "alta",
+        "evidence": [
+          "Tags: dead-click",
+          "FrictionEvents: dead-click en la URL de login",
+          "Captura visual: botones de login social sin feedback visual o respuesta funcional"
+        ]
+      },
+      "rawText": "{\n  \"sessionId\": \"3651834cb51f33343356c1376b55ca34\",\n  \"producto\": \"Moto\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta iniciar sesión con Google/Facebook, pero el botón no responde, generando eventos de dead click en la pantalla.\",\n  \"visualSummary\": \"Los botones de autenticación social (Google/Facebook) en la pantalla de login no ejecutan acción, provocando frustración al usuario.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Tags: dead-click\",\n    \"FrictionEvents: dead-click en la URL de login\",\n    \"Captura visual: botones de login social sin feedback visual o respuesta funcional\"\n  ]\n}",
+      "screenshot": "capturas\\3651834cb51f33343356c1376b55ca34_recording_collage.png",
+      "processedAt": "2026-07-07T21:22:49.569Z"
+    },
+    {
+      "sessionId": "cccb7c84bf0295a88532c789b2b77d19",
+      "geminiOutput": {
+        "sessionId": "cccb7c84bf0295a88532c789b2b77d19",
+        "producto": "Ciclistas",
+        "plataforma": "Movil",
+        "so": "Android",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "Dead click",
+        "detalles": "El usuario experimenta dead clicks recurrentes en el formulario de registro, indicando problemas de validación o envío.",
+        "visualSummary": "El botón 'CREAR CUENTA' presenta fallas de interacción, posiblemente bloqueado por validaciones de formulario no informadas claramente.",
+        "confidence": "alta",
+        "evidence": [
+          "Tag: dead-click",
+          "FrictionEvents: dead-click detectado en flujo de registro",
+          "Observación: Reintento de llenado de campos sin avance aparente"
+        ]
+      },
+      "rawText": "{\n  \"sessionId\": \"cccb7c84bf0295a88532c789b2b77d19\",\n  \"producto\": \"Ciclistas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El usuario experimenta dead clicks recurrentes en el formulario de registro, indicando problemas de validación o envío.\",\n  \"visualSummary\": \"El botón 'CREAR CUENTA' presenta fallas de interacción, posiblemente bloqueado por validaciones de formulario no informadas claramente.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Tag: dead-click\",\n    \"FrictionEvents: dead-click detectado en flujo de registro\",\n    \"Observación: Reintento de llenado de campos sin avance aparente\"\n  ]\n}",
+      "screenshot": "capturas\\cccb7c84bf0295a88532c789b2b77d19_recording_collage.png",
+      "processedAt": "2026-07-07T21:22:53.547Z"
+    },
+    {
+      "sessionId": "f9fe319ae8b0ea23f87007c614b3793c",
+      "geminiOutput": {
+        "sessionId": "f9fe319ae8b0ea23f87007c614b3793c",
+        "producto": "Seguro Medico",
+        "plataforma": "Movil",
+        "so": "Android",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "Dead click",
+        "detalles": "Usuario intenta interactuar en el flujo de cotización/registro, pero encuentra bloqueos que generan clics muertos y abandono final.",
+        "visualSummary": "El flujo de cotización parece interrumpirse al requerir inicio de sesión social, impidiendo el avance fluido del usuario.",
+        "confidence": "media",
+        "evidence": [
+          "dead-click",
+          "bounce",
+          "page-friction",
+          "URL: /confirmar-registro",
+          "UI: Botones de Google/Facebook/Apple como únicos métodos de registro"
+        ]
+      },
+      "rawText": "{\n  \"sessionId\": \"f9fe319ae8b0ea23f87007c614b3793c\",\n  \"producto\": \"Seguro Medico\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta interactuar en el flujo de cotización/registro, pero encuentra bloqueos que generan clics muertos y abandono final.\",\n  \"visualSummary\": \"El flujo de cotización parece interrumpirse al requerir inicio de sesión social, impidiendo el avance fluido del usuario.\",\n  \"confidence\": \"media\",\n  \"evidence\": [\n    \"dead-click\",\n    \"bounce\",\n    \"page-friction\",\n    \"URL: /confirmar-registro\",\n    \"UI: Botones de Google/Facebook/Apple como únicos métodos de registro\"\n  ]\n}",
+      "screenshot": "capturas\\f9fe319ae8b0ea23f87007c614b3793c_recording_collage.png",
+      "processedAt": "2026-07-07T21:22:57.116Z"
+    },
+    {
+      "sessionId": "7d084a3934a23e6494bdf64ae0c3a634",
+      "geminiOutput": {
+        "sessionId": "7d084a3934a23e6494bdf64ae0c3a634",
+        "producto": "Moto",
+        "plataforma": "Movil",
+        "so": "Android",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "Dead click",
+        "detalles": "Usuario intenta registrarse pero experimenta dead-clicks en el flujo de confirmación de cuenta tras completar el formulario.",
+        "visualSummary": "El formulario de registro es funcional, pero el usuario enfrenta bloqueos o falta de respuesta al intentar confirmar la creación de cuenta.",
+        "confidence": "alta",
+        "evidence": [
+          "dead-click en URL /confirmar-registro",
+          "page-friction detectado tras interacción en formulario",
+          "múltiples eventos form-interact y submit seguidos de dead-click"
+        ]
+      },
+      "rawText": "{\n  \"sessionId\": \"7d084a3934a23e6494bdf64ae0c3a634\",\n  \"producto\": \"Moto\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta registrarse pero experimenta dead-clicks en el flujo de confirmación de cuenta tras completar el formulario.\",\n  \"visualSummary\": \"El formulario de registro es funcional, pero el usuario enfrenta bloqueos o falta de respuesta al intentar confirmar la creación de cuenta.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"dead-click en URL /confirmar-registro\",\n    \"page-friction detectado tras interacción en formulario\",\n    \"múltiples eventos form-interact y submit seguidos de dead-click\"\n  ]\n}",
+      "screenshot": "capturas\\7d084a3934a23e6494bdf64ae0c3a634_recording_collage.png",
+      "processedAt": "2026-07-07T21:23:02.182Z"
+    },
+    {
+      "sessionId": "778ac31f685f964e8098cabe8c4b6479",
+      "geminiOutput": {
+        "sessionId": "778ac31f685f964e8098cabe8c4b6479",
+        "producto": "No identificado",
+        "plataforma": "Movil",
+        "so": "iOS",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "Dead click",
+        "detalles": "Usuario intenta interactuar con el formulario y botones; la presencia de 'dead clicks' sugiere errores al enviar la información.",
+        "visualSummary": "El diseño muestra un formulario de inicio de sesión estándar, pero la metadata indica clics muertos tras intentos de registro.",
+        "confidence": "media",
+        "evidence": [
+          "FrictionScore: 2",
+          "Tag: dead-click",
+          "Tag: submit",
+          "URL: /registro",
+          "Eventos: page-friction"
+        ]
+      },
+      "rawText": "{\n  \"sessionId\": \"778ac31f685f964e8098cabe8c4b6479\",\n  \"producto\": \"No identificado\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta interactuar con el formulario y botones; la presencia de 'dead clicks' sugiere errores al enviar la información.\",\n  \"visualSummary\": \"El diseño muestra un formulario de inicio de sesión estándar, pero la metadata indica clics muertos tras intentos de registro.\",\n  \"confidence\": \"media\",\n  \"evidence\": [\n    \"FrictionScore: 2\",\n    \"Tag: dead-click\",\n    \"Tag: submit\",\n    \"URL: /registro\",\n    \"Eventos: page-friction\"\n  ]\n}",
+      "screenshot": "capturas\\778ac31f685f964e8098cabe8c4b6479_recording_collage.png",
+      "processedAt": "2026-07-07T21:23:05.954Z"
+    },
+    {
+      "sessionId": "b54a5d9c92c83354f5fdfcb26dc8bbe9",
+      "geminiOutput": {
+        "sessionId": "b54a5d9c92c83354f5fdfcb26dc8bbe9",
+        "producto": "Mascotas",
+        "platform": "Movil",
+        "so": "Android",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "Dead click",
+        "detalles": "Múltiples clics fallidos (dead clicks) en botones de acción y navegación, indicando falta de respuesta en elementos interactivos críticos.",
+        "visualSummary": "Los botones de CTA y elementos de soporte (WhatsApp) parecen no responder al toque, generando frustración durante la navegación móvil.",
+        "confidence": "alta",
+        "evidence": [
+          "Tags: dead-click, form-interact",
+          "FrictionScore: 5",
+          "Múltiples eventos de dead-click registrados en las URLs de producto",
+          "Captura muestra superposición de elementos y posibles problemas de z-index"
+        ]
+      },
+      "rawText": "{\n  \"sessionId\": \"b54a5d9c92c83354f5fdfcb26dc8bbe9\",\n  \"producto\": \"Mascotas\",\n  \"platform\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Múltiples clics fallidos (dead clicks) en botones de acción y navegación, indicando falta de respuesta en elementos interactivos críticos.\",\n  \"visualSummary\": \"Los botones de CTA y elementos de soporte (WhatsApp) parecen no responder al toque, generando frustración durante la navegación móvil.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Tags: dead-click, form-interact\",\n    \"FrictionScore: 5\",\n    \"Múltiples eventos de dead-click registrados en las URLs de producto\",\n    \"Captura muestra superposición de elementos y posibles problemas de z-index\"\n  ]\n}",
+      "screenshot": "capturas\\b54a5d9c92c83354f5fdfcb26dc8bbe9_recording_collage.png",
+      "processedAt": "2026-07-07T21:23:09.953Z"
+    },
+    {
+      "sessionId": "f838abf798d5cab49a8ff1e234234b0d",
+      "geminiOutput": {
+        "sessionId": "f838abf798d5cab49a8ff1e234234b0d",
+        "producto": "Mascotas",
+        "plataforma": "Movil",
+        "so": "Android",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "Formulario confuso",
+        "detalles": "El usuario interactúa con el formulario de registro pero encuentra fricción, evidenciado por clics erróneos y redirecciones inesperadas.",
+        "visualSummary": "El formulario de registro presenta campos densos y falta de feedback claro tras el clic en 'Crear cuenta'.",
+        "confidence": "alta",
+        "evidence": [
+          "click-error",
+          "dead-click",
+          "form-interact",
+          "tags: [form-interact, click-error, submit, dead-click]"
+        ]
+      },
+      "rawText": "{\n  \"sessionId\": \"f838abf798d5cab49a8ff1e234234b0d\",\n  \"producto\": \"Mascotas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Formulario confuso\",\n  \"detalles\": \"El usuario interactúa con el formulario de registro pero encuentra fricción, evidenciado por clics erróneos y redirecciones inesperadas.\",\n  \"visualSummary\": \"El formulario de registro presenta campos densos y falta de feedback claro tras el clic en 'Crear cuenta'.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"click-error\",\n    \"dead-click\",\n    \"form-interact\",\n    \"tags: [form-interact, click-error, submit, dead-click]\"\n  ]\n}",
+      "screenshot": "capturas\\f838abf798d5cab49a8ff1e234234b0d_recording_collage.png",
+      "processedAt": "2026-07-07T21:23:13.735Z"
+    },
+    {
+      "sessionId": "defc70ce9b15c2b7909a50adfced8c7e",
+      "geminiOutput": {
+        "sessionId": "defc70ce9b15c2b7909a50adfced8c7e",
+        "producto": "Ciclistas",
+        "plataforma": "Movil",
+        "so": "iOS",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "Dead click",
+        "detalles": "El botón de chat de WhatsApp se superpone sobre elementos interactivos, causando dead clicks y frustración al usuario.",
+        "visualSummary": "El widget flotante de WhatsApp está mal posicionado, cubriendo botones de registro y texto informativo, bloqueando la interacción.",
+        "confidence": "alta",
+        "evidence": [
+          "dead-click tag",
+          "superposición visual del icono de WhatsApp",
+          "bloqueo de áreas de interacción en el viewport"
+        ]
+      },
+      "rawText": "{\n  \"sessionId\": \"defc70ce9b15c2b7909a50adfced8c7e\",\n  \"producto\": \"Ciclistas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El botón de chat de WhatsApp se superpone sobre elementos interactivos, causando dead clicks y frustración al usuario.\",\n  \"visualSummary\": \"El widget flotante de WhatsApp está mal posicionado, cubriendo botones de registro y texto informativo, bloqueando la interacción.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"dead-click tag\",\n    \"superposición visual del icono de WhatsApp\",\n    \"bloqueo de áreas de interacción en el viewport\"\n  ]\n}",
+      "screenshot": "capturas\\defc70ce9b15c2b7909a50adfced8c7e_recording_collage.png",
+      "processedAt": "2026-07-07T21:23:17.310Z"
     }
   ],
   "errorLog": []

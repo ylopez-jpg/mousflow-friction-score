@@ -11,17 +11,24 @@ async function check() {
   // Leer Tabla gral
   const gral = await sheets.spreadsheets.values.get({
     spreadsheetId: SPREADSHEET_ID,
-    range: 'Tabla gral!A1:Z20'
+    range: 'Tabla gral!A1:L140'
   });
   console.log('=== TABLA GRAL ===');
   console.log('Filas:', gral.data.values ? gral.data.values.length : 0);
   if (gral.data.values) {
-    for (let i = 0; i < gral.data.values.length; i++) {
-      console.log(`Fila ${i + 1}:`, gral.data.values[i].slice(0, 8).join(' | '));
+    const countsByDate = {};
+    for (let i = 1; i < gral.data.values.length; i++) {
+      const row = gral.data.values[i];
+      if (row && row[0]) {
+        const date = row[0];
+        countsByDate[date] = (countsByDate[date] || 0) + 1;
+      }
     }
+    console.log('Cantidad de sesiones por fecha en la hoja:', countsByDate);
   }
 
-  // Leer reporte_diario
+  // Leer reporte_diario commented out
+  /*
   const reporte = await sheets.spreadsheets.values.get({
     spreadsheetId: SPREADSHEET_ID,
     range: 'reporte_diario!A1:Z50'
@@ -33,6 +40,7 @@ async function check() {
       console.log(`Fila ${i + 1}:`, reporte.data.values[i].slice(0, 8).join(' | '));
     }
   }
+  */
 }
 
 check().catch(e => console.error('Error:', e.message));

@@ -4,6 +4,10 @@ import { readFileSync, writeFileSync } from 'fs';
 const SOURCE_FILE = 'mouseflow_sessions_raw.json';
 const OUTPUT_FILE = 'last_sessions.json';
 
+// Limite configurable: node filter-friction.js --limit 20 (default 10)
+const limitArg = process.argv.find(a => a.startsWith('--limit='));
+const LIMIT = limitArg ? parseInt(limitArg.split('=')[1], 10) : 10;
+
 let rawInput;
 try {
   rawInput = JSON.parse(readFileSync(SOURCE_FILE, 'utf8'));
@@ -98,26 +102,41 @@ function normalizeFilteredSession(session) {
     frictionEvents:  session?.frictionEvents   || [],
     device:          session?.device           || null,
     os:              session?.os               || null,
+    osVersion:       session?.osVersion        || null,
     browser:         session?.browser          || null,
+    browserVersion:  session?.browserVersion   || null,
     pagesCount:      session?.pagesCount       ?? 0,
     visitedUrls:     session?.visitedUrls      || [],
     duration:        session?.duration         ?? 0,
+    engagementTime:  session?.engagementTime   ?? 0,
     tags:            session?.tags             || [],
+    city:            session?.city             || null,
+    referrer:        session?.referrer         || null,
+    referrerType:    session?.referrerType     || 'unknown',
+    variables:       session?.variables        || {},
+    screenRes:       session?.screenRes        || null,
+    entryUrl:        session?.entryUrl         || null,
+    entryPage:       session?.entryPage        || null,
     mediaUrl:        session?.mediaUrl         || session?.recordingUrl || null,
     hasMedia:        Boolean(session?.hasMedia  || session?.recordingUrl),
     raw:             session?.raw              || session
   };
 }
 
-// --- 5. Filtrar ---
-const filtered = sessions.filter(hasHighFriction).map(normalizeFilteredSession);
+// --- 5. Filtrar y ordenar por friction score descendente ---
+const filteredAll = sessions.filter(hasHighFriction).map(normalizeFilteredSession);
+const filtered = filteredAll
+  .sort((a, b) => (b.frictionScore ?? 0) - (a.frictionScore ?? 0))
+  .slice(0, LIMIT);
 
 // --- 6. Guardar resultado ---
 const output = {
   generatedAt: new Date().toISOString(),
   sourceFile: SOURCE_FILE,
   totalRead: sessions.length,
-  highFrictionCount: filtered.length,
+  highFrictionCount: filteredAll.length,
+  limitApplied: LIMIT,
+  sessionsKept: filtered.length,
   sessions: filtered
 };
 
@@ -129,16 +148,18 @@ console.log('Mouseflow UX Analyzer - Paso 7');
 console.log('Filtrado de sesiones con alta fricción');
 console.log('========================================\n');
 console.log('Sesiones totales leídas:', sessions.length);
-console.log('Sesiones con fricción alta:', filtered.length);
+console.log('Sesiones con fricción alta:', filteredAll.length);
 console.log('Porcentaje de fricción:', sessions.length > 0
-  ? ((filtered.length / sessions.length) * 100).toFixed(2) + '%'
+  ? ((filteredAll.length / sessions.length) * 100).toFixed(2) + '%'
   : 'N/A'
 );
+console.log('Limite configurado:', LIMIT);
+console.log('Sesiones guardadas (top friction score):', filtered.length);
 
 if (filtered.length === 0) {
   console.log('\nNo se encontraron sesiones con fricción alta para este período.');
 } else {
-  console.log('\nPrimeros 3 resultados filtrados:');
+  console.log('\nTop 3 resultados por friction score:');
   console.log(JSON.stringify(filtered.slice(0, 3), null, 2));
   console.log(`\nGuardado en: ${OUTPUT_FILE}`);
 }

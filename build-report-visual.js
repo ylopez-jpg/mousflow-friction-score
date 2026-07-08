@@ -51,18 +51,20 @@ const enrichedRows = rows.map(row => {
 
   enrichedCount++;
 
-  // Construir nuevo objeto, sobrescribiendo campos que Gemini enriqueció
+  // Combinar Detalles (análisis metadata de Mouseflow) con el análisis visual de Gemini
+  const metadataDetalles = row.Detalles || '';
+  const visualAnalysis = gemini.visualSummary || gemini.detalles || '';
+  
+  let combinedDetalles = metadataDetalles;
+  if (visualAnalysis && visualAnalysis.trim().length > 0 && visualAnalysis !== 'No hubo evidencia visual disponible; análisis basado en metadata de Mouseflow.') {
+    combinedDetalles = `${metadataDetalles}\n\n[Análisis Visual Gemini]: ${visualAnalysis}`;
+  }
+
   return {
     ...row,
-    // Sobrescribir con datos de Gemini si existen y no están vacíos
-    Producto: gemini.producto || row.Producto,
-    Plataforma: gemini.plataforma || row.Plataforma,
-    SO: gemini.so || row.SO,
-    Etapa: gemini.etapa || row.Etapa,
-    'Tipo de fricción': gemini.tipoFriccion || row['Tipo de fricción'],
-    Detalles: gemini.detalles || row.Detalles,
-    VisualSummary: gemini.visualSummary || row.VisualSummary,
-    Confidence: gemini.confidence || row.Confidence,
+    // Conservamos las columnas de metadata estrictamente calculadas desde Mouseflow
+    // Producto, Plataforma, SO, Etapa, y Tipo de fricción NO se sobrescriben con los datos de Gemini
+    Detalles: combinedDetalles,
   };
 });
 
@@ -90,12 +92,10 @@ if (enrichedCount > 0) {
   console.log('-'.repeat(60));
   for (const row of enrichedRows) {
     if (visualMap.has(row.SessionId)) {
-      const g = visualMap.get(row.SessionId);
       console.log(`\nSession: ${row.SessionId}`);
-      console.log(`  Producto:       ${row.Producto} → ${g.producto || row.Producto}`);
-      console.log(`  TipoFricción:   ${g.tipoFriccion || 'sin cambio'}`);
-      console.log(`  Confidence:     ${g.confidence || 'sin cambio'}`);
-      console.log(`  VisualSummary:  ${(g.visualSummary || '').substring(0, 100)}...`);
+      console.log(`  Producto:       ${row.Producto} (Estricto de Mouseflow)`);
+      console.log(`  TipoFricción:   ${row['Tipo de fricción']} (Estricto de Mouseflow)`);
+      console.log(`  Detalles:       Enriquecido con descripción visual de Gemini.`);
     }
   }
 }

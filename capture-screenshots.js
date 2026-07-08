@@ -285,7 +285,7 @@ async function waitForPlayerReady(page) {
     '[class*="session-player"]'
   ];
 
-  for (let i = 0; i < 30; i++) {
+  for (let i = 0; i < 60; i++) {
     for (const sel of playerSelectors) {
       try {
         const el = await page.$(sel);
@@ -381,7 +381,7 @@ async function captureRecording(page, session, index, total) {
       await loadCookies(page);
     }
 
-    await page.goto(recordingUrl, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await page.goto(recordingUrl, { waitUntil: 'domcontentloaded', timeout: 60000 });
     console.log('      [Nav] Pagina cargada, esperando replayer...');
     await page.waitForTimeout(5000);
 
@@ -410,7 +410,7 @@ async function captureRecording(page, session, index, total) {
       }
       // Reintentar cargar la url original de la grabación tras el login exitoso
       console.log('      [Auth] Reintentando cargar la grabación...');
-      await page.goto(recordingUrl, { waitUntil: 'domcontentloaded', timeout: 30000 });
+      await page.goto(recordingUrl, { waitUntil: 'domcontentloaded', timeout: 60000 });
       await page.waitForTimeout(5000);
     }
 

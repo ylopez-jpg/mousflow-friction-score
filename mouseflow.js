@@ -17,21 +17,36 @@ if (missing.length) {
   process.exit(1);
 }
 
-// --- 2. Calcular fecha de ayer en formato YYYY-MM-DD ---
-const yesterday = new Date();
-yesterday.setDate(yesterday.getDate() - 1);
-const dateStr = yesterday.toISOString().split('T')[0]; // YYYY-MM-DD
+// --- 2. Calcular fecha en formato YYYY-MM-DD (zona horaria de Mexico, UTC-6) ---
+// Acepta --date YYYY-MM-DD como argumento. Si no se pasa, usa la fecha de HOY en México.
+function getTodayMX() {
+  const now = new Date();
+  const mxOffset = -6 * 60; // minutos
+  const localOffset = now.getTimezoneOffset();
+  const diffMinutes = (localOffset - mxOffset);
+  const mxTime = new Date(now.getTime() + diffMinutes * 60 * 1000);
+  return mxTime.toISOString().split('T')[0];
+}
+
+const dateArg = process.argv.find(a => a.startsWith('--date='));
+const dateArgValue = dateArg ? dateArg.split('=')[1] : process.argv[process.argv.indexOf('--date') + 1];
+const dateStr = (dateArgValue && /^\d{4}-\d{2}-\d{2}$/.test(dateArgValue)) ? dateArgValue : getTodayMX();
+
+// Calcular todate (exclusivo): día siguiente a ayer
+const toDate = new Date(dateStr + 'T00:00:00-06:00');
+toDate.setDate(toDate.getDate() + 1);
+const toDateStr = toDate.toISOString().split('T')[0];
 
 // --- 3. Construir URL y Auth ---
 const baseUrl = API_URL.replace(/\/$/, '');
-const endpoint = `${baseUrl}/websites/${WEBSITE_ID}/recordings?fromDate=${dateStr}`;
+const endpoint = `${baseUrl}/websites/${WEBSITE_ID}/recordings?fromdate=${dateStr}&todate=${toDateStr}`;
 const basicAuth = 'Basic ' + Buffer.from(`${EMAIL}:${API_KEY}`).toString('base64');
 
 console.log('========================================');
 console.log('Mouseflow UX Analyzer - Paso 6');
 console.log('Extracción de sesiones Mouseflow');
 console.log('========================================\n');
-console.log('Fecha consultada:', dateStr);
+console.log('Rango de fechas:', `${dateStr} hasta ${toDateStr} (exclusivo)`);
 console.log('URL consultada:', endpoint.replace(API_KEY, '***'));
 console.log('Método de autenticación: HTTP Basic Auth (email + API Key)\n');
 

@@ -237,7 +237,8 @@ function handleGenerateReport(args) {
   }
 
   function inferProducto(s) {
-    const urls = (s?.visitedUrls || []).join(' ').toLowerCase();
+    const urls = s?.visitedUrls || [];
+    const campaign = (s?.variables?.utm_campaign || s?.variables?.campaign || '').toLowerCase();
     const rules = [
       { name: 'Mascotas', keywords: ['mascota', 'pet'] },
       { name: 'Moto', keywords: ['moto'] },
@@ -248,18 +249,45 @@ function handleGenerateReport(args) {
       { name: 'Ciclistas', keywords: ['ciclista', 'bici', 'bike'] }
     ];
     const counts = {};
-    for (const url of (s?.visitedUrls || [])) {
-      const lower = url.toLowerCase();
-      for (const rule of rules) {
-        if (rule.keywords.some(k => lower.includes(k))) {
-          counts[rule.name] = (counts[rule.name] || 0) + 1;
-          break;
+    for (const url of urls) {
+      try {
+        const u = new URL(url);
+        const path = (u.hostname + u.pathname + u.hash).toLowerCase();
+        for (const rule of rules) {
+          if (rule.keywords.some(k => path.includes(k))) {
+            counts[rule.name] = (counts[rule.name] || 0) + 1;
+            break;
+          }
+        }
+      } catch {
+        const path = url.toLowerCase();
+        for (const rule of rules) {
+          if (rule.keywords.some(k => path.includes(k))) {
+            counts[rule.name] = (counts[rule.name] || 0) + 1;
+            break;
+          }
         }
       }
     }
-    if (Object.keys(counts).length === 0) return 'No identificado';
-    const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
-    return sorted[0][0];
+    if (Object.keys(counts).length > 0) {
+      const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+      return sorted[0][0];
+    }
+    if (campaign) {
+      for (const rule of rules) {
+        const matches = rule.keywords.some(k => {
+          if (['pet', 'auto', 'vida', 'moto'].includes(k)) {
+            const regex = new RegExp('\\b' + k + '\\b', 'i');
+            return regex.test(campaign);
+          }
+          return campaign.includes(k);
+        });
+        if (matches) {
+          return rule.name;
+        }
+      }
+    }
+    return 'No identificado';
   }
 
   function inferPlataforma(s) {
@@ -283,10 +311,10 @@ function handleGenerateReport(args) {
     const events = s?.frictionEvents || [];
     const tags = s?.tags || [];
     const allText = [...events.map(e => typeof e === 'string' ? e : (e?.type || '')), ...tags.map(t => String(t))].join(' ').toLowerCase();
-    if (allText.includes('dead click') || allText.includes('dead-click')) return 'Dead click';
-    if (allText.includes('rage click') || allText.includes('rage-click') || allText.includes('retry') || allText.includes('reintento')) return 'Reintento';
+    if (allText.includes('dead click') || allText.includes('dead-click') || allText.includes('click-dead')) return 'Dead click';
+    if (allText.includes('rage click') || allText.includes('rage-click') || allText.includes('click-rage') || allText.includes('retry') || allText.includes('reintento')) return 'Reintento';
     if (allText.includes('mouse out') || allText.includes('mouse-out') || allText.includes('mouseout')) return 'Mouse out';
-    if (allText.includes('back') || allText.includes('retroceso')) return 'Retroceso';
+    if (allText.includes('back') || allText.includes('back button') || allText.includes('retroceso')) return 'Retroceso';
     if (allText.includes('abandon') || allText.includes('exit') || allText.includes('bounce')) return 'Abandono';
     if (allText.includes('scroll')) return 'Scroll excesivo';
     if (allText.includes('error')) return 'Error visual';

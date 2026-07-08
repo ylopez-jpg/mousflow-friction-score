@@ -53,6 +53,8 @@ Obtener sesiones de Mouseflow con fricción alta, analizar metadata y/o evidenci
 | `check-env.js` | Verifica que todas las variables de entorno estén configuradas |
 | `.env` | Credenciales y configuración (no versionar) |
 | `last_sessions.json` | Sesiones filtradas del último día (persistencia local) |
+| `capture-screenshots.js` | Captura con Playwright (default) |
+| `capture-agent-browser.js` | Captura con agent-browser (alternativa Vercel) |
 
 ## Variables de Entorno
 
@@ -75,9 +77,55 @@ Obtener sesiones de Mouseflow con fricción alta, analizar metadata y/o evidenci
 - **Google Sheets:** Cuenta de servicio OAuth 2.0
 - **Gemini:** API Key
 
+## Campos de Metadata (Mouseflow)
+
+Notas rápidas sobre qué significa cada campo que extraemos de Mouseflow:
+
+| Campo | Significado | Ejemplo / Nota |
+|-------|-------------|----------------|
+| `sessionId` | ID único de la sesión | `60c26359...` |
+| `recordingUrl` | Link directo al video de la sesión | `app.mouseflow.com/.../play` |
+| `date` | Fecha de inicio (YYYY-MM-DD) | Derivado de `startedAt` |
+| `startedAt` | Fecha/hora exacta de inicio | `2026-05-08T10:24:07.18-06:00` |
+| `lastActivity` | Hora del último movimiento del usuario | Útil para detectar abandono vs. cierre normal |
+| `duration` | Tiempo total de la sesión en ms | Incluye tiempo inactivo si la pestaña quedó abierta |
+| `engagementTime` | Tiempo real interactuando con la página en ms | Si `duration` es 30s pero `engagementTime` es 5s, el usuario dejó la pestaña abierta y se fue |
+| `frictionScore` | Score de fricción 0-100 de Mouseflow | 0 = sin fricción, 80+ = crítico |
+| `frictionLabel` | Etiqueta legible del score | none, low, moderate, high, severe, critical |
+| `device` | Tipo de dispositivo | Phone, Tablet, Desktop |
+| `os` / `osVersion` | Sistema operativo | Android, Android 10 |
+| `browser` / `browserVersion` | Navegador | Chrome Mobile, 148.0.0.0 |
+| `screenRes` | Resolución de pantalla | 360x800. Móvil pequeño puede indicar UX rota |
+| `pagesCount` | Cuántas páginas visitó | 2 |
+| `entryUrl` | Primera URL que cargó el usuario | Con UTM si vino de campaña |
+| `entryPage` | Solo el path de `entryUrl` | `/` |
+| `visitedUrls` | Lista completa de URLs visitadas | Incluye query strings con UTMs |
+| `frictionEvents` | Eventos específicos de fricción por página | rage click, dead click, page-friction |
+| `tags` | Etiquetas automáticas de Mouseflow | Very Unhappy, Unhappy, friction |
+| `country` / `city` / `region` | Ubicación geográfica | MX, Ciudad Nezahualcóyotl |
+| `referrer` | URL de la que vino el usuario | `https://www.google.com` |
+| `referrerType` | Tipo de tráfico detectado por Mouseflow | Search, Social, Direct, Referral, Paid |
+| `variables` | Parámetros de campaña parseados | `{ utm_source: "google", utm_campaign: "Busqueda-de-pago" }` |
+| `hasMedia` | ¿Tiene grabación de video? | true / false |
+| `mediaUrl` | Alias de `recordingUrl` | Mismo link |
+
+## Reglas para interpretar datos
+
+- **Si `referrerType` es `Search` y `variables.utm_source` es `google`**: El usuario vino de Google Ads orgánico o pago. Revisar `variables.gclid` para confirmar pago.
+- **Si `engagementTime` es mucho menor que `duration`**: El usuario abrió la página, se fue, y volvió horas después. No es frustración, es distracción.
+- **Si `screenRes` es pequeño (ej: 360x800) y hay `frictionEvents`**: Posible problema de UX en móvil.
+- **Si `entryUrl` contiene `utm_campaign=...` pero `referrerType` es `Direct`**: Mouseflow perdió el referrer. El usuario probablemente vino de campaña.
+
 ## Scripts npm
 
 ```bash
-npm run test:mouseflow    # Consulta y normaliza sesiones de Mouseflow
-npm run check:env         # Verifica configuración de variables de entorno
+npm run test:mouseflow        # Consulta y normaliza sesiones de Mouseflow
+npm run check:env             # Verifica configuración de variables de entorno
+npm run filter:friction       # Filtra sesiones con alta fricción
+npm run detect:urls           # Detecta URLs nuevas y agrupa por subdominio
+npm run capture:screenshots   # Captura con Playwright
+npm run capture:agent-browser # Captura con agent-browser (Vercel)
+npm run pipeline              # Pipeline completo (Playwright default)
+npm run pipeline -- --use-agent-browser  # Pipeline con agent-browser
+npm run pipeline:fast         # Pipeline sin capturas ni Gemini
 ```

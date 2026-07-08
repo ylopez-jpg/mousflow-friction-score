@@ -19,8 +19,7 @@ const sheets = google.sheets({ version: 'v4', auth });
 
 const headers = [
   'Fecha', 'Producto', 'Plataforma', 'SO', 'Etapa', '# pages',
-  'Tipo de fricción', 'Detalles', 'SessionId', 'RecordingUrl',
-  'FrictionScore', 'VisualSummary', 'Confidence'
+  'Tipo de fricción', 'Detalles', 'RecordingUrl'
 ];
 
 async function main() {
@@ -44,11 +43,7 @@ async function main() {
     r['# pages'] ?? 0,
     r['Tipo de fricción'] || '',
     r.Detalles || '',
-    r.SessionId || '',
-    r.RecordingUrl || '',
-    r.FrictionScore ?? 0,
-    r.VisualSummary || '',
-    r.Confidence || ''
+    r.RecordingUrl || ''
   ]);
 
   const allRows = [headers, ...dataRows];
@@ -75,7 +70,7 @@ async function main() {
     // Borrar filas 2 en adelante - limpiar range grande
     await sheets.spreadsheets.values.clear({
       spreadsheetId: SPREADSHEET_ID,
-      range: `${SHEET_NAME}!A2:M1000`
+      range: `${SHEET_NAME}!A2:I1000`
     });
     console.log('Datos antiguos borrados.');
   }
@@ -83,7 +78,7 @@ async function main() {
   // 5. Escribir nuevo reporte (header + datos)
   await sheets.spreadsheets.values.update({
     spreadsheetId: SPREADSHEET_ID,
-    range: `${SHEET_NAME}!A1:M${allRows.length}`,
+    range: `${SHEET_NAME}!A1:I${allRows.length}`,
     valueInputOption: 'RAW',
     requestBody: { values: allRows }
   });
@@ -99,7 +94,7 @@ async function main() {
             startRowIndex: 0,
             endRowIndex: 1,
             startColumnIndex: 0,
-            endColumnIndex: 13
+            endColumnIndex: 9
           },
           cell: {
             userEnteredFormat: {

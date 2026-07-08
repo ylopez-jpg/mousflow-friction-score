@@ -6,8 +6,13 @@
         "rule": {
           "interval": [
             {
-              "field": "hours",
-              "value": 9
+              "field": "weeks",
+              "weeksBetweenTriggers": 1,
+              "daysOfWeek": [
+                "Friday"
+              ],
+              "triggerAtHour": 9,
+              "triggerAtMinute": 0
             }
           ]
         }

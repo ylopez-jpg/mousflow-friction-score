@@ -23,7 +23,7 @@ if (!existsSync(META_FILE)) {
 const meta = JSON.parse(readFileSync(META_FILE, 'utf8'));
 const captures = meta.captures || [];
 
-const validCaptures = captures.filter(c => !c.error && c.screenshot);
+const validCaptures = captures.filter(c => !c.error && (c.screenshot || c.collagePath));
 if (validCaptures.length === 0) {
   console.error('Error: no hay capturas válidas para analizar.');
   process.exit(1);
@@ -119,7 +119,7 @@ function extractJson(text) {
 async function analyzeWithRetry(capture, maxRetries = 3) {
   const delay = (ms) => new Promise(r => setTimeout(r, ms));
   const sid = capture.sessionId;
-  const screenshotPath = capture.screenshot;
+  const screenshotPath = capture.collagePath || capture.screenshot;
 
   // Leer imagen como base64
   let imageBase64;
@@ -200,7 +200,7 @@ for (let i = 0; i < capturesToProcess.length; i++) {
       sessionId: sid,
       geminiOutput: result.geminiOutput,
       rawText: result.rawText,
-      screenshot: capture.screenshot,
+      screenshot: capture.collagePath || capture.screenshot,
       processedAt: new Date().toISOString()
     });
     process.stdout.write('OK\n');

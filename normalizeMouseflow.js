@@ -90,6 +90,23 @@ function extractFrictionEvents(session) {
 }
 
 /**
+ * Parsea el array de variables de Mouseflow a objeto key-value.
+ * Mouseflow las guarda como: ["utm_source=google", "utm_campaign=Busqueda", ...]
+ */
+function parseVariables(rawVariables) {
+  const result = {};
+  if (!Array.isArray(rawVariables)) return result;
+  for (const v of rawVariables) {
+    if (typeof v !== 'string') continue;
+    const eq = v.indexOf('=');
+    if (eq > 0) {
+      result[v.substring(0, eq)] = v.substring(eq + 1);
+    }
+  }
+  return result;
+}
+
+/**
  * Normaliza la respuesta cruda de Mouseflow a un array de sesiones limpias.
  *
  * @param {any} rawResponse – respuesta directa de la API de Mouseflow
@@ -132,9 +149,30 @@ export function normalizeMouseflowSessions(rawResponse) {
     const pagesCount = raw?.pages ?? raw?.pageCount ?? raw?.page_count ?? raw?.pageViews?.length ?? 0;
     const visitedUrls = extractVisitedUrls(raw);
 
+    // Entry page (primera URL de la sesión)
+    const entryUrl = raw?.entry ?? null;
+    let entryPage = null;
+    if (entryUrl) {
+      try {
+        entryPage = new URL(entryUrl).pathname;
+      } catch {
+        entryPage = entryUrl;
+      }
+    }
+
+    // Resolución de pantalla
+    const screenRes = raw?.screenRes ?? raw?.screen_resolution ?? null;
+
+    // Variables de campaña (utm_source, utm_campaign, etc.)
+    const variables = parseVariables(raw?.variables);
+
     // Eventos y tags
     const frictionEvents = extractFrictionEvents(raw);
     const tags = Array.isArray(raw?.tags) ? raw.tags : [];
+
+    // Engagement y duración real
+    const engagementTime = raw?.engagementTime ?? raw?.engagement_time ?? 0;
+    const lastActivity = raw?.lastActivity ?? raw?.last_activity ?? null;
 
     // Duración y fechas
     const duration = raw?.duration ?? raw?.durationMs ?? raw?.duration_ms ?? 0;
@@ -143,7 +181,10 @@ export function normalizeMouseflowSessions(rawResponse) {
 
     // Ubicación y referrer
     const country = pickFirst(raw, ['country', 'countryCode', 'country_code']);
+    const city = raw?.city ?? null;
+    const region = raw?.region ?? null;
     const referrer = raw?.referrer ?? raw?.referrerUrl ?? raw?.referer ?? null;
+    const referrerType = raw?.referrerType ?? raw?.referrer_type ?? 'unknown';
 
     // Medios (grabación disponible)
     const hasMedia = Boolean(recordingUrl);
@@ -153,19 +194,30 @@ export function normalizeMouseflowSessions(rawResponse) {
       sessionId,
       recordingUrl,
       date,
+      startedAt,
+      lastActivity,
+      duration,
+      engagementTime,
       frictionScore,
       frictionLabel,
       device,
       os: osName,
+      osVersion,
       browser,
+      browserVersion,
+      screenRes,
       pagesCount,
+      entryUrl,
+      entryPage,
       visitedUrls,
       frictionEvents,
       tags,
-      duration,
-      startedAt,
       country,
+      city,
+      region,
       referrer,
+      referrerType,
+      variables,
       hasMedia,
       mediaUrl,
       raw

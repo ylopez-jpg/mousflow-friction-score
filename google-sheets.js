@@ -4,8 +4,15 @@ import { google } from 'googleapis';
 
 dotenv.config();
 
-// Permitir sobreescribir el archivo de entrada via argumento
-const REPORT_FILE = process.argv[2] || 'report_rows.json';
+// --- Parsear argumentos ---
+const args = process.argv.slice(2);
+const REPORT_FILE = args.find(a => !a.startsWith('--')) || 'report_rows.json';
+const hasCleanFlag = args.includes('--clean');
+
+// --- Modo de escritura ---
+// Variable de entorno GOOGLE_SHEETS_MODE: "clean" o "append" (default: "clean")
+// También se puede forzar con --clean desde la línea de comandos
+const SHEETS_MODE = hasCleanFlag ? 'clean' : (process.env.GOOGLE_SHEETS_MODE || 'clean');
 
 // --- 1. Validar variables de entorno ---
 const SPREADSHEET_ID = process.env.GOOGLE_SHEETS_ID;
@@ -67,7 +74,7 @@ const auth = new google.auth.GoogleAuth({
 
 const sheets = google.sheets({ version: 'v4', auth });
 
-// --- 5. Preparar datos ---
+// --- 5. Preparar datos (columnas de Tabla gral) ---
 const headers = [
   'Fecha',
   'Producto',
@@ -76,12 +83,11 @@ const headers = [
   'Etapa',
   '# pages',
   'Tipo de fricción',
+  'Origen',
+  'Campaña',
+  'Tiempo real',
   'Detalles',
-  'SessionId',
-  'RecordingUrl',
-  'FrictionScore',
-  'VisualSummary',
-  'Confidence'
+  'RecordingUrl'
 ];
 
 const dataRows = rows.map(r => [
@@ -92,12 +98,11 @@ const dataRows = rows.map(r => [
   r.Etapa || '',
   r['# pages'] ?? 0,
   r['Tipo de fricción'] || '',
+  r.Origen || '',
+  r.Campaña || '',
+  r['Tiempo real'] ?? 0,
   r.Detalles || '',
-  r.SessionId || '',
-  r.RecordingUrl || '',
-  r.FrictionScore ?? 0,
-  r.VisualSummary || '',
-  r.Confidence || ''
+  r.RecordingUrl || ''
 ]);
 
 const allRows = [headers, ...dataRows];
@@ -109,6 +114,7 @@ console.log('Exportar a Google Sheets');
 console.log('========================================\n');
 console.log('Spreadsheet ID:', SPREADSHEET_ID);
 console.log('Pestaña:', SHEET_NAME);
+console.log('Modo:', SHEETS_MODE === 'clean' ? 'CLEAN (limpia datos anteriores)' : 'APPEND (agrega al final)');
 console.log('Filas a escribir:', dataRows.length);
 console.log('');
 
@@ -140,29 +146,73 @@ try {
     range: `${SHEET_NAME}!A1:A1`
   });
 
-  const hasHeader = currentValues.data.values && currentValues.data.values.length > 0;
+  const hasHeader = currentValues.data.values &&
+    currentValues.data.values[0] &&
+    currentValues.data.values[0][0] &&
+    currentValues.data.values[0][0].length > 0;
 
-  if (hasHeader) {
-    // --- APPEND MODE: agregar filas después de las existentes ---
+  if (hasHeader && SHEETS_MODE === 'clean') {
+    // --- CLEAN MODE: limpiar todo debajo del header y escribir datos frescos ---
+    // Obtener cuántas filas hay actualmente
     const existingData = await sheets.spreadsheets.values.get({
       spreadsheetId: SPREADSHEET_ID,
-      range: `${SHEET_NAME}!A1:Z1000`
+      range: `${SHEET_NAME}!A1:Z10000`
     });
     const existingRows = existingData.data.values || [];
-    const startRow = existingRows.length + 1;
-    const endRow = startRow + dataRows.length - 1;
 
+    // Limpiar todas las filas debajo del header (fila 1)
+    if (existingRows.length > 1) {
+      await sheets.spreadsheets.values.clear({
+        spreadsheetId: SPREADSHEET_ID,
+        range: `${SHEET_NAME}!A2:Z${existingRows.length}`
+      });
+      console.log(`🧹 Limpiadas ${existingRows.length - 1} filas anteriores`);
+    }
+
+    // Escribir datos nuevos a partir de fila 2
+    const endRow = 1 + dataRows.length;
     await sheets.spreadsheets.values.update({
       spreadsheetId: SPREADSHEET_ID,
-      range: `${SHEET_NAME}!A${startRow}:M${endRow}`,
+      range: `${SHEET_NAME}!A2:L${endRow}`,
       valueInputOption: 'RAW',
       requestBody: { values: dataRows }
     });
 
+    console.log(`✅ ${dataRows.length} filas escritas a partir de la fila 2`);
+
+  } else if (hasHeader && SHEETS_MODE === 'append') {
+    // --- APPEND MODE: agregar fila en blanco + filas después de las existentes ---
+    const existingData = await sheets.spreadsheets.values.get({
+      spreadsheetId: SPREADSHEET_ID,
+      range: `${SHEET_NAME}!A1:Z10000`
+    });
+    const existingRows = existingData.data.values || [];
+    const blankRow = existingRows.length + 1;
+    const startRow = blankRow + 1;
+    const endRow = startRow + dataRows.length - 1;
+
+    // Escribir fila en blanco como separador
+    await sheets.spreadsheets.values.update({
+      spreadsheetId: SPREADSHEET_ID,
+      range: `${SHEET_NAME}!A${blankRow}:L${blankRow}`,
+      valueInputOption: 'RAW',
+      requestBody: { values: [[]] }
+    });
+
+    // Escribir datos nuevos (sin headers duplicados)
+    await sheets.spreadsheets.values.update({
+      spreadsheetId: SPREADSHEET_ID,
+      range: `${SHEET_NAME}!A${startRow}:L${endRow}`,
+      valueInputOption: 'RAW',
+      requestBody: { values: dataRows }
+    });
+
+    console.log(`✅ Fila en blanco insertada en fila ${blankRow}`);
     console.log(`✅ ${dataRows.length} filas agregadas a partir de la fila ${startRow}`);
+
   } else {
     // --- WRITE MODE: primera escritura, incluir header ---
-    const range = `${SHEET_NAME}!A1:M${allRows.length}`;
+    const range = `${SHEET_NAME}!A1:L${allRows.length}`;
 
     await sheets.spreadsheets.values.update({
       spreadsheetId: SPREADSHEET_ID,
@@ -186,7 +236,7 @@ try {
                 startRowIndex: 0,
                 endRowIndex: 1,
                 startColumnIndex: 0,
-                endColumnIndex: 13
+                endColumnIndex: 12
               },
               cell: {
                 userEnteredFormat: {
@@ -207,6 +257,7 @@ try {
   console.log('✅ Exportación completada');
   console.log(`URL: https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/edit#gid=0`);
   console.log('\nResumen:');
+  console.log('  Modo:', SHEETS_MODE);
   console.log('  Encabezados:', headers.length);
   console.log('  Filas nuevas:', dataRows.length);
   console.log('  Total columnas:', headers.length);
