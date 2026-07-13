@@ -1,0 +1,60 @@
+{
+  "date": "2026-05-13",
+  "totalToday": 31,
+  "newDetected": 0,
+  "groupsToday": {
+    "app.woowtodobien.com": [
+      "https://app.woowtodobien.com/",
+      "https://app.woowtodobien.com/gracias_registro",
+      "https://app.woowtodobien.com/home",
+      "https://app.woowtodobien.com/login",
+      "https://app.woowtodobien.com/vertical/autos/cotizacion",
+      "https://app.woowtodobien.com/vertical/sgmh",
+      "https://app.woowtodobien.com/vertical/sgmh/step2"
+    ],
+    "blog.woowtodobien.com": [
+      "https://blog.woowtodobien.com/servicio-de-mantenimiento-al-hogar-lo-que-aprend%C3%AD-tras-una-mala-experiencia-publicaci%C3%B3n"
+    ],
+    "cotizacionsegurociclistas.woowtodobien.com": [
+      "https://cotizacionsegurociclistas.woowtodobien.com/",
+      "https://cotizacionsegurociclistas.woowtodobien.com/cuestionario",
+      "https://cotizacionsegurociclistas.woowtodobien.com/emision",
+      "https://cotizacionsegurociclistas.woowtodobien.com/gracias-pago/",
+      "https://cotizacionsegurociclistas.woowtodobien.com/pago",
+      "https://cotizacionsegurociclistas.woowtodobien.com/typ"
+    ],
+    "maslow.woowtodobien.com": [
+      "https://maslow.woowtodobien.com/promo-demo"
+    ],
+    "seguroauto.woowtodobien.com": [
+      "https://seguroauto.woowtodobien.com/",
+      "https://seguroauto.woowtodobien.com/chubb",
+      "https://seguroauto.woowtodobien.com/crabi",
+      "https://seguroauto.woowtodobien.com/pago-por-kilometro"
+    ],
+    "segurociclistas.woowtodobien.com": [
+      "https://segurociclistas.woowtodobien.com/",
+      "https://segurociclistas.woowtodobien.com/clupp",
+      "https://segurociclistas.woowtodobien.com/hir"
+    ],
+    "seguromascotas.woowtodobien.com": [
+      "https://seguromascotas.woowtodobien.com/"
+    ],
+    "seguromoto.woowtodobien.com": [
+      "https://seguromoto.woowtodobien.com/"
+    ],
+    "widget-login.woowtodobien.com": [
+      "https://widget-login.woowtodobien.com/"
+    ],
+    "www.woowtodobien.com": [
+      "https://www.woowtodobien.com/",
+      "https://www.woowtodobien.com/seguros/auto",
+      "https://www.woowtodobien.com/seguros/ciclistas",
+      "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios",
+      "https://www.woowtodobien.com/seguros/mascotas",
+      "https://www.woowtodobien.com/seguros/moto"
+    ]
+  },
+  "newGroups": {},
+  "newUrls": []
+}

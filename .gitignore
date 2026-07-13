@@ -9,3 +9,17 @@ last_sessions.json
 mouseflow_sessions_raw.json
 gemini_results.json
 report_rows.json
+
+# Perfiles locales de Google Chrome y depuracion
+chrome-profile/
+chrome-profile-dev/
+chrome-profile-temp/
+
+# Capturas de pantalla y collages de las pruebas
+capturas/*.png
+*.png
+*.html
+
+# Scripts de pruebas temporales
+scratch/
+

@@ -1,0 +1,72 @@
+{
+  "date": "2026-05-12",
+  "totalToday": 19,
+  "newDetected": 6,
+  "groupsToday": {
+    "asistencias.woowtodobien.com": [
+      "https://asistencias.woowtodobien.com/hogar"
+    ],
+    "mascotas.woowtodobien.com": [
+      "https://mascotas.woowtodobien.com/"
+    ],
+    "maslow.woowtodobien.com": [
+      "https://maslow.woowtodobien.com/promo-demo"
+    ],
+    "seguroauto.woowtodobien.com": [
+      "https://seguroauto.woowtodobien.com/"
+    ],
+    "segurociclistas.woowtodobien.com": [
+      "https://segurociclistas.woowtodobien.com/clupp"
+    ],
+    "seguromascotas.woowtodobien.com": [
+      "https://seguromascotas.woowtodobien.com/",
+      "https://seguromascotas.woowtodobien.com/gmx",
+      "https://seguromascotas.woowtodobien.com/gnp"
+    ],
+    "seguromedico.woowtodobien.com": [
+      "https://seguromedico.woowtodobien.com/"
+    ],
+    "seguromoto.woowtodobien.com": [
+      "https://seguromoto.woowtodobien.com/"
+    ],
+    "widget-login-qa.woowtodobien.com": [
+      "https://widget-login-qa.woowtodobien.com/"
+    ],
+    "widget-login.woowtodobien.com": [
+      "https://widget-login.woowtodobien.com/"
+    ],
+    "woowautos.com.mx": [
+      "https://woowautos.com.mx/",
+      "https://woowautos.com.mx/seguro-de-auto/"
+    ],
+    "www.woowtodobien.com": [
+      "https://www.woowtodobien.com/asistencias/tarjeta-de-regalo",
+      "https://www.woowtodobien.com/home",
+      "https://www.woowtodobien.com/seguros/mascotas",
+      "https://www.woowtodobien.com/seguros/mascotas/gnp",
+      "https://www.woowtodobien.com/seguros/vida"
+    ]
+  },
+  "newGroups": {
+    "asistencias.woowtodobien.com": [
+      "https://asistencias.woowtodobien.com/hogar"
+    ],
+    "woowautos.com.mx": [
+      "https://woowautos.com.mx/"
+    ],
+    "www.woowtodobien.com": [
+      "https://www.woowtodobien.com/asistencias/tarjeta-de-regalo",
+      "https://www.woowtodobien.com/home",
+      "https://www.woowtodobien.com/seguros/mascotas/gnp",
+      "https://www.woowtodobien.com/seguros/vida"
+    ]
+  },
+  "newUrls": [
+    "https://asistencias.woowtodobien.com/hogar",
+    "https://woowautos.com.mx/",
+    "https://www.woowtodobien.com/asistencias/tarjeta-de-regalo",
+    "https://www.woowtodobien.com/home",
+    "https://www.woowtodobien.com/seguros/mascotas/gnp",
+    "https://www.woowtodobien.com/seguros/vida"
+  ]
+}

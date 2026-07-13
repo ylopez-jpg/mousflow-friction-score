@@ -1,0 +1,8 @@
+[mcp_servers.mouseflow]
+command = "node"
+args = ["C:/Users/DianaCruzRosales/AppData/Roaming/npm/node_modules/@mouseflow-utils/mouseflow-mcp/dist/index.js"]
+
+[mcp_servers.mouseflow.env]
+MOUSEFLOW_EMAIL = "ylopez@tiprotec.com"
+MOUSEFLOW_API_KEY = "67EB452A143340EEA75B706D75F327A7"
+MOUSEFLOW_DATACENTER = "us"

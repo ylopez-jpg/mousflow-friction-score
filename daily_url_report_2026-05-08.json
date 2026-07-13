@@ -1,0 +1,70 @@
+{
+  "date": "2026-05-08",
+  "totalToday": 33,
+  "newDetected": 0,
+  "groupsToday": {
+    "app.woowtodobien.com": [
+      "https://app.woowtodobien.com/",
+      "https://app.woowtodobien.com/confirmar-registro",
+      "https://app.woowtodobien.com/gracias_registro",
+      "https://app.woowtodobien.com/home",
+      "https://app.woowtodobien.com/login",
+      "https://app.woowtodobien.com/login-provider",
+      "https://app.woowtodobien.com/perfil",
+      "https://app.woowtodobien.com/tutorial",
+      "https://app.woowtodobien.com/vertical/sgmh",
+      "https://app.woowtodobien.com/vertical/sgmh/step2"
+    ],
+    "blog.woowtodobien.com": [
+      "https://blog.woowtodobien.com/servicio-de-mantenimiento-al-hogar-lo-que-aprend%C3%AD-tras-una-mala-experiencia-publicaci%C3%B3n"
+    ],
+    "cotizadorvida.woowtodobien.com": [
+      "https://cotizadorvida.woowtodobien.com/coberturas",
+      "https://cotizadorvida.woowtodobien.com/interno",
+      "https://cotizadorvida.woowtodobien.com/renovacion/NDM1"
+    ],
+    "mascotas.woowtodobien.com": [
+      "https://mascotas.woowtodobien.com/",
+      "https://mascotas.woowtodobien.com/detalles",
+      "https://mascotas.woowtodobien.com/paquetes"
+    ],
+    "maslow.woowtodobien.com": [
+      "https://maslow.woowtodobien.com/promo-demo"
+    ],
+    "seguroauto.woowtodobien.com": [
+      "https://seguroauto.woowtodobien.com/",
+      "https://seguroauto.woowtodobien.com/chubb"
+    ],
+    "segurociclistas.woowtodobien.com": [
+      "https://segurociclistas.woowtodobien.com/",
+      "https://segurociclistas.woowtodobien.com/clupp"
+    ],
+    "seguromascotas.woowtodobien.com": [
+      "https://seguromascotas.woowtodobien.com/",
+      "https://seguromascotas.woowtodobien.com/gnp"
+    ],
+    "seguromedico.woowtodobien.com": [
+      "https://seguromedico.woowtodobien.com/"
+    ],
+    "seguromoto.woowtodobien.com": [
+      "https://seguromoto.woowtodobien.com/"
+    ],
+    "widget-login-qa.woowtodobien.com": [
+      "https://widget-login-qa.woowtodobien.com/"
+    ],
+    "widget-login.woowtodobien.com": [
+      "https://widget-login.woowtodobien.com/"
+    ],
+    "woowautos.com.mx": [
+      "https://woowautos.com.mx/seguro-de-auto/"
+    ],
+    "www.woowtodobien.com": [
+      "https://www.woowtodobien.com/",
+      "https://www.woowtodobien.com/seguros/auto",
+      "https://www.woowtodobien.com/seguros/mascotas",
+      "https://www.woowtodobien.com/seguros/mascotas/gmx"
+    ]
+  },
+  "newGroups": {},
+  "newUrls": []
+}

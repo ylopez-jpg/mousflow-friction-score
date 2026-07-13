@@ -1,0 +1,71 @@
+{
+  "date": "2026-05-11",
+  "totalToday": 20,
+  "newDetected": 4,
+  "groupsToday": {
+    "app.woowtodobien.com": [
+      "https://app.woowtodobien.com/gracias_registro",
+      "https://app.woowtodobien.com/login",
+      "https://app.woowtodobien.com/vertical/sgmh",
+      "https://app.woowtodobien.com/vertical/sgmh/step2"
+    ],
+    "blog.woowtodobien.com": [
+      "https://blog.woowtodobien.com/servicio-de-mantenimiento-al-hogar-lo-que-aprend%C3%AD-tras-una-mala-experiencia-publicaci%C3%B3n"
+    ],
+    "frontdev.woowtodobien.com": [
+      "https://frontdev.woowtodobien.com/"
+    ],
+    "seguroauto.woowtodobien.com": [
+      "https://seguroauto.woowtodobien.com/",
+      "https://seguroauto.woowtodobien.com/crabi",
+      "https://seguroauto.woowtodobien.com/pago-por-kilometro"
+    ],
+    "segurociclistas.woowtodobien.com": [
+      "https://segurociclistas.woowtodobien.com/",
+      "https://segurociclistas.woowtodobien.com/clupp"
+    ],
+    "segurodeportivo.woowtodobien.com": [
+      "https://segurodeportivo.woowtodobien.com/"
+    ],
+    "seguromascotas.woowtodobien.com": [
+      "https://seguromascotas.woowtodobien.com/",
+      "https://seguromascotas.woowtodobien.com/gnp"
+    ],
+    "seguromedico.woowtodobien.com": [
+      "https://seguromedico.woowtodobien.com/"
+    ],
+    "seguromoto.woowtodobien.com": [
+      "https://seguromoto.woowtodobien.com/"
+    ],
+    "widget-login.woowtodobien.com": [
+      "https://widget-login.woowtodobien.com/"
+    ],
+    "widgetsimuladorgmh.woowtodobien.com": [
+      "https://widgetsimuladorgmh.woowtodobien.com/"
+    ],
+    "woowautos.com.mx": [
+      "https://woowautos.com.mx/seguro-de-auto/"
+    ],
+    "www.woowtodobien.com": [
+      "https://www.woowtodobien.com/"
+    ]
+  },
+  "newGroups": {
+    "frontdev.woowtodobien.com": [
+      "https://frontdev.woowtodobien.com/"
+    ],
+    "seguroauto.woowtodobien.com": [
+      "https://seguroauto.woowtodobien.com/crabi",
+      "https://seguroauto.woowtodobien.com/pago-por-kilometro"
+    ],
+    "widgetsimuladorgmh.woowtodobien.com": [
+      "https://widgetsimuladorgmh.woowtodobien.com/"
+    ]
+  },
+  "newUrls": [
+    "https://frontdev.woowtodobien.com/",
+    "https://seguroauto.woowtodobien.com/crabi",
+    "https://seguroauto.woowtodobien.com/pago-por-kilometro",
+    "https://widgetsimuladorgmh.woowtodobien.com/"
+  ]
+}
