@@ -93,11 +93,30 @@ function hasHighFriction(session) {
 
 // --- 4. Normalizar sesión filtrada ---
 function normalizeFilteredSession(session) {
+  // Convertir variables de array a objeto si es necesario
+  let variablesObj = {};
+  const rawVars = session?.variables || [];
+  if (Array.isArray(rawVars)) {
+    for (const v of rawVars) {
+      const parts = String(v).split('=');
+      if (parts.length >= 2) {
+        variablesObj[parts[0]] = parts.slice(1).join('=');
+      }
+    }
+  } else if (rawVars && typeof rawVars === 'object') {
+    variablesObj = rawVars;
+  }
+
+  const pViews = session?.pageViews || [];
+  const vUrls = session?.visitedUrls && session.visitedUrls.length > 0
+    ? session.visitedUrls
+    : pViews.map(pv => pv.uri);
+
   return {
     sessionId:       session?.sessionId        || session?.id        || null,
     recordingUrl:    session?.recordingUrl     || session?.playbackUrl  || null,
-    date:            session?.date             || null,
-    frictionScore:   session?.frictionScore    ?? 0,
+    date:            session?.date             || session?.created   || null,
+    frictionScore:   session?.frictionScore    ?? session?.friction  ?? 0,
     frictionLabel:   session?.frictionLabel    || 'unknown',
     frictionEvents:  session?.frictionEvents   || [],
     device:          session?.device           || null,
@@ -105,17 +124,17 @@ function normalizeFilteredSession(session) {
     osVersion:       session?.osVersion        || null,
     browser:         session?.browser          || null,
     browserVersion:  session?.browserVersion   || null,
-    pagesCount:      session?.pagesCount       ?? 0,
-    visitedUrls:     session?.visitedUrls      || [],
+    pagesCount:      session?.pagesCount       ?? session?.pages     ?? pViews.length ?? 0,
+    visitedUrls:     vUrls,
     duration:        session?.duration         ?? 0,
     engagementTime:  session?.engagementTime   ?? 0,
     tags:            session?.tags             || [],
     city:            session?.city             || null,
     referrer:        session?.referrer         || null,
     referrerType:    session?.referrerType     || 'unknown',
-    variables:       session?.variables        || {},
+    variables:       variablesObj,
     screenRes:       session?.screenRes        || null,
-    entryUrl:        session?.entryUrl         || null,
+    entryUrl:        session?.entryUrl         || (pViews[0] ? pViews[0].uri : null),
     entryPage:       session?.entryPage        || null,
     mediaUrl:        session?.mediaUrl         || session?.recordingUrl || null,
     hasMedia:        Boolean(session?.hasMedia  || session?.recordingUrl),
@@ -123,10 +142,53 @@ function normalizeFilteredSession(session) {
   };
 }
 
-// --- 5. Filtrar y ordenar por friction score descendente ---
-const filteredAll = sessions.filter(hasHighFriction).map(normalizeFilteredSession);
+function inferEtapa(session) {
+  const urls = (session?.visitedUrls || []).join(' ').toLowerCase();
+  const raw = JSON.stringify(session?.raw || {}).toLowerCase();
+  const combined = urls + ' ' + raw;
+
+  const postRegistro = ['registro', 'signup', 'login', 'cotizacion', 'quote', 'form', 'checkout'];
+  if (postRegistro.some(term => combined.includes(term))) {
+    return 'Después de registro';
+  }
+  return 'Antes de registro';
+}
+
+// --- 5. Filtrar y ordenar con priorización de etapa y eliminación de falsos positivos ---
+const filteredAll = sessions
+  .filter(hasHighFriction)
+  .map(normalizeFilteredSession)
+  .map(s => ({
+    ...s,
+    etapa: inferEtapa(s)
+  }))
+  .filter(s => {
+    // Evitar falsos positivos (falsos abandonos):
+    // Si duró menos de 15 segundos y solo vio 1 página, sin tags de fricción explícitos (rage/dead click)
+    // y con un score menor a 2, se descarta como rebote normal.
+    const isShortBounce = s.engagementTime < 15000 && s.pagesCount <= 1;
+    const hasExplicitFriction = s.tags.some(t => ['dead-click', 'click-rage', 'rage', 'dead'].includes(t.toLowerCase())) ||
+                                s.frictionScore >= 2;
+    
+    if (isShortBounce && !hasExplicitFriction) {
+      return false; // Excluir falso positivo
+    }
+    return true;
+  });
+
 const filtered = filteredAll
-  .sort((a, b) => (b.frictionScore ?? 0) - (a.frictionScore ?? 0))
+  .sort((a, b) => {
+    // Prioridad 1: "Después de registro"
+    const aPost = a.etapa === 'Después de registro' ? 1 : 0;
+    const bPost = b.etapa === 'Después de registro' ? 1 : 0;
+    if (bPost !== aPost) return bPost - aPost;
+    
+    // Prioridad 2: Friction Score descendente
+    if (b.frictionScore !== a.frictionScore) return b.frictionScore - a.frictionScore;
+    
+    // Prioridad 3: Tiempo de interacción descendente
+    return b.engagementTime - a.engagementTime;
+  })
   .slice(0, LIMIT);
 
 // --- 6. Guardar resultado ---

@@ -1,91 +1,158 @@
 {
-  "generatedAt": "2026-07-08T18:52:09.786Z",
-  "totalSessions": 3,
-  "collagesCreated": 2,
-  "errors": 1,
+  "generatedAt": "2026-07-14T16:09:30.309Z",
+  "totalSessions": 10,
+  "collagesCreated": 10,
+  "errors": 0,
   "captures": [
     {
-      "sessionId": "e5260b6f749825fdafddc1e19f8fad09",
+      "sessionId": "fdad634fe16d81781894b67226004c40",
       "device": "Phone",
       "os": "Android",
-      "browser": "Facebook App 567.1.0.52.74",
+      "browser": "Android WebView",
       "screenshotsCount": 3,
-      "collagePath": "capturas\\e5260b6f749825fdafddc1e19f8fad09_recording_collage.png",
+      "collagePath": "capturas/fdad634fe16d81781894b67226004c40_recording_collage.png",
       "collageWidth": 1280,
       "collageHeight": 2416,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/e5260b6f749825fdafddc1e19f8fad09/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/e5260b6f749825fdafddc1e19f8fad09/play",
-      "frictionScore": 4,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/woow-pass",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/woow-pass",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/ciclistas",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/ciclistas",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/celular",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/celular",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 71675,
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/woow-pass"
-        },
-        {
-          "time": 99876,
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/ciclistas"
-        },
-        {
-          "time": 313194,
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios"
-        }
-      ],
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/fdad634fe16d81781894b67226004c40/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/fdad634fe16d81781894b67226004c40/play",
+      "frictionScore": 15,
+      "frictionEvents": [],
+      "eventTimestamps": [],
       "screenshotLabels": [
-        "antes_67s",
-        "durante_72s_dead-click",
-        "despues_77s"
+        "momento1_0s",
+        "momento2_654s",
+        "momento3_1309s"
       ],
       "tags": [
-        "dead-click"
+        "dead-click",
+        "form-interact",
+        "click-rage"
+      ],
+      "pagesCount": 8,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true
+      }
+    },
+    {
+      "sessionId": "37acbeea35ed9a6f5d425b211b8fb69a",
+      "device": "Phone",
+      "os": "iOS",
+      "browser": "Safari mobile",
+      "screenshotsCount": 3,
+      "collagePath": "capturas/37acbeea35ed9a6f5d425b211b8fb69a_recording_collage.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/37acbeea35ed9a6f5d425b211b8fb69a/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/37acbeea35ed9a6f5d425b211b8fb69a/play",
+      "frictionScore": 14,
+      "frictionEvents": [],
+      "eventTimestamps": [],
+      "screenshotLabels": [
+        "momento1_0s",
+        "momento2_90s",
+        "momento3_180s"
+      ],
+      "tags": [
+        "bounce",
+        "speed-browsing",
+        "dead-click",
+        "form-interact",
+        "submit"
+      ],
+      "pagesCount": 25,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true
+      }
+    },
+    {
+      "sessionId": "3bddaf27fe26139fdd8bf48bf33e53e6",
+      "device": "Phone",
+      "os": "Android",
+      "browser": "Facebook App",
+      "screenshotsCount": 3,
+      "collagePath": "capturas/3bddaf27fe26139fdd8bf48bf33e53e6_recording_collage.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/3bddaf27fe26139fdd8bf48bf33e53e6/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/3bddaf27fe26139fdd8bf48bf33e53e6/play",
+      "frictionScore": 7,
+      "frictionEvents": [],
+      "eventTimestamps": [],
+      "screenshotLabels": [
+        "momento1_0s",
+        "momento2_105s",
+        "momento3_211s"
+      ],
+      "tags": [
+        "form-interact",
+        "dead-click",
+        "click-error"
+      ],
+      "pagesCount": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true
+      }
+    },
+    {
+      "sessionId": "4ea30b79c340e58a0b2fb996325dd241",
+      "device": "Phone",
+      "os": "iOS",
+      "browser": "Safari mobile",
+      "screenshotsCount": 3,
+      "collagePath": "capturas/4ea30b79c340e58a0b2fb996325dd241_recording_collage.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/4ea30b79c340e58a0b2fb996325dd241/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/4ea30b79c340e58a0b2fb996325dd241/play",
+      "frictionScore": 4,
+      "frictionEvents": [],
+      "eventTimestamps": [],
+      "screenshotLabels": [
+        "momento1_0s",
+        "momento2_82s",
+        "momento3_164s"
+      ],
+      "tags": [
+        "dead-click",
+        "speed-browsing"
+      ],
+      "pagesCount": 8,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true
+      }
+    },
+    {
+      "sessionId": "17b3ee9ccbd3631b5493e8287b803d45",
+      "device": "Phone",
+      "os": "iOS",
+      "browser": "Safari mobile",
+      "screenshotsCount": 3,
+      "collagePath": "capturas/17b3ee9ccbd3631b5493e8287b803d45_recording_collage.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/17b3ee9ccbd3631b5493e8287b803d45/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/17b3ee9ccbd3631b5493e8287b803d45/play",
+      "frictionScore": 4,
+      "frictionEvents": [],
+      "eventTimestamps": [],
+      "screenshotLabels": [
+        "momento1_0s",
+        "momento2_50s",
+        "momento3_100s"
+      ],
+      "tags": [
+        "dead-click",
+        "submit",
+        "bounce",
+        "form-interact"
       ],
       "pagesCount": 9,
       "viewport": {
@@ -95,40 +162,155 @@
       }
     },
     {
-      "sessionId": "0c19d7b0c2ab422540e4075276e55d20",
+      "sessionId": "0de827c392d8845bcb0324b7be001523",
       "device": "Phone",
       "os": "Android",
       "browser": "Android WebView",
       "screenshotsCount": 3,
-      "collagePath": "capturas\\0c19d7b0c2ab422540e4075276e55d20_recording_collage.png",
+      "collagePath": "capturas/0de827c392d8845bcb0324b7be001523_recording_collage.png",
       "collageWidth": 1280,
       "collageHeight": 2416,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/0c19d7b0c2ab422540e4075276e55d20/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/0c19d7b0c2ab422540e4075276e55d20/play",
-      "frictionScore": 2,
-      "frictionEvents": [
-        {
-          "type": "bounce",
-          "page": "https://app.woowtodobien.com/home",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 2,
-          "page": "https://app.woowtodobien.com/home",
-          "source": "pageView"
-        }
-      ],
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/0de827c392d8845bcb0324b7be001523/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/0de827c392d8845bcb0324b7be001523/play",
+      "frictionScore": 3,
+      "frictionEvents": [],
       "eventTimestamps": [],
       "screenshotLabels": [
         "momento1_0s",
-        "momento2_3s",
-        "momento3_7s"
+        "momento2_319s",
+        "momento3_639s"
       ],
       "tags": [
+        "dead-click"
+      ],
+      "pagesCount": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true
+      }
+    },
+    {
+      "sessionId": "7e893c62f09c4e1b7d90f448292565ac",
+      "device": "Phone",
+      "os": "Android",
+      "browser": "Chrome Mobile",
+      "screenshotsCount": 3,
+      "collagePath": "capturas/7e893c62f09c4e1b7d90f448292565ac_recording_collage.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/7e893c62f09c4e1b7d90f448292565ac/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/7e893c62f09c4e1b7d90f448292565ac/play",
+      "frictionScore": 3,
+      "frictionEvents": [],
+      "eventTimestamps": [],
+      "screenshotLabels": [
+        "momento1_0s",
+        "momento2_687s",
+        "momento3_1374s"
+      ],
+      "tags": [
+        "mouse-out",
+        "submit",
+        "dead-click",
+        "form-interact",
         "bounce"
       ],
-      "pagesCount": 2,
+      "pagesCount": 18,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true
+      }
+    },
+    {
+      "sessionId": "31d1665acbd8d9ef58fef3e723c5eec0",
+      "device": "Phone",
+      "os": "Android",
+      "browser": "Facebook App",
+      "screenshotsCount": 3,
+      "collagePath": "capturas/31d1665acbd8d9ef58fef3e723c5eec0_recording_collage.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/31d1665acbd8d9ef58fef3e723c5eec0/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/31d1665acbd8d9ef58fef3e723c5eec0/play",
+      "frictionScore": 3,
+      "frictionEvents": [],
+      "eventTimestamps": [],
+      "screenshotLabels": [
+        "momento1_0s",
+        "momento2_90s",
+        "momento3_180s"
+      ],
+      "tags": [
+        "mouse-out",
+        "bounce",
+        "dead-click",
+        "form-interact"
+      ],
+      "pagesCount": 11,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true
+      }
+    },
+    {
+      "sessionId": "afb2a7ed396aca24bc25f69779648d72",
+      "device": "Phone",
+      "os": "iOS",
+      "browser": "Safari mobile",
+      "screenshotsCount": 3,
+      "collagePath": "capturas/afb2a7ed396aca24bc25f69779648d72_recording_collage.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/afb2a7ed396aca24bc25f69779648d72/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/afb2a7ed396aca24bc25f69779648d72/play",
+      "frictionScore": 3,
+      "frictionEvents": [],
+      "eventTimestamps": [],
+      "screenshotLabels": [
+        "momento1_0s",
+        "momento2_60s",
+        "momento3_120s"
+      ],
+      "tags": [
+        "submit",
+        "speed-browsing",
+        "form-interact",
+        "dead-click"
+      ],
+      "pagesCount": 10,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true
+      }
+    },
+    {
+      "sessionId": "8821f9e1ffce4aabbd42b3a9299cbc59",
+      "device": "Phone",
+      "os": "iOS",
+      "browser": "Google App",
+      "screenshotsCount": 3,
+      "collagePath": "capturas/8821f9e1ffce4aabbd42b3a9299cbc59_recording_collage.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/8821f9e1ffce4aabbd42b3a9299cbc59/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/8821f9e1ffce4aabbd42b3a9299cbc59/play",
+      "frictionScore": 3,
+      "frictionEvents": [],
+      "eventTimestamps": [],
+      "screenshotLabels": [
+        "momento1_0s",
+        "momento2_10s",
+        "momento3_20s"
+      ],
+      "tags": [
+        "dead-click",
+        "speed-browsing"
+      ],
+      "pagesCount": 5,
       "viewport": {
         "width": 390,
         "height": 844,
@@ -136,10 +318,5 @@
       }
     }
   ],
-  "errorLog": [
-    {
-      "sessionId": "c5219abb149092faf123cc51dbc01890",
-      "reason": "Sin capturas"
-    }
-  ]
+  "errorLog": []
 }

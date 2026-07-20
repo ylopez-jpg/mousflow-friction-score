@@ -27,6 +27,14 @@ El proyecto funciona en base a tres pasos principales orquestados:
 
 ## Reglas de Negocio del Análisis Inteligente (Paso 3)
 
+- **Conocimiento de Dominio WOOW**: SIEMPRE consultar el skill `mouseflow-ux-analysis` antes de generar análisis. Contiene el mapeo de colores a productos, filtros de falsos positivos, benchmarks de duración, y guía de tono.
+- **Clasificación de Producto por Color**: Rosa = Asistencias, Azul = Autos, Verde = Mascotas. Si las capturas de pantalla muestran un color de fondo rosa, el producto es Asistencias aunque la campaña o URL diga "autos". El color visual SIEMPRE tiene precedencia sobre la metadata.
+- **Filtro de Testers Internos**: Descartar automáticamente sesiones con patrones de QA: llenado de formularios a velocidad sobrehumana, URLs de `/woow-pass/soy-mas`, carritos con 5+ productos idénticos, alternancia registro-login 10+ veces en <60s. Marcar con "🔇 Sesión descartada — patrón de tester interno / QA."
+- **Detección de Fraude**: Cuando un usuario explota promociones de WOPAs o registra múltiples cuentas desde la misma sesión, NO es un issue de UX. Marcar con "⚠️ Posible intento de fraude — requiere revisión manual del equipo de negocio."
+- **Tono Profesional, No Dramático**: Prohibido usar adjetivos como "altamente errático", "intento desesperado", "comportamiento caótico", "imperativo", "crítico". Usar lenguaje factual y comparativo: "El usuario visitó 8 páginas en 2 min 48 s (promedio esperado: 4 páginas en 90 s)."
+- **Tiempo en Formato Humano**: Siempre convertir segundos a formato legible: "3 min 29 s", no "209 segundos". Incluir la referencia del promedio esperado por vertical.
+- **Prioridad Post-Registro**: Enfocar el análisis en lo que ocurre DESPUÉS del registro o login. La fricción pre-registro es secundaria y debe ir al fondo del reporte.
+- **Detección de Patrones Repetidos**: Cuando 3+ sesiones muestren el mismo patrón de fricción (mismo producto + misma etapa + mismo tipo), consolidar en un hallazgo único con conteo de volumen y escalar automáticamente a confianza "alta".
 - **Ignorar Regresos al Inicio**: Si el usuario vuelve a la pantalla de inicio (ej: `/`, `/clupp`, o URLs marcadas como "home" o "inicio"), **bajo ninguna circunstancia** se debe calificar como "Retroceso" ni como "mala experiencia de usuario". Es un comportamiento de navegación esperado.
 - **No inventar secretos**: Nunca mostrar secretos completos en consola.
 - **Sin datos ficticios**: No inventar datos.

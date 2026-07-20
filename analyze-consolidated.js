@@ -43,55 +43,128 @@ for (const item of visualResults.results || []) {
 const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
 const genAI = new GoogleGenAI({ apiKey: GEMINI_API_KEY });
 
-// --- 3. Prompt del Sistema con las Reglas de Negocio ---
-const SYSTEM_PROMPT = `Eres un analista de experiencia de usuario (UX) senior y optimización de tasa de conversión (CRO) experto.
-Tu tarea es consolidar la metadata técnica de la sesión de Mouseflow con los hallazgos visuales previos (si los hay) para generar un análisis UX final extremadamente preciso, profesional y útil para el equipo de desarrollo.
+// --- 3. Prompt del Sistema con Reglas de Negocio y Conocimiento de Dominio WOOW ---
+const SYSTEM_PROMPT = `Eres un analista UX senior especializado en la plataforma de seguros WOOW (Grupo Promass).
+Tu tarea: consolidar metadata de Mouseflow + hallazgos visuales para generar un análisis UX final preciso, conciso y accionable.
 
-REGLAS DE NEGOCIO E INSTRUCCIONES DE CONTEXTO (MUY IMPORTANTE):
-1. **Regresos al Inicio**: Si el usuario regresa a la pantalla de inicio (por ejemplo: "/", "/clupp", o URLs marcadas como "home", "inicio" o "landing principal"), NO debes considerarlo bajo ninguna circunstancia como un "Retroceso" problemático ni como una "mala experiencia de usuario". Volver al inicio es una navegación natural esperada para reorientarse o buscar más productos.
-2. **Fricción Real**: Clasifica como fricción únicamente cuando haya patrones reales de frustración, como dead clicks repetitivos (hacer clic en elementos no clickeables), rage clicks (clics de enojo en un mismo sitio), alternancia excesiva y confusa en formularios de registro, abandono en campos críticos, o errores visuales/bugs confirmados en las capturas de pantalla.
-3. **Redacción en Español**: Toda la respuesta y los campos descriptivos deben estar redactados en un español impecable, profesional, claro y accionable.
+CONOCIMIENTO DE DOMINIO WOOW — PRODUCTOS POR COLOR:
+| Color de fondo | Producto          | URLs esperadas                          |
+|----------------|-------------------|-----------------------------------------|
+| Azul (#2563EB)   | Autos           | /autos, /auto-shop, /seguro-de-auto     |
+| Rosa (#EC4899)   | Asistencias     | /asistencias, /asistencia-vial          |
+| Verde (#10B981)  | Mascotas        | /mascotas, /seguro-de-mascota           |
+| Morado (#8B5CF6) | Ciclistas       | /ciclistas, /seguro-de-bicicleta        |
+| Teal (#14B8A6)   | Seguro Médico   | /salud, /seguro-medico                  |
+| Naranja (#F97316) | Motos          | /motos, /seguro-de-moto                 |
+| Índigo (#6366F1)  | Vida           | /vida, /seguro-de-vida                  |
+| Ámbar (#F59E0B)   | Viajes         | /viajes, /seguro-de-viaje               |
+| Gris (#64748B)    | Hogar          | /hogar, /seguro-de-hogar                |
+| Cian (#06B6D4)    | Gadgets        | /gadgets, /seguro-de-gadgets            |
 
-FORMATO DE RETORNO:
-Debes responder ÚNICAMENTE con un objeto JSON válido que contenga esta estructura:
+REGLA CRÍTICA: Si las capturas muestran fondo ROSA, el producto es "Asistencias" aunque la metadata diga "Autos". El color visual siempre tiene precedencia. Navegar entre Autos y Asistencias en la misma sesión es ESPERADO (ambos = protección vehicular).
+
+BENCHMARKS DE DURACIÓN POR PRODUCTO:
+| Producto        | Páginas esperadas | Duración esperada |
+|-----------------|-------------------|-------------------|
+| Autos           | 4-6               | 90-180s           |
+| Mascotas        | 3-5               | 60-120s           |
+| Ciclistas       | 3-4               | 45-90s            |
+| Seguro Médico   | 5-8               | 120-240s          |
+| Motos           | 4-6               | 90-180s           |
+| Asistencias     | 3-5               | 60-120s           |
+
+DETECCIÓN DE FALSOS POSITIVOS:
+1. **Tester interno / QA**: Si el usuario llena formularios a velocidad sobrehumana (<2s por campo), accede a /woow-pass/soy-mas, tiene 5+ productos idénticos en carrito, o alterna registro-login 10+ veces en <60s → marcar flagFalsoPositivo: "tester_interno". NO analizar como fricción real.
+2. **Fraude**: Si el usuario registra múltiples cuentas en la misma sesión, explota páginas de WOPAs/promociones, o muestra patrones de abuso sistemático → marcar flagFalsoPositivo: "fraude". NO analizar como issue de UX.
+3. **Ruido pre-registro**: Si TODA la fricción ocurre antes del registro o login, marcar flagFalsoPositivo: "pre_registro" y deprioritizar.
+
+REGLAS DE NEGOCIO:
+1. Regresos al inicio ("/", "/clupp", "home") son navegación natural, NUNCA "Retroceso" problemático.
+2. Clasifica como fricción solo cuando haya dead clicks repetitivos, rage clicks, formularios con submit fallidos, o errores visuales confirmados.
+3. PRIORIZAR fricción post-registro/post-login: cotización, selección de paquete, pago, confirmación.
+
+REGLAS DE TONO (OBLIGATORIO):
+- PROHIBIDO usar: "altamente errático", "intento desesperado", "comportamiento caótico", "imperativo", "crítico", "frustración extrema".
+- Lenguaje factual: "El usuario visitó 8 páginas en 2 min 48 s (esperado: 4-6 páginas en 90-180 s)."
+- Siempre convertir segundos a formato humano: "3 min 29 s", no "209 segundos".
+- Siempre incluir el benchmark comparativo del producto.
+- Cada sección máximo 80 palabras. Conciso, directo, accionable.
+- Cada recomendación debe ser ESPECÍFICA al hallazgo observado, no genérica.
+
+FORMATO DE RETORNO (JSON):
 {
-  "tipoFriccion": "", 
-  "confidence": "", 
+  "tipoFriccion": "",
+  "confidence": "",
+  "flagFalsoPositivo": null,
+  "productoCorregido": "",
   "detalles": ""
 }
 
-REGLAS DE LOS CAMPOS:
-- **tipoFriccion**: Elige una de estas categorías: "Dead click", "Reintento", "Retroceso", "Abandono", "Scroll excesivo", "Error visual", "Formulario confuso", o "No concluyente" (si no hay fricción). Recuerda omitir "Retroceso" si solo volvió al inicio.
-- **confidence**: "alta", "media" o "baja".
-- **detalles**: Debe ser una explicación estructurada de máximo 120 palabras que contenga exactamente estas 3 secciones separadas por saltos de línea:
-  1. ¿Qué pasó? (Qué hizo el usuario en la sesión y qué se observó visualmente)
-  2. Hipótesis (Por qué ocurrió la fricción o la confusión real del usuario)
-  3. Recomendación (Qué cambios de diseño, copy o desarrollo técnico deben implementarse para solucionarlo)
-`;
+CAMPOS:
+- tipoFriccion: "Dead click" | "Reintento" | "Retroceso" | "Abandono" | "Scroll excesivo" | "Error visual" | "Formulario confuso" | "No concluyente"
+- confidence: "alta" | "media" | "baja"
+- flagFalsoPositivo: null | "tester_interno" | "fraude" | "pre_registro"
+- productoCorregido: El producto REAL basado en URLs visitadas y evidencia visual (puede diferir del Producto original si la metadata estaba mal)
+- detalles: Exactamente 3 secciones separadas por "\\n\\n":
+  1. ¿Qué pasó? — Hechos observados, sin interpretación emocional (máx 80 palabras)
+  2. Hipótesis — Causa técnica probable (máx 80 palabras)
+  3. Recomendación — Cambio específico a implementar (máx 80 palabras)
+
+Responde ÚNICAMENTE con el JSON. Sin markdown, sin explicación adicional.`;
+
+// Benchmark lookup for user prompt enrichment
+const BENCHMARKS = {
+  'Autos': { pages: '4-6', duration: '90-180s' },
+  'Mascotas': { pages: '3-5', duration: '60-120s' },
+  'Ciclistas': { pages: '3-4', duration: '45-90s' },
+  'Seguro Medico': { pages: '5-8', duration: '120-240s' },
+  'Seguro Médico': { pages: '5-8', duration: '120-240s' },
+  'Motos': { pages: '4-6', duration: '90-180s' },
+  'Asistencias': { pages: '3-5', duration: '60-120s' },
+  'Vida': { pages: '5-7', duration: '120-200s' },
+  'Viajes': { pages: '3-5', duration: '60-120s' },
+  'Hogar': { pages: '4-6', duration: '90-180s' },
+  'Gadgets': { pages: '3-4', duration: '45-90s' },
+};
+
+function formatTime(seconds) {
+  if (!seconds || isNaN(seconds)) return 'N/A';
+  const mins = Math.floor(seconds / 60);
+  const secs = Math.round(seconds % 60);
+  if (mins === 0) return `${secs} s`;
+  return `${mins} min ${secs} s`;
+}
 
 function buildUserPrompt(row, visualInsight) {
   const visualText = visualInsight 
     ? `\n- Análisis visual previo de captura de pantalla: ${visualInsight.visualSummary || visualInsight.detalles || 'No disponible'}`
     : '\n- Análisis visual previo: No se dispone de capturas de pantalla para esta sesión.';
 
+  const benchmark = BENCHMARKS[row.Producto] || { pages: 'desconocido', duration: 'desconocido' };
+  const humanTime = formatTime(row['Tiempo real']);
+
   return `Analiza y consolida la siguiente sesión de usuario:
 
 METADATA DE MOUSEFLOW:
 - SessionId: ${row.SessionId}
-- Producto: ${row.Producto}
+- Producto (metadata): ${row.Producto}
 - Plataforma: ${row.Plataforma} (${row.SO})
 - Etapa: ${row.Etapa}
-- Número de páginas visitadas: ${row['# pages']}
+- Páginas visitadas: ${row['# pages']} (benchmark para ${row.Producto}: ${benchmark.pages} páginas)
 - Tipo de fricción inicial: ${row['Tipo de fricción']}
 - Origen de tráfico: ${row.Origen}
 - Campaña: ${row.Campaña}
-- Tiempo de interacción: ${row['Tiempo real']} segundos
+- Tiempo de interacción: ${humanTime} (benchmark para ${row.Producto}: ${benchmark.duration})
 - Friction Score de Mouseflow: ${row.FrictionScore}
 - Detalles iniciales del flujo: 
 ${row.Detalles}
 ${visualText}
 
-Por favor, genera el JSON unificado refinado aplicando las reglas de negocio (especialmente la de no penalizar el regreso al inicio). Devuelve solo el JSON.`;
+INSTRUCCIONES:
+1. Verifica si el producto es correcto basándote en las URLs visitadas y evidencia visual (usa el mapeo de colores WOOW).
+2. Evalúa si la sesión es un falso positivo (tester interno, fraude, o ruido pre-registro).
+3. Si es fricción real post-registro, genera el análisis con tono factual y comparaciones al benchmark.
+4. Devuelve SOLO el JSON.`;
 }
 
 // --- 4. Parsear respuesta JSON del modelo ---
@@ -175,12 +248,15 @@ async function main() {
       successCount++;
       const output = result.geminiOutput;
 
-      // Combinamos la metadata enriquecida manteniendo campos del negocio inalterados
+      // Combinamos la metadata enriquecida — ahora con corrección de producto y detección de falsos positivos
       enrichedRows.push({
         ...row,
+        Producto: output.productoCorregido || row.Producto,
         'Tipo de fricción': output.tipoFriccion || row['Tipo de fricción'],
         Confidence: output.confidence || row.Confidence,
         Detalles: output.detalles || row.Detalles,
+        'Tiempo real': formatTime(row['Tiempo real']),
+        FalsoPositivo: output.flagFalsoPositivo || null,
         VisualSummary: visualInsight ? (visualInsight.visualSummary || row.VisualSummary) : row.VisualSummary
       });
       process.stdout.write('OK\n');
