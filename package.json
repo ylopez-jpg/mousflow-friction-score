@@ -25,7 +25,10 @@
     "pipeline": "node run-pipeline.js",
     "pipeline:fast": "node run-pipeline.js --fast",
     "pipeline:range:two-per-day": "node run-pipeline-range-two-per-day.js",
-    "pipeline:range:three-per-day": "node run-pipeline-range-three-per-day.js"
+    "pipeline:range:three-per-day": "node run-pipeline-range-three-per-day.js",
+    "report:generate": "node generate_dynamic_report.mjs",
+    "report:interactive": "node fetch_recent_20.mjs && node generate_dynamic_report.mjs",
+    "report:generate-only": "node generate_dynamic_report.mjs"
   },
   "dependencies": {
     "@google/genai": "^1.51.0",
