@@ -1,0 +1,1526 @@
+{
+  "fetchedAt": "2026-07-21T18:08:40.059Z",
+  "totalForms": 20,
+  "forms": [
+    {
+      "formId": "jOYt35IX5E-ZkkXYRXt6oA",
+      "alias": "Sign up - Moto",
+      "url": "www.woowtodobien.com/seguros/moto",
+      "category": "Motos (/seguros/moto)",
+      "visits": 3572,
+      "interactions": 106,
+      "interactionRate": "2.97%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "terms (74 abandons)",
+      "fields": [
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 71,
+          "avgTimeMs": 1415,
+          "startTimeMs": 68180,
+          "droppedCount": 74,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 85,
+          "avgTimeMs": 5863,
+          "startTimeMs": 26334,
+          "droppedCount": 13,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 70,
+          "avgTimeMs": 13472,
+          "startTimeMs": 55017,
+          "droppedCount": 10,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 82,
+          "avgTimeMs": 9916,
+          "startTimeMs": 40623,
+          "droppedCount": 6,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 84,
+          "avgTimeMs": 5839,
+          "startTimeMs": 38383,
+          "droppedCount": 2,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 86,
+          "avgTimeMs": 4872,
+          "startTimeMs": 31553,
+          "droppedCount": 1,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "7-ZTBUb_MkuXMkqZuEezhg",
+      "alias": "Sign up - Ciclistas",
+      "url": "www.woowtodobien.com/seguros/ciclistas",
+      "category": "Ciclistas (/seguros/ciclistas)",
+      "visits": 1999,
+      "interactions": 48,
+      "interactionRate": "2.40%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "terms (31 abandons)",
+      "fields": [
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 31,
+          "avgTimeMs": 1211,
+          "startTimeMs": 49869,
+          "droppedCount": 31,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 36,
+          "avgTimeMs": 5103,
+          "startTimeMs": 16568,
+          "droppedCount": 12,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 31,
+          "avgTimeMs": 13791,
+          "startTimeMs": 39643,
+          "droppedCount": 3,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 35,
+          "avgTimeMs": 5076,
+          "startTimeMs": 20586,
+          "droppedCount": 1,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 32,
+          "avgTimeMs": 5946,
+          "startTimeMs": 25221,
+          "droppedCount": 1,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 34,
+          "avgTimeMs": 10801,
+          "startTimeMs": 28583,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "gW3CmszsHESOHgTnTXKIug",
+      "alias": "Sign up - Deportivo",
+      "url": "www.woowtodobien.com/seguros/deportivo",
+      "category": "woowtodobien.com/seguros/deportivo",
+      "visits": 390,
+      "interactions": 7,
+      "interactionRate": "1.79%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "terms (4 abandons)",
+      "fields": [
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 4,
+          "avgTimeMs": 0,
+          "startTimeMs": 52942,
+          "droppedCount": 4,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 4,
+          "avgTimeMs": 4389,
+          "startTimeMs": 23941,
+          "droppedCount": 3,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 4,
+          "avgTimeMs": 2657,
+          "startTimeMs": 28361,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 4,
+          "avgTimeMs": 3659,
+          "startTimeMs": 31045,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 4,
+          "avgTimeMs": 8015,
+          "startTimeMs": 34730,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 4,
+          "avgTimeMs": 7431,
+          "startTimeMs": 42776,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "_3tm3L4p1EeeOZ8jtdx-Qw",
+      "alias": "Sign up - Salud",
+      "url": "www.woowtodobien.com/seguros/gastos-medicos-hospitalarios",
+      "category": "Gastos Médicos",
+      "visits": 1632,
+      "interactions": 73,
+      "interactionRate": "4.47%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (57 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 13,
+          "avgTimeMs": 8251,
+          "startTimeMs": 21377,
+          "droppedCount": 57,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 14,
+          "avgTimeMs": 2183,
+          "startTimeMs": 80006,
+          "droppedCount": 15,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 15,
+          "avgTimeMs": 15934,
+          "startTimeMs": 43133,
+          "droppedCount": 1,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 15,
+          "avgTimeMs": 5857,
+          "startTimeMs": 31870,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 15,
+          "avgTimeMs": 5734,
+          "startTimeMs": 39574,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 15,
+          "avgTimeMs": 21006,
+          "startTimeMs": 59584,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "osc_48vFfkyleUw40Glhzw",
+      "alias": "Sign up - Mascotas",
+      "url": "www.woowtodobien.com/seguros/mascotas",
+      "category": "Mascotas (/seguros/mascotas)",
+      "visits": 3392,
+      "interactions": 80,
+      "interactionRate": "2.36%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (43 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 35,
+          "avgTimeMs": 8654,
+          "startTimeMs": 15858,
+          "droppedCount": 43,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 32,
+          "avgTimeMs": 880,
+          "startTimeMs": 59212,
+          "droppedCount": 35,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 33,
+          "avgTimeMs": 7273,
+          "startTimeMs": 33919,
+          "droppedCount": 2,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 35,
+          "avgTimeMs": 6326,
+          "startTimeMs": 22157,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 34,
+          "avgTimeMs": 9539,
+          "startTimeMs": 33300,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 35,
+          "avgTimeMs": 14853,
+          "startTimeMs": 43201,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "AEGt3CKhzkG6wuZzr1poXw",
+      "alias": "Sign up - Mascotas GMX",
+      "url": "www.woowtodobien.com/seguros/mascotas/gmx",
+      "category": "Mascotas (/seguros/mascotas)",
+      "visits": 159,
+      "interactions": 0,
+      "interactionRate": "0.00%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (0 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "HKnjI-ZHjUe0wDHPA5OhXw",
+      "alias": "Sign up - Mascotas GNP",
+      "url": "www.woowtodobien.com/seguros/mascotas/gnp",
+      "category": "Mascotas (/seguros/mascotas)",
+      "visits": 707,
+      "interactions": 5,
+      "interactionRate": "0.71%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (4 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 1,
+          "avgTimeMs": 2989,
+          "startTimeMs": 37212,
+          "droppedCount": 4,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 1,
+          "avgTimeMs": 0,
+          "startTimeMs": 72822,
+          "droppedCount": 1,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 1,
+          "avgTimeMs": 1704,
+          "startTimeMs": 40224,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 1,
+          "avgTimeMs": 5980,
+          "startTimeMs": 41947,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 1,
+          "avgTimeMs": 12080,
+          "startTimeMs": 44887,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 1,
+          "avgTimeMs": 11632,
+          "startTimeMs": 60091,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "-ZNTnNaxEkyi2xDZ8jl4rw",
+      "alias": "Sign up - Auto Pago por Km",
+      "url": "www.woowtodobien.com/seguros/auto/pago-por-kilometro",
+      "category": "Autos (/seguros/auto)",
+      "visits": 361,
+      "interactions": 1,
+      "interactionRate": "0.28%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (0 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "9eAE6ZeV00SgonnLZcQehQ",
+      "alias": "Sign up - Auto Crabi",
+      "url": "www.woowtodobien.com/seguros/auto/crabi",
+      "category": "Autos (/seguros/auto)",
+      "visits": 78,
+      "interactions": 0,
+      "interactionRate": "0.00%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (0 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "lXUjDcNC9Ua7SSxwWFoKwQ",
+      "alias": "Sign up - Ciclistas HIR",
+      "url": "www.woowtodobien.com/seguros/ciclistas/hir",
+      "category": "Ciclistas (/seguros/ciclistas)",
+      "visits": 61,
+      "interactions": 4,
+      "interactionRate": "6.56%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (0 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "N3OSGiY_XU6LH6ENhOcuzQ",
+      "alias": "Sign up - Ciclistas HDI",
+      "url": "www.woowtodobien.com/seguros/ciclistas/hdi",
+      "category": "Ciclistas (/seguros/ciclistas)",
+      "visits": 60,
+      "interactions": 0,
+      "interactionRate": "0.00%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (0 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "XInbqfQ_eEOWiKl7dNA-fw",
+      "alias": "Sign up - Ciclistas Clupp",
+      "url": "www.woowtodobien.com/seguros/ciclistas/clupp",
+      "category": "Ciclistas (/seguros/ciclistas)",
+      "visits": 348,
+      "interactions": 3,
+      "interactionRate": "0.86%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (3 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 3,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "6f9hONf1wE6pBETgOfp8Xw",
+      "alias": "Sign up - Accidentes Personales",
+      "url": "www.woowtodobien.com/seguros/accidentes-personales",
+      "category": "woowtodobien.com/seguros/accidentes-personales",
+      "visits": 197,
+      "interactions": 7,
+      "interactionRate": "3.55%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (3 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 4,
+          "avgTimeMs": 4065,
+          "startTimeMs": 15726,
+          "droppedCount": 3,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 3,
+          "avgTimeMs": 1638,
+          "startTimeMs": 50198,
+          "droppedCount": 3,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 3,
+          "avgTimeMs": 4497,
+          "startTimeMs": 20871,
+          "droppedCount": 1,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 3,
+          "avgTimeMs": 2964,
+          "startTimeMs": 26282,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 3,
+          "avgTimeMs": 8794,
+          "startTimeMs": 29670,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 3,
+          "avgTimeMs": 8754,
+          "startTimeMs": 38818,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "82RfUB5XiEKzm_VZe_lS4g",
+      "alias": "Sign up - Gadgets",
+      "url": "www.woowtodobien.com/seguros/gadgets",
+      "category": "woowtodobien.com/seguros/gadgets",
+      "visits": 81,
+      "interactions": 8,
+      "interactionRate": "9.88%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (8 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 8,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "_iYYGQ1o0kikPOc5ZvSh7Q",
+      "alias": "Sign up - Celular",
+      "url": "www.woowtodobien.com/seguros/celular",
+      "category": "woowtodobien.com/seguros/celular",
+      "visits": 224,
+      "interactions": 6,
+      "interactionRate": "2.68%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (3 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 3,
+          "avgTimeMs": 3639,
+          "startTimeMs": 12095,
+          "droppedCount": 3,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 3,
+          "avgTimeMs": 585,
+          "startTimeMs": 50507,
+          "droppedCount": 3,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 3,
+          "avgTimeMs": 3998,
+          "startTimeMs": 15754,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 3,
+          "avgTimeMs": 4743,
+          "startTimeMs": 17796,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 3,
+          "avgTimeMs": 7927,
+          "startTimeMs": 21312,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 3,
+          "avgTimeMs": 19148,
+          "startTimeMs": 25404,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "sGJ1CdPzRkWFcpFU2FcqdQ",
+      "alias": "Sign up - WOOW Pass",
+      "url": "www.woowtodobien.com/seguros/woow-pass",
+      "category": "woowtodobien.com/seguros/woow-pass",
+      "visits": 169,
+      "interactions": 6,
+      "interactionRate": "3.55%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (4 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 2,
+          "avgTimeMs": 10660,
+          "startTimeMs": 28440,
+          "droppedCount": 4,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 2,
+          "avgTimeMs": 2137,
+          "startTimeMs": 78928,
+          "droppedCount": 2,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 2,
+          "avgTimeMs": 8325,
+          "startTimeMs": 39539,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 2,
+          "avgTimeMs": 3270,
+          "startTimeMs": 48152,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 2,
+          "avgTimeMs": 9216,
+          "startTimeMs": 51738,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 2,
+          "avgTimeMs": 4659,
+          "startTimeMs": 58085,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "6RzV24RgEUSg6dUrREOOkQ",
+      "alias": "Sign up - Protección Plus",
+      "url": "www.woowtodobien.com/proteccion-plus",
+      "category": "woowtodobien.com/proteccion-plus",
+      "visits": 47,
+      "interactions": 0,
+      "interactionRate": "0.00%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (0 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "9NThvsWvtE--hSVH60CDCg",
+      "alias": "Sign up - Mantenimiento Hogar",
+      "url": "www.woowtodobien.com/proteccion-plus/mantenimiento-hogar",
+      "category": "woowtodobien.com/proteccion-plus/mantenimiento-hogar",
+      "visits": 15,
+      "interactions": 0,
+      "interactionRate": "0.00%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (0 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "lisMQqscfk-6p_nEjqrjMQ",
+      "alias": "Sign up - Movilidad Segura",
+      "url": "www.woowtodobien.com/proteccion-plus/movilidad-segura",
+      "category": "woowtodobien.com/proteccion-plus/movilidad-segura",
+      "visits": 14,
+      "interactions": 2,
+      "interactionRate": "14.29%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "terms (2 abandons)",
+      "fields": [
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 2,
+          "avgTimeMs": 1419,
+          "startTimeMs": 37235,
+          "droppedCount": 2,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 2,
+          "avgTimeMs": 2001,
+          "startTimeMs": 12443,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 2,
+          "avgTimeMs": 2402,
+          "startTimeMs": 14478,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 2,
+          "avgTimeMs": 4504,
+          "startTimeMs": 16915,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 2,
+          "avgTimeMs": 11030,
+          "startTimeMs": 20090,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 2,
+          "avgTimeMs": 5674,
+          "startTimeMs": 29961,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    },
+    {
+      "formId": "eEhh9KY-DE2d7-gnBls0RQ",
+      "alias": "Sign up - Asistencias Membresía",
+      "url": "www.woowtodobien.com/asistencias-membresia",
+      "category": "woowtodobien.com/asistencias-membresia",
+      "visits": 78,
+      "interactions": 0,
+      "interactionRate": "0.00%",
+      "submits": 0,
+      "submitRate": "0.00%",
+      "success": 0,
+      "fieldsCount": 6,
+      "highestDropField": "nombre (0 abandons)",
+      "fields": [
+        {
+          "name": "nombre",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoPaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "apellidoMaterno",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "password",
+          "type": "text",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        },
+        {
+          "name": "terms",
+          "type": "checkbox",
+          "interactions": 0,
+          "avgTimeMs": 0,
+          "startTimeMs": 0,
+          "droppedCount": 0,
+          "blanks": 0,
+          "refills": 0
+        }
+      ]
+    }
+  ]
+}

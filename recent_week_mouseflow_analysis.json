@@ -1,0 +1,679 @@
+{
+  "fetchedAt": "2026-07-21T18:05:02.502Z",
+  "period": "2026-07-13 to 2026-07-22",
+  "urlCheck": {
+    "seguro_singular": 0,
+    "seguros_plural": 1167,
+    "subdomains": 75,
+    "others": 0
+  },
+  "landingStats": {
+    "Mascotas > General (/seguros/mascotas)": {
+      "category": "Mascotas > General (/seguros/mascotas)",
+      "totalVisits": 291,
+      "quoteIntents": 291,
+      "registrations": 0,
+      "frictionSum": 222,
+      "durationSum": 35901720,
+      "pageViewsSum": 291,
+      "bounceCount": 0,
+      "frictionEventsCount": 132,
+      "sampleSessions": [
+        {
+          "id": "2b9f1cb91c4d71bc97a61a6851bcea40",
+          "duration": 48833,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/mascotas",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/2b9f1cb91c4d71bc97a61a6851bcea40/play"
+        },
+        {
+          "id": "c226db3b3b44c941678d11794094e2ec",
+          "duration": 118748,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/mascotas?utm_term=seguro%20para%20mascotas&utm_campaign=Mascotas%5BSearch,+M%C3%A9xico%5D+V2&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=23570107905&hsa_grp=194998368204&hsa_ad=808182406718&hsa_src=g&hsa_tgt=kwd-12525974695&hsa_kw=seguro%20para%20mascotas&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=23570107905&gbraid=0AAAAABc5nLP2qIt5fD13rYKHA3EH_u8zw&gclid=CjwKCAjwsfzSBhB5EiwAOGyqSdRpJpiXOs4Kf8nvCme0Cx8A5vcb9dwQ3GdAT8_EKcD8KWEau378lxoCX2cQAvD_BwE",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/c226db3b3b44c941678d11794094e2ec/play"
+        },
+        {
+          "id": "d9ae7b9ee10496e07474beec03f4256f",
+          "duration": 10129,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/mascotas?utm_campaign=Mascota+%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120237685310640151&hsa_acc=257341229371909&hsa_cam=120237685310640151&hsa_grp=120251956374230151&hsa_ad=120251956374260151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwcGRvZgVmZGlkFlCvUq1mW93MIb_wW2U5PhRT1QPLU0hleHRuA2FlbQEwAGFkaWQBqztAV3gIl3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR6E0L2xqKGcOYIf8PwjqOJ3vAw5W8TYBs3bkkgXiKSuyoJrgqrIU8R8FmBo7g_aem_sSSuHMXTidsm2pXRgNFFmg&utm_content=120251956374260151&utm_term=120251956374230151",
+          "frictionScore": 1,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/d9ae7b9ee10496e07474beec03f4256f/play"
+        }
+      ]
+    },
+    "Motos > General (/seguros/moto)": {
+      "category": "Motos > General (/seguros/moto)",
+      "totalVisits": 264,
+      "quoteIntents": 264,
+      "registrations": 0,
+      "frictionSum": 147,
+      "durationSum": 39795567,
+      "pageViewsSum": 264,
+      "bounceCount": 0,
+      "frictionEventsCount": 144,
+      "sampleSessions": [
+        {
+          "id": "24db07f80cc7c0a3930fd3d65c7ea0d7",
+          "duration": 70627,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/moto?utm_term=miituo%20motos&utm_campaign=Moto+%5BSearch%5D+V2&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=22427555901&hsa_grp=177231547825&hsa_ad=808596848050&hsa_src=g&hsa_tgt=kwd-882957670450&hsa_kw=miituo%20motos&hsa_mt=e&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=22427555901&gbraid=0AAAAABc5nLOYUyuVur-8mbXowUiKsjLkN&gclid=CjwKCAjwsfzSBhB5EiwAOGyqSWKf2-yIMXLACKK9jZe9AvVNAklb4qAM0jvCa3oB0UCjJs2L1vApGxoCJTsQAvD_BwE",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/24db07f80cc7c0a3930fd3d65c7ea0d7/play"
+        },
+        {
+          "id": "0d4c8ffebf27079e8e85a86566342406",
+          "duration": 26624,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/moto?utm_term=seguro%20moto%20por%20km&utm_campaign=Moto+%5BSearch%5D+V2&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=22427555901&hsa_grp=177231548065&hsa_ad=808596848056&hsa_src=g&hsa_tgt=kwd-1280650677775&hsa_kw=seguro%20moto%20por%20km&hsa_mt=e&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=22427555901&gbraid=0AAAAABc5nLPlPDxN6ZttG4od-BUPOogDS&gclid=EAIaIQobChMI5t7y8Z_klQMVVAxECB1TjzNuEAAYASAAEgIfOfD_BwE#wregistro",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/0d4c8ffebf27079e8e85a86566342406/play"
+        },
+        {
+          "id": "e1d5e16fa7a863c3ab4a4d2529e628e9",
+          "duration": 1969,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/moto?utm_term=seguro%20moto&utm_campaign=Moto+%5BSearch%5D+V2&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=22427555901&hsa_grp=177231547425&hsa_ad=808596848059&hsa_src=g&hsa_tgt=kwd-102089834&hsa_kw=seguro%20moto&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=22427555901&gbraid=0AAAAABc5nLOYUyuVur-8mbXowUiKsjLkN&gclid=CjwKCAjwsfzSBhB5EiwAOGyqSempc60Hz6vkuho-nTBgpsiogswiIoLKCUGa-fQwdUGm77uVVkd9ChoCMMMQAvD_BwE#wregistro",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/e1d5e16fa7a863c3ab4a4d2529e628e9/play"
+        }
+      ]
+    },
+    "Home Page (woowtodobien.com)": {
+      "category": "Home Page (woowtodobien.com)",
+      "totalVisits": 186,
+      "quoteIntents": 186,
+      "registrations": 3,
+      "frictionSum": 327,
+      "durationSum": 102032595,
+      "pageViewsSum": 186,
+      "bounceCount": 0,
+      "frictionEventsCount": 111,
+      "sampleSessions": [
+        {
+          "id": "3533e94f72d5845c44e5d16c64ef0928",
+          "duration": 10091,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/3533e94f72d5845c44e5d16c64ef0928/play"
+        },
+        {
+          "id": "9207a7342501373a23596165eec610b8",
+          "duration": 50121,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/9207a7342501373a23596165eec610b8/play"
+        },
+        {
+          "id": "b4af20063c5f7c471168c5d4ab42562d",
+          "duration": 1174163,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/?utm_term=woow&utm_campaign=Search%5BBrand,+website+traffic%5D+Optimizada&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=16506620622&hsa_grp=137900326687&hsa_ad=586619526413&hsa_src=g&hsa_tgt=kwd-497299802592&hsa_kw=woow&hsa_mt=b&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=16506620622&gbraid=0AAAAABc5nLNGAnDDDla_3zjIwF_C6oTkm&gclid=CjwKCAjwsfzSBhB5EiwAOGyqSU75Ox_SwSlqomS9jHHHzXkmHDpqhlFdKUhzTdghP5GAUyeX_uuMWRoCAZkQAvD_BwE",
+          "frictionScore": 1,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/b4af20063c5f7c471168c5d4ab42562d/play"
+        }
+      ]
+    },
+    "Autos > General (/seguros/auto)": {
+      "category": "Autos > General (/seguros/auto)",
+      "totalVisits": 249,
+      "quoteIntents": 249,
+      "registrations": 6,
+      "frictionSum": 72,
+      "durationSum": 39234627,
+      "pageViewsSum": 249,
+      "bounceCount": 0,
+      "frictionEventsCount": 102,
+      "sampleSessions": [
+        {
+          "id": "db97de7341bf126c8c9becea39559eb2",
+          "duration": 7928,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/auto?utm_term=coppel%20seguro%20de%20auto&utm_campaign=Auto%5BSearch,+Apetito+de+riesgo,+Descuento+alto%5D+V2&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=22430970893&hsa_grp=179465117884&hsa_ad=807986245126&hsa_src=g&hsa_tgt=kwd-335139740563&hsa_kw=coppel%20seguro%20de%20auto&hsa_mt=e&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=22430970893&gbraid=0AAAAABc5nLMLdVlixEfnGJQwZCt_N2CBp&gclid=CjwKCAjwsfzSBhB5EiwAOGyqSQ_LKfmKmOxFf293vIWvntAmip_tXIdU0D1zY9uIoYN4NvQKlh1LehoCLZgQAvD_BwE",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/db97de7341bf126c8c9becea39559eb2/play"
+        },
+        {
+          "id": "8469f5d3e954bc0b4311dd8a432e7b2c",
+          "duration": 14744,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/auto?utm_term=seguros%20woow&utm_campaign=Search%5BBrand,+website+traffic%5D+Optimizada&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=16506620622&hsa_grp=137900326687&hsa_ad=813855439371&hsa_src=g&hsa_tgt=kwd-1078354833983&hsa_kw=seguros%20woow&hsa_mt=b&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=16506620622&gbraid=0AAAAABc5nLNEy7iguxB67ME13XQnqzZHb&gclid=CjwKCAjwsfzSBhB5EiwAOGyqSZ9vZjO7FIHHsk2lIyvbU43uaNfNGyZXpd4BUv5dml9dCNaOnC6_PRoCN1cQAvD_BwE",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/8469f5d3e954bc0b4311dd8a432e7b2c/play"
+        },
+        {
+          "id": "0e43b98e8f5e2d2732a0ad0f4dab64c2",
+          "duration": 9085,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/auto?utm_term=&utm_campaign=Auto%5BSearch,+Apetito+de+riesgo,+Descuento+alto%5D+V2&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=23597858072&hsa_grp=191380141097&hsa_ad=807986245147&hsa_src=g&hsa_tgt=kwl-3500001&hsa_kw=&hsa_mt=a&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=23597858072&gbraid=0AAAAABc5nLOHPw7NYIxRn8fWfV97NDJcO&gclid=EAIaIQobChMIxaS7n5vklQMV8i1ECB2LPgNXEAAYASAAEgK_RvD_BwE",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/0e43b98e8f5e2d2732a0ad0f4dab64c2/play"
+        }
+      ]
+    },
+    "Otros URLs (www.woowtodobien.com...)": {
+      "category": "Otros URLs (www.woowtodobien.com...)",
+      "totalVisits": 24,
+      "quoteIntents": 24,
+      "registrations": 0,
+      "frictionSum": 27,
+      "durationSum": 3472383,
+      "pageViewsSum": 24,
+      "bounceCount": 0,
+      "frictionEventsCount": 24,
+      "sampleSessions": [
+        {
+          "id": "324a703365f30d927c6fea605008e917",
+          "duration": 353818,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/terminos-y-condiciones?fbclid=IwZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEeMUcB0owqvF4RCwvJvr5MQ3AEuGaBrIa9Dbr4fKI3FPjsuqNaz4Kc30iMmrk_aem_zmDd44W-e2mc2neTKKWRVg",
+          "frictionScore": 2,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/324a703365f30d927c6fea605008e917/play"
+        },
+        {
+          "id": "c862a7b46f911d2fe977f4ff14ca09bd",
+          "duration": 180426,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/terminos-y-condiciones",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/c862a7b46f911d2fe977f4ff14ca09bd/play"
+        },
+        {
+          "id": "a3f1ed727cdf51f4205e2991c1714ecc",
+          "duration": 211844,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/proteccion-plus",
+          "frictionScore": 4,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/a3f1ed727cdf51f4205e2991c1714ecc/play"
+        }
+      ]
+    },
+    "Ciclistas > General (/seguros/ciclistas)": {
+      "category": "Ciclistas > General (/seguros/ciclistas)",
+      "totalVisits": 168,
+      "quoteIntents": 168,
+      "registrations": 0,
+      "frictionSum": 87,
+      "durationSum": 21343713,
+      "pageViewsSum": 168,
+      "bounceCount": 0,
+      "frictionEventsCount": 72,
+      "sampleSessions": [
+        {
+          "id": "78212cf894fa2be8b7c4eed155273fbc",
+          "duration": 906710,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/ciclistas?utm_term=seguro%20para%20bicicletas&utm_campaign=Search%5BBrand,+website+traffic%5D+Optimizada&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=23700722548&hsa_grp=193479919143&hsa_ad=802425181409&hsa_src=g&hsa_tgt=kwd-301389321532&hsa_kw=seguro%20para%20bicicletas&hsa_mt=b&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=23700722548&gbraid=0AAAAABc5nLPDQCXx2NQf1_BB0tMwr2-3P&gclid=CjwKCAjwsfzSBhB5EiwAOGyqSWCmLoJxdx-rtA4hZJGgVnoEhQsSHg1ibOmmXM7OG-OnjEgrtIMC7RoC54UQAvD_BwE",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/78212cf894fa2be8b7c4eed155273fbc/play"
+        },
+        {
+          "id": "6fc6978669cd9632e226e8b52bf4d907",
+          "duration": 1369,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/ciclistas",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/6fc6978669cd9632e226e8b52bf4d907/play"
+        },
+        {
+          "id": "29826005856d7924efa32ddc2bf40883",
+          "duration": 453335,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/ciclistas?utm_term=seguro%20para%20bicicleta%20el%C3%A9ctrica&utm_campaign=Search%5BBrand,+website+traffic%5D+Optimizada&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=23700722548&hsa_grp=198244178819&hsa_ad=815192142906&hsa_src=g&hsa_tgt=kwd-761798743098&hsa_kw=seguro%20para%20bicicleta%20el%C3%A9ctrica&hsa_mt=b&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=23700722548&gbraid=0AAAAABc5nLP5EZf5NsXL64SclkYrtZ9lP&gclid=CjwKCAjwsfzSBhB5EiwAOGyqSVVP0_dmWMPwdScKGKOD2dtoeSKfD_F9ht9IlDHB5ab32Ht1_GfGgBoCwNMQAvD_BwE#wregistro",
+          "frictionScore": 5,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/29826005856d7924efa32ddc2bf40883/play"
+        }
+      ]
+    },
+    "Deportivo > General (/seguros/deportivo)": {
+      "category": "Deportivo > General (/seguros/deportivo)",
+      "totalVisits": 18,
+      "quoteIntents": 18,
+      "registrations": 0,
+      "frictionSum": 30,
+      "durationSum": 14662764,
+      "pageViewsSum": 18,
+      "bounceCount": 0,
+      "frictionEventsCount": 15,
+      "sampleSessions": [
+        {
+          "id": "7fc364ea0aecb4b5b4b891fbce5d2103",
+          "duration": 257903,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/deportivo?utm_term=seguro%20deportivo&utm_campaign=Jorney+Sports+%5BSearch%5D&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=23864207899&hsa_grp=197657554058&hsa_ad=809331982532&hsa_src=g&hsa_tgt=kwd-311749865495&hsa_kw=seguro%20deportivo&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=23864207899&gbraid=0AAAAABc5nLNFO_FcmoYoWykCNylIz8Elo&gclid=CjwKCAjwsfzSBhB5EiwAOGyqSUJyzSAoLYH12SVObaQLxZWDdfLXEqSPkxR9eXcwwmzxGDFbvcSV6BoCF2kQAvD_BwE",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/7fc364ea0aecb4b5b4b891fbce5d2103/play"
+        },
+        {
+          "id": "66f863d42de00cad7317715bb28fe1e4",
+          "duration": 100869,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/deportivo?utm_term=seguro%20para%20deportistas&utm_campaign=Jorney+Sports+%5BSearch%5D&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=23864207899&hsa_grp=197657554058&hsa_ad=809331982532&hsa_src=g&hsa_tgt=kwd-499691941872&hsa_kw=seguro%20para%20deportistas&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=23864207899&gclid=CjwKCAjwsfzSBhB5EiwAOGyqSb1ZOtgYGtbqQMv1jA5VstYkz7c7f_TLR3szpC8LXtZflzSDG5O_7RoC5N4QAvD_BwE#wregistro",
+          "frictionScore": 1,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/66f863d42de00cad7317715bb28fe1e4/play"
+        },
+        {
+          "id": "7c7b378b06ac13f03b4d07a7754f3051",
+          "duration": 643738,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/deportivo",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/7c7b378b06ac13f03b4d07a7754f3051/play"
+        }
+      ]
+    },
+    "WOOW App Flow / Portal": {
+      "category": "WOOW App Flow / Portal",
+      "totalVisits": 99,
+      "quoteIntents": 99,
+      "registrations": 15,
+      "frictionSum": 258,
+      "durationSum": 65733306,
+      "pageViewsSum": 99,
+      "bounceCount": 0,
+      "frictionEventsCount": 84,
+      "sampleSessions": [
+        {
+          "id": "8dd32c4c377e5d4e9a9c8d77adc52ea7",
+          "duration": 3346,
+          "pageViews": 1,
+          "entryUrl": "https://app.woowtodobien.com/vertical/aig/vida",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/8dd32c4c377e5d4e9a9c8d77adc52ea7/play"
+        },
+        {
+          "id": "86f6ae5e1e83c705112c45048f59c602",
+          "duration": 385859,
+          "pageViews": 1,
+          "entryUrl": "https://app.woowtodobien.com/",
+          "frictionScore": 1,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/86f6ae5e1e83c705112c45048f59c602/play"
+        },
+        {
+          "id": "6c31790500bbcc847daf9b87d757cdf6",
+          "duration": 26093,
+          "pageViews": 1,
+          "entryUrl": "https://app.woowtodobien.com/login",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/6c31790500bbcc847daf9b87d757cdf6/play"
+        }
+      ]
+    },
+    "Gastos Médicos > General (/seguros/gastos-medicos-hospitalarios)": {
+      "category": "Gastos Médicos > General (/seguros/gastos-medicos-hospitalarios)",
+      "totalVisits": 132,
+      "quoteIntents": 132,
+      "registrations": 0,
+      "frictionSum": 63,
+      "durationSum": 15251028,
+      "pageViewsSum": 132,
+      "bounceCount": 0,
+      "frictionEventsCount": 66,
+      "sampleSessions": [
+        {
+          "id": "eed519b8288914e17b27d3975b28a251",
+          "duration": 107280,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_campaign=Salud%5BConversion%5D+V2&utm_source=facebook&utm_medium=paid&utm_id=120239638505360151&hsa_acc=257341229371909&hsa_cam=120239638505360151&hsa_grp=120251950859510151&hsa_ad=120251950859480151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&utm_content=120251950859480151&utm_term=120251950859510151&fbclid=IwY2xjawTLVeZleHRuA2FlbQEwAGFkaWQBqzwkOtNeh3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR7cGwNREeuVsMyl1R96Dw_WpcbALJ3aJ-p-nppc9aGvg7Ypw59Sz6SAuq1CEA_aem_27JGnYtTp7JDvdfmnNeEmQ",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/eed519b8288914e17b27d3975b28a251/play"
+        },
+        {
+          "id": "70e373138731a1c14fb45ac470ea439a",
+          "duration": 12605,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_source=%7B%7Bsite_source_name%7D%7D&utm_medium=%7B%7Bplacement%7D%7D&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Bad.name%7D%7D&fbclid=IwZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAEetkWt6fsHGH5JG6K4MvMFxSJEtGF2kAYJtFDhdXkHQh0CGGBgIxftlB48rj4_aem_Opt-kbw5BS_KMk1TCFvC1g",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/70e373138731a1c14fb45ac470ea439a/play"
+        },
+        {
+          "id": "f9af1d0099d8a24ccaf1ba453fe2c641",
+          "duration": 20225,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_medium=email&_hsenc=p2ANqtz-9yKZnxqXvkg_MCqYmkIs-qEPkDy97VGzTwKz-kx054EnwTM8ZUs3yXwpPz7AfthpfiWA4JePGXCNfp8nqtmK6dLwuPYQ&_hsmi=428558811&utm_content=428558811&utm_source=hs_email",
+          "frictionScore": 1,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/f9af1d0099d8a24ccaf1ba453fe2c641/play"
+        }
+      ]
+    },
+    "Asistencias / Membresías": {
+      "category": "Asistencias / Membresías",
+      "totalVisits": 12,
+      "quoteIntents": 12,
+      "registrations": 0,
+      "frictionSum": 12,
+      "durationSum": 4124118,
+      "pageViewsSum": 12,
+      "bounceCount": 0,
+      "frictionEventsCount": 6,
+      "sampleSessions": [
+        {
+          "id": "29429bc2f173bf109a5266b4466b5ae6",
+          "duration": 43582,
+          "pageViews": 1,
+          "entryUrl": "https://development.woowtodobien.com/asistencias-woow/viales?servicio=4",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/29429bc2f173bf109a5266b4466b5ae6/play"
+        },
+        {
+          "id": "b22e40eb6f78cbf7f09a6ead4ae0673f",
+          "duration": 1240556,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/asistencias-membresia",
+          "frictionScore": 3,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/b22e40eb6f78cbf7f09a6ead4ae0673f/play"
+        },
+        {
+          "id": "f83e383cf65fd196adf92d668e1a4e70",
+          "duration": 60566,
+          "pageViews": 1,
+          "entryUrl": "https://asistencias.woowtodobien.com/Memberships",
+          "frictionScore": 1,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/f83e383cf65fd196adf92d668e1a4e70/play"
+        }
+      ]
+    },
+    "Ciclistas > Clupp (/seguros/ciclistas/clupp)": {
+      "category": "Ciclistas > Clupp (/seguros/ciclistas/clupp)",
+      "totalVisits": 15,
+      "quoteIntents": 15,
+      "registrations": 0,
+      "frictionSum": 3,
+      "durationSum": 938280,
+      "pageViewsSum": 15,
+      "bounceCount": 0,
+      "frictionEventsCount": 3,
+      "sampleSessions": [
+        {
+          "id": "cde2c0f87333aef16f333e13a36d4aaa",
+          "duration": 55807,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/ciclistas/clupp?utm_campaign=Ciclistas%5BDecision%5D&utm_source=facebook&utm_medium=paid&utm_id=23857958820690150&hsa_acc=257341229371909&hsa_cam=23857958820690150&hsa_grp=23857958820700150&hsa_ad=120203997125140151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwZXh0bgNhZW0BMABhZGlkAas7ObGQ7idzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR6-w2YoFzaBD1MPSDrdQ1CfPdoj565px8Sg_JufYZiaPa-DgatV1dRrly8AnA_aem__JWtzCJY-X_0ja5PKyImFg&utm_content=120203997125140151&utm_term=23857958820700150",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/cde2c0f87333aef16f333e13a36d4aaa/play"
+        },
+        {
+          "id": "acc2b240deaddb6b212832b1f7ae6222",
+          "duration": 32773,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/ciclistas/clupp?utm_campaign=Ciclistas%5BDecision%5D&utm_source=facebook&utm_medium=paid&utm_id=23857958820690150&hsa_acc=257341229371909&hsa_cam=23857958820690150&hsa_grp=23857958820700150&hsa_ad=120203997125140151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwZXh0bgNhZW0BMABhZGlkAas7ObGQ7idzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR57ldsvwzTcOJ-tGA71E87swMgvut3wO_3W6SVRe19yYA08AKHRDrDzCeyPVw_aem_UxUmxxz6Ij4rLkfTLlcfVA&utm_content=120203997125140151&utm_term=23857958820700150",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/acc2b240deaddb6b212832b1f7ae6222/play"
+        },
+        {
+          "id": "cb04e8bc0db7cabc51be0b1361b80a98",
+          "duration": 148492,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/ciclistas/clupp?utm_campaign=Ciclistas%5BDecision%5D&utm_source=facebook&utm_medium=paid&utm_id=23857958820690150&hsa_acc=257341229371909&hsa_cam=23857958820690150&hsa_grp=23857958820700150&hsa_ad=120203997125140151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwZXh0bgNhZW0BMABhZGlkAas7ObGQ7idzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR7W23qpgvnFXb5pBColZ_sM7Q8PFcscHAOs7LIpEKsmWEPsdoBtNEvwM7wqlQ_aem_Kh-lWNnhomyf04G_lvhr5g&utm_content=120203997125140151&utm_term=23857958820700150",
+          "frictionScore": 1,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/cb04e8bc0db7cabc51be0b1361b80a98/play"
+        }
+      ]
+    },
+    "Otros URLs (maslow.woowtodobien.com...)": {
+      "category": "Otros URLs (maslow.woowtodobien.com...)",
+      "totalVisits": 12,
+      "quoteIntents": 12,
+      "registrations": 0,
+      "frictionSum": 9,
+      "durationSum": 1666335,
+      "pageViewsSum": 12,
+      "bounceCount": 0,
+      "frictionEventsCount": 6,
+      "sampleSessions": [
+        {
+          "id": "2c4d0f4b893c0948ce6f6722a0fe8886",
+          "duration": 10001,
+          "pageViews": 1,
+          "entryUrl": "https://maslow.woowtodobien.com/promo-demo",
+          "frictionScore": 1,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/2c4d0f4b893c0948ce6f6722a0fe8886/play"
+        },
+        {
+          "id": "1d667220180ffbcac0a9222026805acd",
+          "duration": 501628,
+          "pageViews": 1,
+          "entryUrl": "https://maslow.woowtodobien.com/promo-demo",
+          "frictionScore": 2,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/1d667220180ffbcac0a9222026805acd/play"
+        },
+        {
+          "id": "a25a51be0b163f06bcacee61f3768f0e",
+          "duration": 30891,
+          "pageViews": 1,
+          "entryUrl": "https://maslow.woowtodobien.com/promo-demo",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/a25a51be0b163f06bcacee61f3768f0e/play"
+        }
+      ]
+    },
+    "Otros URLs (app-qa.woowtodobien.com...)": {
+      "category": "Otros URLs (app-qa.woowtodobien.com...)",
+      "totalVisits": 3,
+      "quoteIntents": 3,
+      "registrations": 3,
+      "frictionSum": 21,
+      "durationSum": 5482038,
+      "pageViewsSum": 3,
+      "bounceCount": 0,
+      "frictionEventsCount": 3,
+      "sampleSessions": [
+        {
+          "id": "53347bf7b786b7bcba024b47e8d815a3",
+          "duration": 1827346,
+          "pageViews": 1,
+          "entryUrl": "https://app-qa.woowtodobien.com/perfil",
+          "frictionScore": 7,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/53347bf7b786b7bcba024b47e8d815a3/play"
+        },
+        {
+          "id": "53347bf7b786b7bcba024b47e8d815a3",
+          "duration": 1827346,
+          "pageViews": 1,
+          "entryUrl": "https://app-qa.woowtodobien.com/perfil",
+          "frictionScore": 7,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/53347bf7b786b7bcba024b47e8d815a3/play"
+        },
+        {
+          "id": "53347bf7b786b7bcba024b47e8d815a3",
+          "duration": 1827346,
+          "pageViews": 1,
+          "entryUrl": "https://app-qa.woowtodobien.com/perfil",
+          "frictionScore": 7,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/53347bf7b786b7bcba024b47e8d815a3/play"
+        }
+      ]
+    },
+    "Vida > General (/seguros/vida)": {
+      "category": "Vida > General (/seguros/vida)",
+      "totalVisits": 6,
+      "quoteIntents": 6,
+      "registrations": 0,
+      "frictionSum": 0,
+      "durationSum": 231321,
+      "pageViewsSum": 6,
+      "bounceCount": 0,
+      "frictionEventsCount": 3,
+      "sampleSessions": [
+        {
+          "id": "3ef6f0d9ea19756cf8b89bb1e7da0b57",
+          "duration": 16869,
+          "pageViews": 1,
+          "entryUrl": "https://cotizadorvida.woowtodobien.com/?fbclid=IwZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAEeOZw6jBj8VJSj9V3Y7TCqCGEfK0gjCES1FkPfnTwudUzzhg5ceRtkTdaK2Nc_aem_BZT4Vr1M6y9w_DuCC3VzYA",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/3ef6f0d9ea19756cf8b89bb1e7da0b57/play"
+        },
+        {
+          "id": "4e163a03a38047a698793b01ca4c4829",
+          "duration": 60238,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/vida",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/4e163a03a38047a698793b01ca4c4829/play"
+        },
+        {
+          "id": "3ef6f0d9ea19756cf8b89bb1e7da0b57",
+          "duration": 16869,
+          "pageViews": 1,
+          "entryUrl": "https://cotizadorvida.woowtodobien.com/?fbclid=IwZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAEeOZw6jBj8VJSj9V3Y7TCqCGEfK0gjCES1FkPfnTwudUzzhg5ceRtkTdaK2Nc_aem_BZT4Vr1M6y9w_DuCC3VzYA",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/3ef6f0d9ea19756cf8b89bb1e7da0b57/play"
+        }
+      ]
+    },
+    "Otros URLs (mascotas.woowtodobien.com...)": {
+      "category": "Otros URLs (mascotas.woowtodobien.com...)",
+      "totalVisits": 3,
+      "quoteIntents": 3,
+      "registrations": 0,
+      "frictionSum": 6,
+      "durationSum": 426933,
+      "pageViewsSum": 3,
+      "bounceCount": 0,
+      "frictionEventsCount": 3,
+      "sampleSessions": [
+        {
+          "id": "eec48ab5e194ecdfa846f6d10b718e2c",
+          "duration": 142311,
+          "pageViews": 1,
+          "entryUrl": "https://mascotas.woowtodobien.com/paquetes",
+          "frictionScore": 2,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/eec48ab5e194ecdfa846f6d10b718e2c/play"
+        },
+        {
+          "id": "eec48ab5e194ecdfa846f6d10b718e2c",
+          "duration": 142311,
+          "pageViews": 1,
+          "entryUrl": "https://mascotas.woowtodobien.com/paquetes",
+          "frictionScore": 2,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/eec48ab5e194ecdfa846f6d10b718e2c/play"
+        },
+        {
+          "id": "eec48ab5e194ecdfa846f6d10b718e2c",
+          "duration": 142311,
+          "pageViews": 1,
+          "entryUrl": "https://mascotas.woowtodobien.com/paquetes",
+          "frictionScore": 2,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/eec48ab5e194ecdfa846f6d10b718e2c/play"
+        }
+      ]
+    },
+    "Mascotas > GNP (/seguros/mascotas/gnp)": {
+      "category": "Mascotas > GNP (/seguros/mascotas/gnp)",
+      "totalVisits": 12,
+      "quoteIntents": 12,
+      "registrations": 0,
+      "frictionSum": 0,
+      "durationSum": 349644,
+      "pageViewsSum": 12,
+      "bounceCount": 0,
+      "frictionEventsCount": 6,
+      "sampleSessions": [
+        {
+          "id": "0b58b974c825771d3809eb37234ed00a",
+          "duration": 46531,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/mascotas/gnp",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/0b58b974c825771d3809eb37234ed00a/play"
+        },
+        {
+          "id": "23b38f6ac5505f600f5d456d24949a35",
+          "duration": 149,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/mascotas/gnp?utm_term=seguro%20de%20mascotas&utm_campaign=Mascotas%5BSearch,+M%C3%A9xico%5D+V2&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=23570107905&hsa_grp=194998368204&hsa_ad=808182406718&hsa_src=s&hsa_tgt=kwd-372550053327&hsa_kw=seguro%20de%20mascotas&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gad_source=5&gad_campaignid=23570107905&gclid=EAIaIQobChMI9I3y3rXilQMVCi3UAR0g1AELEAAYASABEgKiRfD_BwE",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/23b38f6ac5505f600f5d456d24949a35/play"
+        },
+        {
+          "id": "fe1ad3fcb91478c49161e62880f72283",
+          "duration": 4713,
+          "pageViews": 1,
+          "entryUrl": "https://www.woowtodobien.com/seguros/mascotas/gnp",
+          "frictionScore": 0,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/fe1ad3fcb91478c49161e62880f72283/play"
+        }
+      ]
+    },
+    "Otros URLs (gadgets.woowtodobien.com...)": {
+      "category": "Otros URLs (gadgets.woowtodobien.com...)",
+      "totalVisits": 3,
+      "quoteIntents": 3,
+      "registrations": 0,
+      "frictionSum": 3,
+      "durationSum": 273459,
+      "pageViewsSum": 3,
+      "bounceCount": 0,
+      "frictionEventsCount": 3,
+      "sampleSessions": [
+        {
+          "id": "212232807157f299a55f22db4179f6b8",
+          "duration": 91153,
+          "pageViews": 1,
+          "entryUrl": "https://gadgets.woowtodobien.com/Gadgets/registro",
+          "frictionScore": 1,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/212232807157f299a55f22db4179f6b8/play"
+        },
+        {
+          "id": "212232807157f299a55f22db4179f6b8",
+          "duration": 91153,
+          "pageViews": 1,
+          "entryUrl": "https://gadgets.woowtodobien.com/Gadgets/registro",
+          "frictionScore": 1,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/212232807157f299a55f22db4179f6b8/play"
+        },
+        {
+          "id": "212232807157f299a55f22db4179f6b8",
+          "duration": 91153,
+          "pageViews": 1,
+          "entryUrl": "https://gadgets.woowtodobien.com/Gadgets/registro",
+          "frictionScore": 1,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/212232807157f299a55f22db4179f6b8/play"
+        }
+      ]
+    },
+    "Otros URLs (cotizador-journey.woowtodobien.com...)": {
+      "category": "Otros URLs (cotizador-journey.woowtodobien.com...)",
+      "totalVisits": 3,
+      "quoteIntents": 3,
+      "registrations": 3,
+      "frictionSum": 18,
+      "durationSum": 336564,
+      "pageViewsSum": 3,
+      "bounceCount": 0,
+      "frictionEventsCount": 3,
+      "sampleSessions": [
+        {
+          "id": "4f54df9ece175a75f6a3d341be3a63e7",
+          "duration": 112188,
+          "pageViews": 1,
+          "entryUrl": "https://cotizador-journey.woowtodobien.com/gracias-pago",
+          "frictionScore": 6,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/4f54df9ece175a75f6a3d341be3a63e7/play"
+        },
+        {
+          "id": "4f54df9ece175a75f6a3d341be3a63e7",
+          "duration": 112188,
+          "pageViews": 1,
+          "entryUrl": "https://cotizador-journey.woowtodobien.com/gracias-pago",
+          "frictionScore": 6,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/4f54df9ece175a75f6a3d341be3a63e7/play"
+        },
+        {
+          "id": "4f54df9ece175a75f6a3d341be3a63e7",
+          "duration": 112188,
+          "pageViews": 1,
+          "entryUrl": "https://cotizador-journey.woowtodobien.com/gracias-pago",
+          "frictionScore": 6,
+          "playbackUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/4f54df9ece175a75f6a3d341be3a63e7/play"
+        }
+      ]
+    }
+  },
+  "totalSessions": 1500
+}
