@@ -1,0 +1,308 @@
+{
+  "name": "Mouseflow - Trigger por Comentarios (Human-in-the-Loop)",
+  "active": false,
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 15
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "⏰ Cada 15 min",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "operation": "read",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $env.GOOGLE_SHEETS_ID }}"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Tabla gral"
+        },
+        "options": {
+          "range": "A1:Z10000"
+        }
+      },
+      "id": "read-sheets",
+      "name": "📊 Leer Tabla gral",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [220, 0],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "GOOGLE_SHEETS_CREDENTIAL_ID",
+          "name": "Google Sheets (configurar)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// ── Filtrar filas con Comentario pendiente de revisión ──\n// Detecta dinámicamente las columnas por nombre del header\nconst items = $input.all();\n\nif (items.length === 0) {\n  return [{ json: { pendientes: 0, filas: [] } }];\n}\n\n// Detectar nombres de columna del primer item (n8n usa headers como keys)\nconst sampleKeys = Object.keys(items[0].json);\nconsole.log('Columnas detectadas:', sampleKeys.join(', '));\n\n// Mapeo flexible de nombres de columna\nfunction findColumn(keys, aliases) {\n  return keys.find(k => {\n    const kLower = k.toLowerCase().trim();\n    return aliases.some(a => kLower === a || kLower.includes(a));\n  }) || null;\n}\n\nconst COL = {\n  FECHA: findColumn(sampleKeys, ['fecha']),\n  PRODUCTO: findColumn(sampleKeys, ['producto']),\n  PLATAFORMA: findColumn(sampleKeys, ['plataforma']),\n  SO: findColumn(sampleKeys, ['so', 'sistema operativo']),\n  ETAPA: findColumn(sampleKeys, ['etapa']),\n  PAGES: findColumn(sampleKeys, ['# pages', 'pages', 'paginas']),\n  TIPO_FRICCION: findColumn(sampleKeys, ['tipo de fricción', 'tipo de friccion']),\n  ORIGEN: findColumn(sampleKeys, ['origen']),\n  CAMPANA: findColumn(sampleKeys, ['campaña', 'campana']),\n  TIEMPO_REAL: findColumn(sampleKeys, ['tiempo real']),\n  DETALLES: findColumn(sampleKeys, ['detalles']),\n  RECORDING_URL: findColumn(sampleKeys, ['recordingurl', 'recording url', 'recording']),\n  COMENTARIOS: findColumn(sampleKeys, ['comentarios', 'comentario']),\n  RESPONSABLE: findColumn(sampleKeys, ['responsable', 'revisor']),\n  ESTADO: findColumn(sampleKeys, ['estado', 'revisión', 'revision']),\n};\n\nconsole.log('Columna Comentarios:', COL.COMENTARIOS);\nconsole.log('Columna Estado:', COL.ESTADO);\n\nif (!COL.COMENTARIOS) {\n  return [{ json: { error: 'No se encontró la columna Comentarios', pendientes: 0, filas: [] } }];\n}\n\n// Filtrar filas pendientes\nconst pendientes = [];\n\nfor (let i = 0; i < items.length; i++) {\n  const row = items[i].json;\n  const comentario = (row[COL.COMENTARIOS] || '').trim();\n  const estado = COL.ESTADO ? (row[COL.ESTADO] || '').trim() : '';\n\n  if (comentario.length > 0 && !estado.includes('✅') && !estado.toLowerCase().includes('revisado')) {\n    pendientes.push({\n      rowIndex: i + 2,  // +2 porque fila 1 es header, index 0-based\n      fecha: row[COL.FECHA] || '',\n      producto: row[COL.PRODUCTO] || '',\n      plataforma: row[COL.PLATAFORMA] || '',\n      so: row[COL.SO] || '',\n      etapa: row[COL.ETAPA] || '',\n      pages: row[COL.PAGES] || '',\n      tipoFriccion: row[COL.TIPO_FRICCION] || '',\n      origen: row[COL.ORIGEN] || '',\n      campana: row[COL.CAMPANA] || '',\n      tiempoReal: row[COL.TIEMPO_REAL] || '',\n      detalles: row[COL.DETALLES] || '',\n      recordingUrl: row[COL.RECORDING_URL] || '',\n      comentario: comentario,\n      responsable: COL.RESPONSABLE ? (row[COL.RESPONSABLE] || '') : '',\n      estadoCol: COL.ESTADO || 'Estado',\n    });\n  }\n}\n\nconsole.log(`Filas pendientes de revisión: ${pendientes.length}`);\n\nif (pendientes.length === 0) {\n  return [];  // Detiene el workflow sin output\n}\n\n// Devolver cada fila como item separado para SplitInBatches\nreturn pendientes.map(p => ({ json: p }));"
+      },
+      "id": "filter-comments",
+      "name": "🔍 Filtrar Comentarios Pendientes",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [440, 0]
+    },
+    {
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      },
+      "id": "split-batches",
+      "name": "🔁 De a 1 fila",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [660, 0]
+    },
+    {
+      "parameters": {
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  \"contents\": [{\n    \"role\": \"user\",\n    \"parts\": [{\n      \"text\": \"Eres un analista de experiencia de usuario (UX) senior especializado en optimización de conversión.\\n\\nUn analista humano ha revisado el análisis previo de una sesión de Mouseflow y ha dejado un COMENTARIO con observaciones, correcciones o preguntas adicionales.\\n\\nTu tarea es generar un ANÁLISIS REVISADO que:\\n1. Incorpore el feedback del humano como contexto adicional obligatorio.\\n2. Mantenga el enfoque POST-REGISTRO: qué hizo el usuario después de registrarse, por qué abandonó, y qué se puede mejorar.\\n3. Use la METADATA como base sólida de verdad (producto, URLs, dispositivo).\\n4. NO contradiga la metadata con las capturas.\\n5. Sea técnico, profesional y dirigido a un equipo de TI.\\n6. Sea CONCISO: máximo 150 palabras. No repitas lo que el humano ya sabe.\\n\\nFORMATO: Responde ÚNICAMENTE con un objeto JSON:\\n{\\n  \\\"analisisRevisado\\\": \\\"Texto conciso del análisis revisado. Máximo 150 palabras.\\\"\\n}\\n\\nSESIÓN A RE-ANALIZAR:\\n\\nMETADATA:\\n- Fecha: \" + $json.fecha + \"\\n- Producto: \" + $json.producto + \"\\n- Plataforma: \" + $json.plataforma + \" (\" + $json.so + \")\\n- Etapa: \" + $json.etapa + \"\\n- Páginas: \" + $json.pages + \"\\n- Tipo de fricción: \" + $json.tipoFriccion + \"\\n- Origen: \" + $json.origen + \"\\n- Campaña: \" + $json.campana + \"\\n- Tiempo real: \" + $json.tiempoReal + \"\\n- Recording URL: \" + $json.recordingUrl + \"\\n\\nANÁLISIS PREVIO (generado por IA):\\n\" + $json.detalles + \"\\n\\nCOMENTARIO DEL REVISOR HUMANO (\" + ($json.responsable || 'Anónimo') + \"):\\n\\\"\" + $json.comentario + \"\\\"\\n\\nGenera el JSON con el análisis revisado CONCISO (máximo 150 palabras) incorporando el feedback humano. Devuelve solo el JSON.\"\n    }]\n  }],\n  \"generationConfig\": {\n    \"temperature\": 0.3,\n    \"maxOutputTokens\": 1024\n  }\n}) }}",
+        "url": "=https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={{ $env.GEMINI_API_KEY }}",
+        "authentication": "none",
+        "method": "POST",
+        "options": {
+          "timeout": 30000
+        },
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        }
+      },
+      "id": "gemini-request",
+      "name": "🧠 Gemini Re-análisis",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [880, 0]
+    },
+    {
+      "parameters": {
+        "jsCode": "// ── Parsear respuesta de Gemini y construir fila para Revisiones ──\nconst geminiResponse = $input.first().json;\nconst originalData = $('🔁 De a 1 fila').first().json;\n\n// Extraer texto de la respuesta de Gemini\nlet responseText = '';\ntry {\n  responseText = geminiResponse.candidates?.[0]?.content?.parts?.[0]?.text || '';\n} catch (e) {\n  responseText = JSON.stringify(geminiResponse);\n}\n\n// Intentar parsear JSON de la respuesta\nfunction extractJson(text) {\n  if (!text) return null;\n  // Buscar en code block\n  const codeBlock = text.match(/```json\\s*([\\s\\S]*?)\\s*```/);\n  if (codeBlock) { try { return JSON.parse(codeBlock[1].trim()); } catch {} }\n  const generic = text.match(/```\\s*([\\s\\S]*?)\\s*```/);\n  if (generic) { try { return JSON.parse(generic[1].trim()); } catch {} }\n  // Intentar parsear directo\n  try { return JSON.parse(text.trim()); } catch { return null; }\n}\n\nconst parsed = extractJson(responseText);\nconst analisisRevisado = parsed?.analisisRevisado || `[Sin parsear] ${responseText.substring(0, 500)}`;\n\nconst fechaRevision = new Date().toISOString().split('T')[0];\n\nreturn [{\n  json: {\n    // Para escribir en pestaña Revisiones\n    filaOrigen: originalData.rowIndex,\n    fecha: originalData.fecha,\n    producto: originalData.producto,\n    plataforma: originalData.plataforma,\n    recordingUrl: originalData.recordingUrl,\n    comentarioHumano: originalData.comentario,\n    analisisRevisado: analisisRevisado,\n    responsable: originalData.responsable,\n    fechaRevision: fechaRevision,\n    // Para marcar en Tabla gral\n    estadoCol: originalData.estadoCol,\n    rowIndex: originalData.rowIndex,\n  }\n}];"
+      },
+      "id": "parse-gemini",
+      "name": "📋 Parsear Respuesta Gemini",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1100, 0]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $env.GOOGLE_SHEETS_ID }}"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Revisiones"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Fila Origen": "={{ $json.filaOrigen }}",
+            "Fecha": "={{ $json.fecha }}",
+            "Producto": "={{ $json.producto }}",
+            "Plataforma": "={{ $json.plataforma }}",
+            "RecordingUrl": "={{ $json.recordingUrl }}",
+            "Comentario Humano": "={{ $json.comentarioHumano }}",
+            "Análisis Revisado": "={{ $json.analisisRevisado }}",
+            "Revisado por": "={{ $json.responsable }}",
+            "Fecha de Revisión": "={{ $json.fechaRevision }}"
+          }
+        },
+        "options": {}
+      },
+      "id": "write-revisiones",
+      "name": "📝 Escribir en Revisiones",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [1320, 0],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "GOOGLE_SHEETS_CREDENTIAL_ID",
+          "name": "Google Sheets (configurar)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $env.GOOGLE_SHEETS_ID }}"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Tabla gral"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Estado": "✅ Revisado"
+          }
+        },
+        "options": {
+          "cellFormat": "USER_ENTERED"
+        },
+        "filtersUI": {
+          "values": [
+            {
+              "lookupColumn": "row_number",
+              "lookupValue": "={{ $json.rowIndex }}"
+            }
+          ]
+        }
+      },
+      "id": "mark-reviewed",
+      "name": "✅ Marcar Revisado",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [1540, 0],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "GOOGLE_SHEETS_CREDENTIAL_ID",
+          "name": "Google Sheets (configurar)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "wait-id",
+              "name": "waitTime",
+              "value": 2000,
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "wait-node",
+      "name": "⏳ Wait 2s (rate limit)",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [1760, 0]
+    },
+    {
+      "parameters": {
+        "jsCode": "// ── Construir resumen de todas las revisiones procesadas ──\nconst allItems = $('📋 Parsear Respuesta Gemini').all();\n\nconst totalProcesadas = allItems.length;\nconst resumen = allItems.map((item, i) => {\n  const d = item.json;\n  return `${i+1}. Fila ${d.filaOrigen} (${d.producto}) — ${d.comentarioHumano.substring(0, 60)}...`;\n}).join('\\n');\n\nconst fechaHora = new Date().toLocaleString('es-MX', { timeZone: 'America/Mexico_City' });\n\nreturn [{\n  json: {\n    subject: `🔄 Mouseflow: ${totalProcesadas} revisión(es) procesada(s) - ${fechaHora}`,\n    body: `Se procesaron ${totalProcesadas} comentarios con re-análisis de Gemini:\\n\\n${resumen}\\n\\nRevisa los resultados en la pestaña \"Revisiones\" del Google Sheet.`,\n    totalProcesadas\n  }\n}];"
+      },
+      "id": "build-summary",
+      "name": "📊 Construir Resumen",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1100, 300]
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $env.NOTIFICATION_EMAIL || 'tu-email@empresa.com' }}",
+        "subject": "={{ $json.subject }}",
+        "emailType": "text",
+        "message": "={{ $json.body }}"
+      },
+      "id": "send-email",
+      "name": "📧 Notificación Email",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [1320, 300],
+      "credentials": {
+        "smtp": {
+          "id": "SMTP_CREDENTIAL_ID",
+          "name": "SMTP (configurar)"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "⏰ Cada 15 min": {
+      "main": [
+        [{ "node": "📊 Leer Tabla gral", "type": "main", "index": 0 }]
+      ]
+    },
+    "📊 Leer Tabla gral": {
+      "main": [
+        [{ "node": "🔍 Filtrar Comentarios Pendientes", "type": "main", "index": 0 }]
+      ]
+    },
+    "🔍 Filtrar Comentarios Pendientes": {
+      "main": [
+        [{ "node": "🔁 De a 1 fila", "type": "main", "index": 0 }]
+      ]
+    },
+    "🔁 De a 1 fila": {
+      "main": [
+        [{ "node": "🧠 Gemini Re-análisis", "type": "main", "index": 0 }],
+        [{ "node": "📊 Construir Resumen", "type": "main", "index": 0 }]
+      ]
+    },
+    "🧠 Gemini Re-análisis": {
+      "main": [
+        [{ "node": "📋 Parsear Respuesta Gemini", "type": "main", "index": 0 }]
+      ]
+    },
+    "📋 Parsear Respuesta Gemini": {
+      "main": [
+        [{ "node": "📝 Escribir en Revisiones", "type": "main", "index": 0 }]
+      ]
+    },
+    "📝 Escribir en Revisiones": {
+      "main": [
+        [{ "node": "✅ Marcar Revisado", "type": "main", "index": 0 }]
+      ]
+    },
+    "✅ Marcar Revisado": {
+      "main": [
+        [{ "node": "⏳ Wait 2s (rate limit)", "type": "main", "index": 0 }]
+      ]
+    },
+    "⏳ Wait 2s (rate limit)": {
+      "main": [
+        [{ "node": "🔁 De a 1 fila", "type": "main", "index": 0 }]
+      ]
+    },
+    "📊 Construir Resumen": {
+      "main": [
+        [{ "node": "📧 Notificación Email", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "callerPolicy": "workflowsFromSameOwner",
+    "errorWorkflow": ""
+  },
+  "staticData": null,
+  "tags": [
+    { "name": "mouseflow" },
+    { "name": "human-in-the-loop" },
+    { "name": "gemini" }
+  ],
+  "pinData": {}
+}

@@ -100,7 +100,25 @@ async function performAutoLogin(page) {
       return false;
     }
   } catch (err) {
-    console.error(`      [Auth] Error durante login automático: ${err.message}`);
+    console.warn(`      [Auth] Login automático falló o requiere interacción: ${err.message}`);
+    console.log('      ⚠️ Por favor inicia sesión manualmente en la ventana del navegador (Google SSO o credenciales)...');
+    console.log('      ⏳ Esperando inicio de sesión manual (máximo 90 segundos)...');
+    
+    // Esperar a que el usuario se loguee y sea redirigido
+    let success = false;
+    for (let i = 0; i < 45; i++) {
+      await page.waitForTimeout(2000);
+      const currentUrl = page.url();
+      if (currentUrl.includes('/websites') || currentUrl.includes('/recordings') || currentUrl.includes('/dashboard')) {
+        success = true;
+        break;
+      }
+    }
+    
+    if (success) {
+      console.log('      [Auth] ¡Inicio de sesión manual detectado y exitoso!');
+      return true;
+    }
     return false;
   }
 }

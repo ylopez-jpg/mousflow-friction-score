@@ -1,0 +1,235 @@
+{
+  "name": "Mouseflow - Resumen Semanal Inteligente",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9 * * 1"
+            }
+          ]
+        }
+      },
+      "id": "cron-weekly",
+      "name": "⏰ Lunes 9AM",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "operation": "read",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $env.GOOGLE_SHEETS_ID }}"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Tabla gral"
+        },
+        "options": {
+          "range": "A1:Z10000"
+        }
+      },
+      "id": "read-all-data",
+      "name": "📊 Leer Tabla gral",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [220, 0],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "GOOGLE_SHEETS_CREDENTIAL_ID",
+          "name": "Google Sheets (configurar)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// ── Filtrar filas de los últimos 7 días y construir resumen ──\nconst items = $input.all();\n\nif (items.length === 0) {\n  return [{ json: { error: 'No hay datos', totalFilas: 0 } }];\n}\n\n// Calcular fecha de hace 7 días\nconst now = new Date();\nconst sevenDaysAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);\nconst sevenDaysAgoStr = sevenDaysAgo.toISOString().split('T')[0];\n\n// Detectar columna de fecha\nconst sampleKeys = Object.keys(items[0].json);\nconst fechaCol = sampleKeys.find(k => k.toLowerCase().includes('fecha')) || 'Fecha';\nconst productoCol = sampleKeys.find(k => k.toLowerCase().includes('producto')) || 'Producto';\nconst tipoFriccionCol = sampleKeys.find(k => {\n  const kl = k.toLowerCase();\n  return kl.includes('tipo de fricción') || kl.includes('tipo de friccion');\n}) || 'Tipo de fricción';\nconst plataformaCol = sampleKeys.find(k => k.toLowerCase().includes('plataforma')) || 'Plataforma';\nconst detallesCol = sampleKeys.find(k => k.toLowerCase().includes('detalles')) || 'Detalles';\nconst etapaCol = sampleKeys.find(k => k.toLowerCase().includes('etapa')) || 'Etapa';\n\n// Filtrar por fecha\nconst recentItems = items.filter(item => {\n  const fecha = item.json[fechaCol] || '';\n  return fecha >= sevenDaysAgoStr;\n});\n\nconsole.log(`Filas de últimos 7 días: ${recentItems.length} de ${items.length} totales`);\n\nif (recentItems.length === 0) {\n  return [{ json: { error: 'No hay datos de la última semana', totalFilas: 0 } }];\n}\n\n// Estadísticas para el prompt\nconst stats = {\n  totalSesiones: recentItems.length,\n  porProducto: {},\n  porTipoFriccion: {},\n  porPlataforma: {},\n  porEtapa: {},\n};\n\nrecentItems.forEach(item => {\n  const row = item.json;\n  const prod = row[productoCol] || 'Desconocido';\n  const tipo = row[tipoFriccionCol] || 'Desconocido';\n  const plat = row[plataformaCol] || 'Desconocido';\n  const etapa = row[etapaCol] || 'Desconocido';\n\n  stats.porProducto[prod] = (stats.porProducto[prod] || 0) + 1;\n  stats.porTipoFriccion[tipo] = (stats.porTipoFriccion[tipo] || 0) + 1;\n  stats.porPlataforma[plat] = (stats.porPlataforma[plat] || 0) + 1;\n  stats.porEtapa[etapa] = (stats.porEtapa[etapa] || 0) + 1;\n});\n\n// Construir muestra de detalles (máximo 10)\nconst detallesMuestra = recentItems.slice(0, 10).map(item => {\n  const row = item.json;\n  return `- [${row[productoCol]}] ${row[tipoFriccionCol]}: ${(row[detallesCol] || '').substring(0, 200)}`;\n}).join('\\n');\n\nconst rangoFechas = `${sevenDaysAgoStr} al ${now.toISOString().split('T')[0]}`;\n\nreturn [{\n  json: {\n    rangoFechas,\n    stats: JSON.stringify(stats, null, 2),\n    detallesMuestra,\n    totalFilas: recentItems.length,\n  }\n}];"
+      },
+      "id": "prepare-data",
+      "name": "📋 Preparar Datos Semana",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [440, 0]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "has-data",
+              "leftValue": "={{ $json.totalFilas }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "id": "check-data",
+      "name": "❓ ¿Hay datos?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [660, 0]
+    },
+    {
+      "parameters": {
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  \"contents\": [{\n    \"role\": \"user\",\n    \"parts\": [{\n      \"text\": \"Eres un analista de UX senior. Genera un RESUMEN EJECUTIVO SEMANAL de fricción de usuarios basado en los datos de Mouseflow.\\n\\nREGLAS:\\n1. Escribe en español profesional, técnico y accionable.\\n2. Dirigido al equipo de producto, diseño y desarrollo.\\n3. Estructura el resumen en estas secciones:\\n   - 📊 Métricas clave (total sesiones, producto más afectado, tipo de fricción más común)\\n   - 🔥 Top 3 problemas críticos de la semana (con descripción breve)\\n   - 📈 Tendencias (comparado con semanas anteriores si hay datos)\\n   - 💡 Recomendaciones prioritarias (máximo 3, técnicas y accionables)\\n   - 🎯 Siguiente acción sugerida\\n4. Sé conciso: máximo 400 palabras.\\n5. No inventes datos que no estén en las estadísticas.\\n\\nFORMATO: Responde con un JSON:\\n{\\n  \\\"resumenEjecutivo\\\": \\\"Texto completo del resumen con emojis y formato\\\",\\n  \\\"metricasClave\\\": {\\n    \\\"totalSesiones\\\": N,\\n    \\\"productoMasAfectado\\\": \\\"nombre\\\",\\n    \\\"friccionMasComun\\\": \\\"tipo\\\",\\n    \\\"severidad\\\": \\\"alta/media/baja\\\"\\n  },\\n  \\\"top3Problemas\\\": [\\\"problema1\\\", \\\"problema2\\\", \\\"problema3\\\"]\\n}\\n\\nDATOS DE LA SEMANA (\" + $json.rangoFechas + \"):\\n\\nESTADÍSTICAS:\\n\" + $json.stats + \"\\n\\nMUESTRA DE SESIONES (primeras 10):\\n\" + $json.detallesMuestra\n    }]\n  }],\n  \"generationConfig\": {\n    \"temperature\": 0.4,\n    \"maxOutputTokens\": 2048\n  }\n}) }}",
+        "url": "=https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={{ $env.GEMINI_API_KEY }}",
+        "authentication": "none",
+        "method": "POST",
+        "options": {
+          "timeout": 60000
+        },
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        }
+      },
+      "id": "gemini-summary",
+      "name": "🧠 Gemini Resumen Semanal",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [880, 0]
+    },
+    {
+      "parameters": {
+        "jsCode": "// ── Parsear respuesta de Gemini ──\nconst geminiResponse = $input.first().json;\nconst prepData = $('📋 Preparar Datos Semana').first().json;\n\nlet responseText = '';\ntry {\n  responseText = geminiResponse.candidates?.[0]?.content?.parts?.[0]?.text || '';\n} catch (e) {\n  responseText = JSON.stringify(geminiResponse);\n}\n\n// Parsear JSON\nfunction extractJson(text) {\n  if (!text) return null;\n  const codeBlock = text.match(/```json\\s*([\\s\\S]*?)\\s*```/);\n  if (codeBlock) { try { return JSON.parse(codeBlock[1].trim()); } catch {} }\n  const generic = text.match(/```\\s*([\\s\\S]*?)\\s*```/);\n  if (generic) { try { return JSON.parse(generic[1].trim()); } catch {} }\n  try { return JSON.parse(text.trim()); } catch { return null; }\n}\n\nconst parsed = extractJson(responseText);\nconst resumen = parsed?.resumenEjecutivo || responseText;\nconst metricas = parsed?.metricasClave || {};\nconst top3 = parsed?.top3Problemas || [];\n\nconst fechaSemana = prepData.rangoFechas;\nconst fechaGeneracion = new Date().toISOString().split('T')[0];\n\nreturn [{\n  json: {\n    // Para Google Sheets\n    semana: fechaSemana,\n    fechaGeneracion: fechaGeneracion,\n    totalSesiones: metricas.totalSesiones || prepData.totalFilas,\n    productoMasAfectado: metricas.productoMasAfectado || '',\n    friccionMasComun: metricas.friccionMasComun || '',\n    severidad: metricas.severidad || '',\n    top3: top3.join(' | '),\n    resumenEjecutivo: resumen,\n    // Para email\n    subject: `📈 Resumen Semanal Mouseflow - ${fechaSemana}`,\n    body: resumen\n  }\n}];"
+      },
+      "id": "parse-summary",
+      "name": "📋 Parsear Resumen",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1100, 0]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $env.GOOGLE_SHEETS_ID }}"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Resumen Semanal"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Semana": "={{ $json.semana }}",
+            "Fecha Generación": "={{ $json.fechaGeneracion }}",
+            "Total Sesiones": "={{ $json.totalSesiones }}",
+            "Producto Más Afectado": "={{ $json.productoMasAfectado }}",
+            "Fricción Más Común": "={{ $json.friccionMasComun }}",
+            "Severidad": "={{ $json.severidad }}",
+            "Top 3 Problemas": "={{ $json.top3 }}",
+            "Resumen Ejecutivo": "={{ $json.resumenEjecutivo }}"
+          }
+        },
+        "options": {}
+      },
+      "id": "write-summary",
+      "name": "📝 Guardar Resumen Semanal",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [1320, 0],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "GOOGLE_SHEETS_CREDENTIAL_ID",
+          "name": "Google Sheets (configurar)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $env.NOTIFICATION_EMAIL || 'tu-email@empresa.com' }}",
+        "subject": "={{ $json.subject }}",
+        "emailType": "text",
+        "message": "={{ $json.body }}"
+      },
+      "id": "send-summary-email",
+      "name": "📧 Email Resumen al Equipo",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [1540, 0],
+      "credentials": {
+        "smtp": {
+          "id": "SMTP_CREDENTIAL_ID",
+          "name": "SMTP (configurar)"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "⏰ Lunes 9AM": {
+      "main": [
+        [{ "node": "📊 Leer Tabla gral", "type": "main", "index": 0 }]
+      ]
+    },
+    "📊 Leer Tabla gral": {
+      "main": [
+        [{ "node": "📋 Preparar Datos Semana", "type": "main", "index": 0 }]
+      ]
+    },
+    "📋 Preparar Datos Semana": {
+      "main": [
+        [{ "node": "❓ ¿Hay datos?", "type": "main", "index": 0 }]
+      ]
+    },
+    "❓ ¿Hay datos?": {
+      "main": [
+        [{ "node": "🧠 Gemini Resumen Semanal", "type": "main", "index": 0 }],
+        []
+      ]
+    },
+    "🧠 Gemini Resumen Semanal": {
+      "main": [
+        [{ "node": "📋 Parsear Resumen", "type": "main", "index": 0 }]
+      ]
+    },
+    "📋 Parsear Resumen": {
+      "main": [
+        [{ "node": "📝 Guardar Resumen Semanal", "type": "main", "index": 0 }]
+      ]
+    },
+    "📝 Guardar Resumen Semanal": {
+      "main": [
+        [{ "node": "📧 Email Resumen al Equipo", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "callerPolicy": "workflowsFromSameOwner",
+    "timezone": "America/Mexico_City"
+  },
+  "staticData": null,
+  "tags": [
+    { "name": "mouseflow" },
+    { "name": "weekly-report" },
+    { "name": "gemini" }
+  ],
+  "pinData": {}
+}

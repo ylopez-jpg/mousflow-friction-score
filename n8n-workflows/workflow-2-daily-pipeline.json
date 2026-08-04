@@ -1,0 +1,176 @@
+{
+  "name": "Mouseflow - Pipeline Diario Automático",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 8 * * *"
+            }
+          ]
+        }
+      },
+      "id": "cron-daily",
+      "name": "⏰ Cron 8AM diario",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "jsCode": "// ── Calcular fecha de ayer en zona horaria de México (UTC-6) ──\nconst now = new Date();\nconst mxOffset = -6 * 60;\nconst localOffset = now.getTimezoneOffset();\nconst diffMinutes = localOffset - mxOffset;\nconst mxTime = new Date(now.getTime() + diffMinutes * 60 * 1000);\nmxTime.setDate(mxTime.getDate() - 1);\n\nconst year = mxTime.getFullYear();\nconst month = String(mxTime.getMonth() + 1).padStart(2, '0');\nconst day = String(mxTime.getDate()).padStart(2, '0');\nconst yesterday = `${year}-${month}-${day}`;\n\n// Día de la semana en español\nconst dias = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];\nconst diaSemana = dias[mxTime.getDay()];\n\nconsole.log(`Pipeline para: ${yesterday} (${diaSemana})`);\n\n// Saltar domingos (generalmente sin tráfico significativo)\nconst skipWeekend = false; // Cambiar a true si quieres saltar fines de semana\nif (skipWeekend && (mxTime.getDay() === 0)) {\n  console.log('Domingo detectado, saltando...');\n  return [];\n}\n\nreturn [{\n  json: {\n    date: yesterday,\n    dayOfWeek: diaSemana,\n    perDay: 2,\n    noCiclistas: true,\n    command: `node run-pipeline-range-dynamic.js --start=${yesterday} --end=${yesterday} --per-day=2 --no-ciclistas`\n  }\n}];"
+      },
+      "id": "calc-date",
+      "name": "📅 Calcular Fecha Ayer",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [220, 0]
+    },
+    {
+      "parameters": {
+        "command": "={{ $json.command }}",
+        "cwd": "={{ $env.PROJECT_PATH || 'c:\\\\Users\\\\DianaCruzRosales\\\\Desktop\\\\Proyectos\\\\mouseflow-friction-score' }}",
+        "timeout": 900
+      },
+      "id": "exec-pipeline",
+      "name": "⚙️ Ejecutar Pipeline",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [440, 0]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "exit-code-check",
+              "leftValue": "={{ $json.exitCode }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "id": "check-result",
+      "name": "❓ ¿Éxito?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [660, 0]
+    },
+    {
+      "parameters": {
+        "jsCode": "// ── Construir notificación de éxito ──\nconst execResult = $('⚙️ Ejecutar Pipeline').first().json;\nconst dateInfo = $('📅 Calcular Fecha Ayer').first().json;\n\n// Extraer métricas del output\nconst stdout = execResult.stdout || '';\nconst sesionesMatch = stdout.match(/Total sesiones procesadas: (\\d+)/);\nconst totalSesiones = sesionesMatch ? sesionesMatch[1] : '?';\n\nconst collagesMatch = stdout.match(/Collages creados: (\\d+)/);\nconst totalCollages = collagesMatch ? collagesMatch[1] : '?';\n\nconst erroresMatch = stdout.match(/Errores:\\s+(\\d+)/);\nconst totalErrores = erroresMatch ? erroresMatch[1] : '0';\n\nconst fechaHora = new Date().toLocaleString('es-MX', { timeZone: 'America/Mexico_City' });\nconst sheetUrl = `https://docs.google.com/spreadsheets/d/${$env.GOOGLE_SHEETS_ID || 'TU_SHEET_ID'}/edit`;\n\nreturn [{\n  json: {\n    subject: `✅ Pipeline Mouseflow OK - ${dateInfo.date} (${dateInfo.dayOfWeek})`,\n    body: `Pipeline completado exitosamente:\\n\\n📅 Fecha analizada: ${dateInfo.date} (${dateInfo.dayOfWeek})\\n📊 Sesiones procesadas: ${totalSesiones}\\n📸 Collages capturados: ${totalCollages}\\n❌ Errores: ${totalErrores}\\n⏰ Ejecutado: ${fechaHora}\\n\\n🔗 Ver reporte: ${sheetUrl}\\n\\n--- Output resumido ---\\n${stdout.slice(-500)}`,\n    status: 'success'\n  }\n}];"
+      },
+      "id": "success-msg",
+      "name": "✅ Mensaje Éxito",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [880, -100]
+    },
+    {
+      "parameters": {
+        "jsCode": "// ── Construir notificación de error ──\nconst execResult = $('⚙️ Ejecutar Pipeline').first().json;\nconst dateInfo = $('📅 Calcular Fecha Ayer').first().json;\n\nconst stderr = execResult.stderr || '';\nconst stdout = execResult.stdout || '';\nconst exitCode = execResult.exitCode || 'desconocido';\n\nconst fechaHora = new Date().toLocaleString('es-MX', { timeZone: 'America/Mexico_City' });\n\nreturn [{\n  json: {\n    subject: `🚨 Pipeline Mouseflow FALLÓ - ${dateInfo.date}`,\n    body: `El pipeline diario falló:\\n\\n📅 Fecha: ${dateInfo.date} (${dateInfo.dayOfWeek})\\n❌ Exit code: ${exitCode}\\n⏰ Hora: ${fechaHora}\\n\\n--- STDERR ---\\n${stderr.slice(-500)}\\n\\n--- STDOUT (últimas líneas) ---\\n${stdout.slice(-500)}\\n\\n💡 Tip: Verifica que Chrome esté abierto con debug en puerto 9222 si las capturas fallaron.`,\n    status: 'error'\n  }\n}];"
+      },
+      "id": "error-msg",
+      "name": "🚨 Mensaje Error",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [880, 100]
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $env.NOTIFICATION_EMAIL || 'tu-email@empresa.com' }}",
+        "subject": "={{ $json.subject }}",
+        "emailType": "text",
+        "message": "={{ $json.body }}"
+      },
+      "id": "send-success-email",
+      "name": "📧 Email Éxito",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [1100, -100],
+      "credentials": {
+        "smtp": {
+          "id": "SMTP_CREDENTIAL_ID",
+          "name": "SMTP (configurar)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $env.NOTIFICATION_EMAIL || 'tu-email@empresa.com' }}",
+        "subject": "={{ $json.subject }}",
+        "emailType": "text",
+        "message": "={{ $json.body }}"
+      },
+      "id": "send-error-email",
+      "name": "📧 Email Error",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [1100, 100],
+      "credentials": {
+        "smtp": {
+          "id": "SMTP_CREDENTIAL_ID",
+          "name": "SMTP (configurar)"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "⏰ Cron 8AM diario": {
+      "main": [
+        [{ "node": "📅 Calcular Fecha Ayer", "type": "main", "index": 0 }]
+      ]
+    },
+    "📅 Calcular Fecha Ayer": {
+      "main": [
+        [{ "node": "⚙️ Ejecutar Pipeline", "type": "main", "index": 0 }]
+      ]
+    },
+    "⚙️ Ejecutar Pipeline": {
+      "main": [
+        [{ "node": "❓ ¿Éxito?", "type": "main", "index": 0 }]
+      ]
+    },
+    "❓ ¿Éxito?": {
+      "main": [
+        [{ "node": "✅ Mensaje Éxito", "type": "main", "index": 0 }],
+        [{ "node": "🚨 Mensaje Error", "type": "main", "index": 0 }]
+      ]
+    },
+    "✅ Mensaje Éxito": {
+      "main": [
+        [{ "node": "📧 Email Éxito", "type": "main", "index": 0 }]
+      ]
+    },
+    "🚨 Mensaje Error": {
+      "main": [
+        [{ "node": "📧 Email Error", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "callerPolicy": "workflowsFromSameOwner",
+    "timezone": "America/Mexico_City"
+  },
+  "staticData": null,
+  "tags": [
+    { "name": "mouseflow" },
+    { "name": "pipeline" },
+    { "name": "daily" }
+  ],
+  "pinData": {}
+}
