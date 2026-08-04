@@ -25,7 +25,12 @@
     "pipeline": "node run-pipeline.js",
     "pipeline:fast": "node run-pipeline.js --fast",
     "pipeline:range:two-per-day": "node run-pipeline-range-two-per-day.js",
-    "pipeline:range:three-per-day": "node run-pipeline-range-three-per-day.js"
+    "pipeline:range:three-per-day": "node run-pipeline-range-three-per-day.js",
+    "pipeline:range": "node run-pipeline-range-dynamic.js",
+    "generate:pdf": "node generate-executive-pdf.js",
+    "reanalysis:265": "node run-reanalysis-265.js",
+    "reanalysis:265:skip-capture": "node run-reanalysis-265.js --skip-capture",
+    "step4:comments": "node process-comments.js"
   },
   "dependencies": {
     "@google/genai": "^1.51.0",

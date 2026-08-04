@@ -10,7 +10,7 @@ dotenv.config();
 const EMAIL      = process.env.MOUSEFLOW_EMAIL;
 const API_KEY    = process.env.MOUSEFLOW_API_KEY;
 const WEBSITE_ID = process.env.MOUSEFLOW_WEBSITE_ID;
-const HEADLESS   = process.env.HEADLESS !== 'false';
+const HEADLESS   = false;
 const OUTPUT_DIR = 'capturas';
 const SOURCE_FILE = 'last_sessions.json';
 const COOKIES_FILE = 'mouseflow_cookies.json';
@@ -242,8 +242,14 @@ async function createCollage(buffers, sessionId, device) {
     }
 
     const collageBuffer = await canvas.composite(composites).png().toBuffer();
-    const filename = `${sessionId}_recording_collage.png`;
-    const outputPath = join(OUTPUT_DIR, filename);
+    const shortId = String(sessionId).slice(-5);
+    const filename = `MF_collage_${shortId}.png`;
+    const dateStr = new Date().toISOString().split('T')[0];
+    const downloadsDir = join(process.env.USERPROFILE || process.env.HOME || '', 'Downloads', `Mouseflow_Capturas_${dateStr}`);
+    if (!existsSync(downloadsDir)) {
+      mkdirSync(downloadsDir, { recursive: true });
+    }
+    const outputPath = join(downloadsDir, filename);
     await sharp(collageBuffer).toFile(outputPath);
     return { path: outputPath, width: totalWidth, height: totalHeight, pageCount: images.length };
   } else {
@@ -263,8 +269,14 @@ async function createCollage(buffers, sessionId, device) {
     }
 
     const collageBuffer = await canvas.composite(composites).png().toBuffer();
-    const filename = `${sessionId}_recording_collage.png`;
-    const outputPath = join(OUTPUT_DIR, filename);
+    const shortId = String(sessionId).slice(-5);
+    const filename = `MF_collage_${shortId}.png`;
+    const dateStr = new Date().toISOString().split('T')[0];
+    const downloadsDir = join(process.env.USERPROFILE || process.env.HOME || '', 'Downloads', `Mouseflow_Capturas_${dateStr}`);
+    if (!existsSync(downloadsDir)) {
+      mkdirSync(downloadsDir, { recursive: true });
+    }
+    const outputPath = join(downloadsDir, filename);
     await sharp(collageBuffer).toFile(outputPath);
     return { path: outputPath, width: totalWidth, height: totalHeight, pageCount: images.length };
   }

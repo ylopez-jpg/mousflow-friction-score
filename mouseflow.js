@@ -18,19 +18,21 @@ if (missing.length) {
 }
 
 // --- 2. Calcular fecha en formato YYYY-MM-DD (zona horaria de Mexico, UTC-6) ---
-// Acepta --date YYYY-MM-DD como argumento. Si no se pasa, usa la fecha de HOY en México.
-function getTodayMX() {
+// Acepta --date YYYY-MM-DD como argumento. Si no se pasa, usa AYER en México
+// (las sesiones del día anterior se consolidan y analizan al día siguiente).
+function getYesterdayMX() {
   const now = new Date();
   const mxOffset = -6 * 60; // minutos
   const localOffset = now.getTimezoneOffset();
   const diffMinutes = (localOffset - mxOffset);
   const mxTime = new Date(now.getTime() + diffMinutes * 60 * 1000);
+  mxTime.setDate(mxTime.getDate() - 1);
   return mxTime.toISOString().split('T')[0];
 }
 
 const dateArg = process.argv.find(a => a.startsWith('--date='));
 const dateArgValue = dateArg ? dateArg.split('=')[1] : process.argv[process.argv.indexOf('--date') + 1];
-const dateStr = (dateArgValue && /^\d{4}-\d{2}-\d{2}$/.test(dateArgValue)) ? dateArgValue : getTodayMX();
+const dateStr = (dateArgValue && /^\d{4}-\d{2}-\d{2}$/.test(dateArgValue)) ? dateArgValue : getYesterdayMX();
 
 // Calcular todate (exclusivo): día siguiente a ayer
 const toDate = new Date(dateStr + 'T00:00:00-06:00');

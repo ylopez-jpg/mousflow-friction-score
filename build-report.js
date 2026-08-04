@@ -3,6 +3,15 @@ import { readFileSync, writeFileSync } from 'fs';
 const SOURCE_FILE = 'last_sessions.json';
 const OUTPUT_FILE = 'report_rows.json';
 
+// Convierte segundos a formato legible: "Xm Ys" o "Xs" si es menos de 60s
+function formatTime(totalSeconds) {
+  const sec = Math.round(Number(totalSeconds) || 0);
+  if (sec < 60) return `${sec}s`;
+  const min = Math.floor(sec / 60);
+  const rem = sec % 60;
+  return rem > 0 ? `${min}m ${rem}s` : `${min}m`;
+}
+
 // --- 1. Leer fuente ---
 let rawInput;
 try {
@@ -218,16 +227,16 @@ function buildDetalles(session, producto, plataforma, so, etapa, tipoFriccion, p
   quePaso = `El usuario llegó a "${producto}" ${deviceDesc} vía ${originDesc}${campaignDesc}. `;
 
   if (hasConversion) {
-    quePaso += `A pesar de los problemas, **completó el registro** en etapa "${etapa.toLowerCase()}" (${pages} páginas, ${engagementTimeSec}s). `;
+    quePaso += `A pesar de los problemas, **completó el registro** en etapa "${etapa.toLowerCase()}" (${pages} páginas, ${formatTime(engagementTimeSec)}). `;
     if (loginCount > 1) {
       quePaso += `Sin embargo, tuvo que entrar y salir ${loginCount} veces del formulario antes de concluir. `;
     }
   } else if (pages === 1) {
-    quePaso += `En etapa "${etapa.toLowerCase()}" visitó 1 página durante ${engagementTimeSec}s y abandonó sin registrar datos. `;
+    quePaso += `En etapa "${etapa.toLowerCase()}" visitó 1 página durante ${formatTime(engagementTimeSec)} y abandonó sin registrar datos. `;
   } else if (loginCount > 1) {
-    quePaso += `En etapa "${etapa.toLowerCase()}" navegó ${pages} páginas (${engagementTimeSec}s) y alternó ${loginCount} veces entre landing y registro sin concluir. `;
+    quePaso += `En etapa "${etapa.toLowerCase()}" navegó ${pages} páginas (${formatTime(engagementTimeSec)}) y alternó ${loginCount} veces entre landing y registro sin concluir. `;
   } else {
-    quePaso += `En etapa "${etapa.toLowerCase()}" visitó ${pages} páginas durante ${engagementTimeSec}s y abandonó sin concluir. `;
+    quePaso += `En etapa "${etapa.toLowerCase()}" visitó ${pages} páginas durante ${formatTime(engagementTimeSec)} y abandonó sin concluir. `;
   }
 
   if (eventCount > 0) {
@@ -371,7 +380,7 @@ const rows = sessions.map(session => {
     'Tipo de fricción': tipoFriccion,
     Origen: referrerType,
     Campaña: campaign,
-    'Tiempo real': engagementTimeSec,
+    'Tiempo real': formatTime(engagementTimeSec),
     Detalles: detalles,
     SessionId: session?.sessionId || '',
     RecordingUrl: session?.recordingUrl || session?.mediaUrl || '',

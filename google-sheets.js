@@ -10,9 +10,12 @@ const REPORT_FILE = args.find(a => !a.startsWith('--')) || 'report_rows.json';
 const hasCleanFlag = args.includes('--clean');
 
 // --- Modo de escritura ---
-// Variable de entorno GOOGLE_SHEETS_MODE: "clean" o "append" (default: "clean")
+// Variable de entorno GOOGLE_SHEETS_MODE: "clean" o "append" (default: "append")
 // También se puede forzar con --clean desde la línea de comandos
-const SHEETS_MODE = hasCleanFlag ? 'clean' : (process.env.GOOGLE_SHEETS_MODE || 'clean');
+// IMPORTANTE: el default es "append" para NO borrar sesiones previas. El script
+// siempre agrega al final, a partir de la siguiente fila disponible. Nunca borra
+// filas existentes. Si necesitas reiniciar, usa --clean explícitamente.
+const SHEETS_MODE = hasCleanFlag ? 'clean' : (process.env.GOOGLE_SHEETS_MODE || 'append');
 
 // --- 1. Validar variables de entorno ---
 const SPREADSHEET_ID = process.env.GOOGLE_SHEETS_ID;
@@ -181,23 +184,69 @@ try {
     console.log(`✅ ${dataRows.length} filas escritas a partir de la fila 2`);
 
   } else if (hasHeader && SHEETS_MODE === 'append') {
-    // --- APPEND MODE: agregar fila en blanco + filas después de las existentes ---
-    const existingData = await sheets.spreadsheets.values.get({
+    // --- APPEND MODE: detectar última fila real con datos y preguntar dónde escribir ---
+    // Lee la columna A completa para encontrar la última fila con contenido
+    const columnA = await sheets.spreadsheets.values.get({
       spreadsheetId: SPREADSHEET_ID,
-      range: `${SHEET_NAME}!A1:Z10000`
+      range: `${SHEET_NAME}!A1:A10000`
     });
-    const existingRows = existingData.data.values || [];
-    const blankRow = existingRows.length + 1;
-    const startRow = blankRow + 1;
+    const rowsA = columnA.data.values || [];
+    const lastRowWithData = rowsA.length; // índice 0-based, suma 1 = última fila real
+
+    // Detectar fila "definida por el usuario" en .env (GOOGLE_SHEETS_START_ROW)
+    // Si no está definida, preguntar al usuario
+    let startRow;
+    const userStartRow = process.env.GOOGLE_SHEETS_START_ROW;
+
+    if (userStartRow) {
+      startRow = parseInt(userStartRow, 10);
+      console.log(`\nÚltima fila con datos: ${lastRowWithData}`);
+      console.log(`Fila de inicio configurada en .env: ${startRow}`);
+    } else {
+      // Preguntar al usuario
+      console.log(`\n📊 Última fila con datos en el Sheet: ${lastRowWithData}`);
+      console.log(`📊 Filas a escribir: ${dataRows.length}`);
+      console.log(`\n¿Desde qué fila quieres empezar?`);
+      console.log(`  - Enter = empezar justo después (fila ${lastRowWithData + 2}, con 1 línea en blanco)`);
+      console.log(`  - Número específico = usar esa fila como inicio`);
+
+      // Usar readline para preguntar
+      const readline = await import('readline');
+      const rl = readline.createInterface({
+        input: process.stdin,
+        output: process.stdout
+      });
+
+      const answer = await new Promise(resolve => {
+        rl.question('Fila de inicio: ', resolve);
+      });
+      rl.close();
+
+      if (answer.trim() === '') {
+        startRow = lastRowWithData + 2; // +1 para línea en blanco, +1 para siguiente fila
+      } else {
+        startRow = parseInt(answer.trim(), 10);
+        if (isNaN(startRow) || startRow < 1) {
+          console.error('Fila inválida, usando última fila + 2');
+          startRow = lastRowWithData + 2;
+        }
+      }
+    }
+
+    // Línea en blanco de separación
+    const blankRow = startRow - 1;
     const endRow = startRow + dataRows.length - 1;
 
     // Escribir fila en blanco como separador
-    await sheets.spreadsheets.values.update({
-      spreadsheetId: SPREADSHEET_ID,
-      range: `${SHEET_NAME}!A${blankRow}:L${blankRow}`,
-      valueInputOption: 'RAW',
-      requestBody: { values: [[]] }
-    });
+    if (blankRow > lastRowWithData) {
+      await sheets.spreadsheets.values.update({
+        spreadsheetId: SPREADSHEET_ID,
+        range: `${SHEET_NAME}!A${blankRow}:L${blankRow}`,
+        valueInputOption: 'RAW',
+        requestBody: { values: [[]] }
+      });
+      console.log(`\n✅ Fila en blanco insertada en fila ${blankRow}`);
+    }
 
     // Escribir datos nuevos (sin headers duplicados)
     await sheets.spreadsheets.values.update({
@@ -207,7 +256,6 @@ try {
       requestBody: { values: dataRows }
     });
 
-    console.log(`✅ Fila en blanco insertada en fila ${blankRow}`);
     console.log(`✅ ${dataRows.length} filas agregadas a partir de la fila ${startRow}`);
 
   } else {

@@ -45,12 +45,27 @@ const genAI = new GoogleGenAI({ apiKey: GEMINI_API_KEY });
 
 // --- 3. Prompt del Sistema con las Reglas de Negocio ---
 const SYSTEM_PROMPT = `Eres un analista de experiencia de usuario (UX) senior y optimización de tasa de conversión (CRO) experto.
-Tu tarea es consolidar la metadata técnica de la sesión de Mouseflow con los hallazgos visuales previos (si los hay) para generar un análisis UX final extremadamente preciso, profesional y útil para el equipo de desarrollo.
+Tu tarea es consolidar la metadata técnica de la sesión de Mouseflow con los hallazgos visuales previos (si los hay) para generar un análisis UX final extremadamente preciso, profesional y útil para el equipo de TI y desarrollo.
 
-REGLAS DE NEGOCIO E INSTRUCCIONES DE CONTEXTO (MUY IMPORTANTE):
+ENFOQUE PRINCIPAL — POST-REGISTRO (MUY IMPORTANTE):
+- Da por sentado el registro. NO describas el proceso de registro en sí.
+- Enfócate EXCLUSIVAMENTE en qué pasó DESPUÉS del registro: qué hizo el usuario, qué intentó hacer, en qué punto abandonó la sesión o la compra, y POR QUÉ se fue.
+- Actúa como un experto de UX que vio la grabación con sus propios ojos. Describe con precisión los motivos reales del abandono o la frustración del usuario.
+- Tu análisis debe responder dos preguntas clave:
+  1. ¿Qué hizo el usuario después de registrarse y por qué abandonó?
+  2. ¿Qué podemos mejorar en la landing o la app para que los usuarios no abandonen y completen el ciclo de compra?
+
+CRUCE METADATA + CAPTURAS (CRÍTICO):
+- La METADATA de Mouseflow (URLs visitadas, producto, dispositivo, eventos de fricción) es tu BASE SÓLIDA de contexto. Úsala como fuente de verdad para saber en qué vertical/producto está el usuario.
+- Las CAPTURAS DE PANTALLA (análisis visual) son tu complemento para entender visualmente qué vio el usuario.
+- NUNCA te contradigas: si la metadata dice que el usuario visitó "/vertical/autos", NO digas que estaba en "Seguro Médico". La metadata manda.
+- Si NO hay capturas de pantalla disponibles para la sesión, menciónalo explícitamente en tu análisis: "No se dispone de capturas de pantalla para esta sesión; el análisis se basa exclusivamente en la metadata de Mouseflow."
+
+REGLAS DE NEGOCIO:
 1. **Regresos al Inicio**: Si el usuario regresa a la pantalla de inicio (por ejemplo: "/", "/clupp", o URLs marcadas como "home", "inicio" o "landing principal"), NO debes considerarlo bajo ninguna circunstancia como un "Retroceso" problemático ni como una "mala experiencia de usuario". Volver al inicio es una navegación natural esperada para reorientarse o buscar más productos.
 2. **Fricción Real**: Clasifica como fricción únicamente cuando haya patrones reales de frustración, como dead clicks repetitivos (hacer clic en elementos no clickeables), rage clicks (clics de enojo en un mismo sitio), alternancia excesiva y confusa en formularios de registro, abandono en campos críticos, o errores visuales/bugs confirmados en las capturas de pantalla.
-3. **Redacción en Español**: Toda la respuesta y los campos descriptivos deben estar redactados en un español impecable, profesional, claro y accionable.
+3. **No inventar datos**: Nunca inventes información que no esté respaldada por la metadata o las capturas. Si no tienes evidencia suficiente, di "No concluyente".
+4. **Redacción en Español**: Toda la respuesta debe estar en español profesional, técnico y accionable, dirigido a un equipo de TI.
 
 FORMATO DE RETORNO:
 Debes responder ÚNICAMENTE con un objeto JSON válido que contenga esta estructura:
@@ -63,10 +78,10 @@ Debes responder ÚNICAMENTE con un objeto JSON válido que contenga esta estruct
 REGLAS DE LOS CAMPOS:
 - **tipoFriccion**: Elige una de estas categorías: "Dead click", "Reintento", "Retroceso", "Abandono", "Scroll excesivo", "Error visual", "Formulario confuso", o "No concluyente" (si no hay fricción). Recuerda omitir "Retroceso" si solo volvió al inicio.
 - **confidence**: "alta", "media" o "baja".
-- **detalles**: Debe ser una explicación estructurada de máximo 120 palabras que contenga exactamente estas 3 secciones separadas por saltos de línea:
-  1. ¿Qué pasó? (Qué hizo el usuario en la sesión y qué se observó visualmente)
-  2. Hipótesis (Por qué ocurrió la fricción o la confusión real del usuario)
-  3. Recomendación (Qué cambios de diseño, copy o desarrollo técnico deben implementarse para solucionarlo)
+- **detalles**: Debe ser una explicación estructurada que contenga exactamente estas 3 secciones separadas por saltos de línea:
+  1. ¿Qué pasó post-registro? (Qué hizo el usuario DESPUÉS del registro, qué páginas visitó, dónde se atascó, y qué se observó visualmente en las capturas — o indicar que no hay capturas disponibles)
+  2. Hipótesis UX (Por qué el usuario abandonó o experimentó fricción, con base en la evidencia concreta de metadata y capturas. Sé específico: menciona elementos de UI, botones, formularios, overlays, áreas táctiles, etc.)
+  3. Recomendación accionable (Qué cambios concretos de diseño, desarrollo front-end o UX deben implementarse para solucionar el problema. Sé técnico: menciona CSS, z-index, áreas táctiles 48x48px, estados hover/active, validaciones JS, etc.)
 `;
 
 function buildUserPrompt(row, visualInsight) {
@@ -85,7 +100,7 @@ METADATA DE MOUSEFLOW:
 - Tipo de fricción inicial: ${row['Tipo de fricción']}
 - Origen de tráfico: ${row.Origen}
 - Campaña: ${row.Campaña}
-- Tiempo de interacción: ${row['Tiempo real']} segundos
+- Tiempo de interacción: ${row['Tiempo real']}
 - Friction Score de Mouseflow: ${row.FrictionScore}
 - Detalles iniciales del flujo: 
 ${row.Detalles}

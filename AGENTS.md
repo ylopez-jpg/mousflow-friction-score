@@ -23,16 +23,24 @@ El proyecto funciona en base a tres pasos principales orquestados:
 2. Aplicar reglas de negocio avanzadas para evitar falsos positivos y refinar los campos del reporte.
 3. Exportar el reporte enriquecido final (`report_rows_enriched.json`) directamente a Google Sheets.
 
+### Paso 4: Feedback Humano y Re-análisis (Human-in-the-Loop)
+1. Los revisores humanos leen el análisis en "Tabla gral" y dejan sus observaciones en la columna "Comentarios".
+2. Al ejecutar el `Paso 4`, el sistema detecta filas con comentarios nuevos usando detección dinámica de columnas (por nombres de encabezado, no por índices).
+3. Gemini lee la metadata original, el comentario del humano, y genera un dictamen experto y conciso (máx. 150 palabras).
+4. El resultado se exporta a la pestaña "Revisiones", marcando la fila original como "✅ Revisado" en la columna "Estado".
+
 ---
 
 ## Reglas de Negocio del Análisis Inteligente (Paso 3)
 
 - **Ignorar Regresos al Inicio**: Si el usuario vuelve a la pantalla de inicio (ej: `/`, `/clupp`, o URLs marcadas como "home" o "inicio"), **bajo ninguna circunstancia** se debe calificar como "Retroceso" ni como "mala experiencia de usuario". Es un comportamiento de navegación esperado.
-- **No inventar secretos**: Nunca mostrar secretos completos en consola.
-- **Sin datos ficticios**: No inventar datos.
+- **Enfoque de UX Experto**: El análisis debe dar por sentado que existió el registro, enfocándose en *qué pasó después del registro*, *qué hizo el usuario*, y *por qué abandonó*, describiéndolo desde la perspectiva de un experto UX para sugerir mejoras reales.
+- **Integridad de Datos**: Cruzar estrictamente la metadata con las capturas sin contradecirse. Si no hay capturas, informar explícitamente en el reporte. No inventar secretos ni datos.
+- **Formato de Tiempo Legible**: El "Tiempo real" y cualquier mención de duración en los textos de análisis debe estar siempre formateado como `Xm Ys` (ej: `12m 13s`), nunca en segundos crudos.
+- **Auditoría Visual a la Mano**: Las capturas/collages generados en el Paso 2 se deben guardar automáticamente en una subcarpeta fechada dentro de la carpeta local de "Descargas" del usuario (ej: `Downloads/Mouseflow_Capturas_YYYY-MM-DD/MF_collage_xxxxx.png`) usando los últimos 5 caracteres del Session ID.
 - **Idioma del reporte**: Responder y generar reportes exclusivamente en español.
 - **Consistencia**: Las columnas clave de negocio (Producto, Plataforma, SO, Etapa, Tipo de Fricción) se calculan y consolidan de forma estricta para evitar discrepancias.
-- **IA como orquestador**: Gemini (u otro LLM configurado) actúa en el Paso 3 para sintetizar el veredicto final.
+- **IA como orquestador**: Gemini (u otro LLM configurado) actúa en el Paso 3 para sintetizar el veredicto final y en el Paso 4 para incorporar el feedback humano.
 
 ## Estructura del Proyecto
 
@@ -42,11 +50,12 @@ El proyecto funciona en base a tres pasos principales orquestados:
 | `normalizeMouseflow.js` | Normaliza la respuesta cruda de Mouseflow |
 | `check-env.js` | Verifica que todas las variables de entorno estén configuradas |
 | `filter-friction.js` | Filtra sesiones con alta fricción y las persiste |
-| `build-report.js` | Construye el reporte de metadata base |
-| `capture-screenshots.js` | Captura con Playwright (default) |
+| `build-report.js` | Construye el reporte de metadata base y formatea los tiempos |
+| `capture-screenshots.js` | Captura con Playwright y guarda collages en `Downloads` |
 | `capture-agent-browser.js` | Captura con agent-browser (alternativa Vercel) |
 | `gemini-visual.js` | Analiza capturas individualmente con la API de Gemini |
-| `analyze-consolidated.js` | **[NUEVO]** Realiza el análisis consolidado de negocio cruzando metadata + capturas e inyectando reglas de negocio |
+| `analyze-consolidated.js` | Realiza el análisis consolidado cruzando metadata + capturas |
+| `process-comments.js` | **[NUEVO]** Ejecuta el ciclo Human-in-the-Loop re-analizando con feedback y guardando en "Revisiones" |
 | `google-sheets.js` | Sube los resultados finales a Google Sheets |
 | `.env` | Credenciales y configuración (no versionar) |
 
@@ -117,5 +126,6 @@ npm run pipeline:fast         # Pipeline en modo rápido (solo Paso 1 y Paso 3 s
 npm run step1:metadata        # Ejecuta solo el Paso 1: Procesamiento de Metadata
 npm run step2:visual          # Ejecuta solo el Paso 2: Captura y Análisis Visual (Gemini)
 npm run step3:analysis        # Ejecuta solo el Paso 3: Análisis Consolidado y subida a Sheets
+npm run step4:comments        # Ejecuta el Paso 4: Ciclo Human-in-the-Loop de re-análisis
 ```
 

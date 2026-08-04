@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-07-08T18:52:23.683Z",
+  "totalRows": 3,
+  "success": 3,
+  "failed": 0,
+  "rows": [
+    {
+      "Fecha": "2026-07-07",
+      "Producto": "Proteccion Celular",
+      "Plataforma": "Movil",
+      "SO": "Android",
+      "Etapa": "Después de registro",
+      "# pages": 17,
+      "Tipo de fricción": "Dead click",
+      "Origen": "unknown",
+      "Campaña": "No identificada",
+      "Tiempo real": 314,
+      "Detalles": "¿Qué pasó? El usuario interactuó con múltiples elementos en secciones de productos ('maslow/promo-demo', 'asistencias/viales', 'gadgets', 'cotizacionsegurociclistas') registrando 9 eventos de 'dead clicks'. A pesar de completar el registro, la recurrencia de clics sin respuesta indica una falla en la percepción de interactividad.\n\nHipótesis: Los elementos visuales en la versión móvil carecen de estados activos o no poseen una jerarquía táctil clara, generando falsas expectativas de navegación. Es probable que el layout móvil presente componentes que emulan botones sin tener eventos asociados o que overlays invisibles bloqueen la interacción.\n\nRecomendación: Auditar la capa de CSS para asegurar que los elementos clickeables tengan el atributo 'cursor: pointer' y una zona táctil mínima de 48x48px. Implementar feedback visual (ripple effect) al tocar.",
+      "SessionId": "c5219abb149092faf123cc51dbc01890",
+      "RecordingUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/c5219abb149092faf123cc51dbc01890/play",
+      "FrictionScore": 4,
+      "VisualSummary": "No hubo evidencia visual disponible; análisis basado en metadata de Mouseflow.",
+      "Confidence": "alta"
+    },
+    {
+      "Fecha": "2026-07-07",
+      "Producto": "Ciclistas",
+      "Plataforma": "Movil",
+      "SO": "Android",
+      "Etapa": "Después de registro",
+      "# pages": 9,
+      "Tipo de fricción": "Dead click",
+      "Origen": "Social",
+      "Campaña": "Deportivo [Conversion]",
+      "Tiempo real": 345,
+      "Detalles": "¿Qué pasó? El usuario intentó interactuar repetidamente (8 eventos) con elementos estáticos en las secciones de seguros (woow-pass, ciclistas, gastos médicos y celular). A pesar de navegar 9 páginas, los clics en estos componentes no generaron ninguna respuesta o redirección visual, frustrando el progreso.\n\nHipótesis: Existe una falta de jerarquía visual y una inconsistencia en los elementos interactivos. El usuario percibe bloques de contenido como botones funcionales, probablemente por una falta de diferenciación visual (affordance) entre elementos estáticos y accionables dentro de las distintas verticales del producto.\n\nRecomendación: Implementar feedback visual inmediato (hover/active states) en elementos clicables. Estandarizar la interfaz para diferenciar claramente contenido informativo de llamadas a la acción (CTA) y realizar una auditoría técnica de los elementos no funcionales detectados.",
+      "SessionId": "e5260b6f749825fdafddc1e19f8fad09",
+      "RecordingUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/e5260b6f749825fdafddc1e19f8fad09/play",
+      "FrictionScore": 4,
+      "VisualSummary": "Los elementos en pantalla parecen estáticos o no responder a la interacción, provocando frustración tras múltiples clics infructuosos.",
+      "Confidence": "alta"
+    },
+    {
+      "Fecha": "2026-07-07",
+      "Producto": "No identificado",
+      "Plataforma": "Movil",
+      "SO": "Android",
+      "Etapa": "Después de registro",
+      "# pages": 2,
+      "Tipo de fricción": "Error visual",
+      "Origen": "unknown",
+      "Campaña": "No identificada",
+      "Tiempo real": 7,
+      "Detalles": "¿Qué pasó? El usuario completó el registro pero se encontró con un modal de 'Session finished' bloqueando permanentemente el formulario de login, impidiendo cualquier interacción posterior y forzando el abandono tras solo 7 segundos.\n\nHipótesis: Existe un conflicto en la lógica de gestión de estados de sesión o un bug en el trigger del modal, que se dispara prematuramente o de forma persistente, imposibilitando la navegación tras el registro.\n\nRecomendación: Depurar el trigger del modal de fin de sesión en el entorno móvil. Asegurar que este componente no se superponga erróneamente sobre el formulario principal tras completar el registro y verificar la correcta redirección del usuario al dashboard post-registro.",
+      "SessionId": "0c19d7b0c2ab422540e4075276e55d20",
+      "RecordingUrl": "https://app.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/0c19d7b0c2ab422540e4075276e55d20/play",
+      "FrictionScore": 2,
+      "VisualSummary": "La pantalla muestra un modal de 'Session finished' superpuesto sobre el formulario de login, impidiendo cualquier interacción del usuario.",
+      "Confidence": "alta"
+    }
+  ]
+}
