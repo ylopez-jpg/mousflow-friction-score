@@ -24,7 +24,7 @@ const SPREADSHEET_ID = process.env.GOOGLE_SHEETS_ID;
 const SHEET_NAME = process.env.GOOGLE_SHEETS_TAB || 'Tabla gral';
 const SERVICE_ACCOUNT_PATH = './service-account.json';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.1-flash-lite';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.6-flash';
 
 if (!SPREADSHEET_ID || !GEMINI_API_KEY) {
   console.error('Error: Las variables GOOGLE_SHEETS_ID y GEMINI_API_KEY son requeridas en el .env');

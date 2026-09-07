@@ -51,74 +51,66 @@ async function loadCookies(page) {
 
 async function performAutoLogin(page) {
   const PASSWORD = process.env.MOUSEFLOW_PASSWORD;
-  if (!PASSWORD) {
-    console.error('      [Auth] Error: MOUSEFLOW_PASSWORD no está definida en el archivo .env');
-    return false;
-  }
 
   console.log('      [Auth] Navegando a la página de login de Mouseflow...');
-  await page.goto('https://us.mouseflow.com/sign-in?redirect=%2Fwebsites', { waitUntil: 'domcontentloaded', timeout: 60000 });
-  await page.waitForTimeout(5000);
-
-  // Esperar campo de email e ingresar email
   try {
-    console.log('      [Auth] Ingresando correo...');
-    await page.waitForSelector('#email', { timeout: 15000 });
-    await page.fill('#email', EMAIL);
-    
-    // Clic en el botón para mostrar el campo de contraseña (botón "Next")
-    console.log('      [Auth] Haciendo clic en Siguiente...');
-    await page.click('button[data-test="show-password"]');
-    
-    // Esperar campo de contraseña e ingresar contraseña
-    console.log('      [Auth] Esperando campo de contraseña...');
-    await page.waitForSelector('input[type="password"]', { timeout: 15000 });
-    await page.fill('input[type="password"]', PASSWORD);
-    
-    // Clic en Sign in
-    console.log('      [Auth] Haciendo clic en Sign in...');
-    await page.click('button[data-test="sign-in-button"]');
-    console.log('      [Auth] Enviando formulario de login...');
-    
-    // Esperar redirección
-    let success = false;
-    for (let i = 0; i < 15; i++) {
-      await page.waitForTimeout(2000);
-      const currentUrl = page.url();
-      console.log(`      [Auth] [${i+1}/15] URL actual: ${currentUrl}`);
-      if (currentUrl.includes('/websites') || currentUrl.includes('/recordings') || currentUrl.includes('/dashboard')) {
-        success = true;
-        break;
-      }
-    }
+    await page.goto('https://us.mouseflow.com/sign-in?redirect=%2Fwebsites', { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await page.waitForTimeout(3000);
 
-    if (success) {
-      console.log('      [Auth] ¡Inicio de sesión exitoso!');
-      return true;
-    } else {
-      console.error('      [Auth] Error: Tiempo de espera de redirección agotado.');
-      return false;
+    if (PASSWORD && EMAIL) {
+      console.log('      [Auth] Ingresando correo...');
+      const emailField = page.locator('#email, input[type="email"]');
+      if (await emailField.isVisible({ timeout: 5000 }).catch(() => false)) {
+        await emailField.fill(EMAIL);
+        const nextBtn = page.locator('button[data-test="show-password"], button:has-text("Next"), button[type="submit"]');
+        if (await nextBtn.isVisible({ timeout: 5000 }).catch(() => false)) {
+          await nextBtn.click();
+        }
+
+        console.log('      [Auth] Esperando campo de contraseña...');
+        const passField = page.locator('input[type="password"]');
+        await passField.waitFor({ state: 'visible', timeout: 15000 }).catch(() => {});
+
+        if (await passField.isVisible().catch(() => false)) {
+          console.log('      [Auth] Ingresando contraseña...');
+          await passField.fill(PASSWORD);
+          await page.waitForTimeout(500);
+
+          const submitBtn = page.locator('button[data-test="sign-in-button"], button[type="submit"], button:has-text("Sign in")');
+          if (await submitBtn.isVisible().catch(() => false)) {
+            await submitBtn.click();
+            console.log('      [Auth] Enviando formulario...');
+          }
+        }
+      }
     }
   } catch (err) {
-    console.warn(`      [Auth] Login automático falló o requiere interacción: ${err.message}`);
-    console.log('      ⚠️ Por favor inicia sesión manualmente en la ventana del navegador (Google SSO o credenciales)...');
-    console.log('      ⏳ Esperando inicio de sesión manual (máximo 90 segundos)...');
-    
-    // Esperar a que el usuario se loguee y sea redirigido
-    let success = false;
-    for (let i = 0; i < 45; i++) {
-      await page.waitForTimeout(2000);
-      const currentUrl = page.url();
-      if (currentUrl.includes('/websites') || currentUrl.includes('/recordings') || currentUrl.includes('/dashboard')) {
+    console.log(`      [Auth] Aviso durante intento automático: ${err.message}`);
+  }
+
+  console.log('      ⏳ Esperando confirmación de inicio de sesión...');
+  
+  let success = false;
+  for (let i = 0; i < 30; i++) {
+    await page.waitForTimeout(1500);
+    const currentUrl = page.url();
+    if (i % 5 === 0) {
+      console.log(`      [Auth] [${i+1}/30] Comprobando sesión... URL: ${currentUrl}`);
+    }
+    if (!currentUrl.includes('/sign-in') && !currentUrl.includes('/login') && (currentUrl.includes('/websites') || currentUrl.includes('/recordings') || currentUrl.includes('/dashboard') || currentUrl.includes('mouseflow.com'))) {
+      const bodyText = await page.innerText('body').catch(() => '');
+      if (!bodyText.includes('Sign in') && !bodyText.includes('Log in') && !bodyText.includes('Iniciar sesión')) {
         success = true;
         break;
       }
     }
-    
-    if (success) {
-      console.log('      [Auth] ¡Inicio de sesión manual detectado y exitoso!');
-      return true;
-    }
+  }
+
+  if (success) {
+    console.log('      [Auth] ¡Inicio de sesión detectado exitosamente!');
+    return true;
+  } else {
+    console.error('      [Auth] Tiempo de espera agotado.');
     return false;
   }
 }

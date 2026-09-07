@@ -29,18 +29,49 @@ El proyecto funciona en base a tres pasos principales orquestados:
 3. Gemini lee la metadata original, el comentario del humano, y genera un dictamen experto y conciso (máx. 150 palabras).
 4. El resultado se exporta a la pestaña "Revisiones", marcando la fila original como "✅ Revisado" en la columna "Estado".
 
+### Paso 5: Fine-Tuning del Modelo (Ciclo de Mejora Continua)
+1. `export-training-data.js` lee la pestaña "Revisiones" (pares IA+humano) y "Tabla gral" (filas aprobadas) para generar archivos JSONL de entrenamiento.
+2. Los archivos se suben a Google Cloud Storage y se lanza un job de fine-tuning en Vertex AI.
+3. El modelo tuneado se integra en `analyze-consolidated.js` vía la variable `TUNED_MODEL_ENDPOINT`.
+4. El pipeline soporta fallback automático: si el modelo tuneado no está disponible, usa el modelo base.
+5. Ciclo de re-entrenamiento: cada 50-100 nuevas revisiones humanas, re-exportar y re-entrenar.
+
 ---
 
-## Reglas de Negocio del Análisis Inteligente (Paso 3)
+## CRITERIO WOOW v1 — Reglas de Análisis UX (Paso 2 y Paso 3)
 
-- **Ignorar Regresos al Inicio**: Si el usuario vuelve a la pantalla de inicio (ej: `/`, `/clupp`, o URLs marcadas como "home" o "inicio"), **bajo ninguna circunstancia** se debe calificar como "Retroceso" ni como "mala experiencia de usuario". Es un comportamiento de navegación esperado.
-- **Enfoque de UX Experto**: El análisis debe dar por sentado que existió el registro, enfocándose en *qué pasó después del registro*, *qué hizo el usuario*, y *por qué abandonó*, describiéndolo desde la perspectiva de un experto UX para sugerir mejoras reales.
-- **Integridad de Datos**: Cruzar estrictamente la metadata con las capturas sin contradecirse. Si no hay capturas, informar explícitamente en el reporte. No inventar secretos ni datos.
-- **Formato de Tiempo Legible**: El "Tiempo real" y cualquier mención de duración en los textos de análisis debe estar siempre formateado como `Xm Ys` (ej: `12m 13s`), nunca en segundos crudos.
-- **Auditoría Visual a la Mano**: Las capturas/collages generados en el Paso 2 se deben guardar automáticamente en una subcarpeta fechada dentro de la carpeta local de "Descargas" del usuario (ej: `Downloads/Mouseflow_Capturas_YYYY-MM-DD/MF_collage_xxxxx.png`) usando los últimos 5 caracteres del Session ID.
-- **Idioma del reporte**: Responder y generar reportes exclusivamente en español.
-- **Consistencia**: Las columnas clave de negocio (Producto, Plataforma, SO, Etapa, Tipo de Fricción) se calculan y consolidan de forma estricta para evitar discrepancias.
-- **IA como orquestador**: Gemini (u otro LLM configurado) actúa en el Paso 3 para sintetizar el veredicto final y en el Paso 4 para incorporar el feedback humano.
+El **CRITERIO WOOW** es el estándar de calidad de análisis UX del proyecto. Son las reglas que la IA debe seguir para clasificar correctamente la fricción de los usuarios. Se aplica tanto en el **Paso 2** (`gemini-visual.js`) como en el **Paso 3** (`analyze-consolidated.js`).
+
+Las reglas se construyen iterativamente a partir del feedback de revisores humanos. Cada nueva ronda de comentarios puede agregar reglas al CRITERIO WOOW.
+
+### Reglas Base (1-4)
+1. **Regresos al Inicio NO son retroceso**: Volver a `/`, `/clupp`, `home` o `inicio` es navegación natural, NO fricción.
+2. **Solo fricción real**: Dead clicks repetitivos, rage clicks, alternancia excesiva en formularios, abandono en campos críticos, o errores visuales/bugs confirmados.
+3. **No inventar datos**: Sin evidencia → "No concluyente".
+4. **Redacción en Español**: Profesional, técnico, accionable, dirigido a equipo de TI.
+
+### Reglas del Feedback Humano (5-11)
+5. **Clicks en `#wregistro` NO son fricción**: Son anclas de navegación al formulario de registro en las landing pages.
+6. **Interacciones con dropdowns NO son dead clicks**: Mouseflow los registra mal; son interacciones funcionales.
+7. **Iconos de información (?) NO son dead clicks**: Son recursos informativos para resolver dudas antes de comprar.
+8. **Navegación exploratoria NO es fricción**: Comparar paquetes, revisar reseñas, consultar precios = exploración natural.
+9. **Umbral de 8+ dead clicks**: Menos de 8 intentos en el mismo elemento pueden ser exploración. Más de 8 = fricción real.
+10. **Artefactos de Mouseflow ≠ errores del sitio**: Espacios en blanco, iframes no renderizados o carga lenta pueden ser limitaciones de la grabación.
+11. **Re-login forzado post-registro SÍ es fricción crítica**: Si el usuario debe re-autenticarse justo después de registrarse o recuperar contraseña.
+
+### Ciclo de Mejora Continua
+```
+Humanos revisan → Comentarios → Nuevas reglas WOOW → Actualizar prompts → Re-exportar training data → Re-entrenar modelo → IA más precisa
+```
+
+### Reglas Operativas Adicionales
+- **Enfoque de UX Experto**: El análisis debe dar por sentado que existió el registro, enfocándose en *qué pasó después del registro*, *qué hizo el usuario*, y *por qué abandonó*.
+- **Integridad de Datos**: Cruzar estrictamente la metadata con las capturas sin contradecirse. Si no hay capturas, informar explícitamente.
+- **Formato de Tiempo Legible**: Siempre formateado como `Xm Ys` (ej: `12m 13s`), nunca en segundos crudos.
+- **Auditoría Visual a la Mano**: Las capturas/collages se guardan en `Downloads/Mouseflow_Capturas_YYYY-MM-DD/`.
+- **Idioma del reporte**: Exclusivamente en español.
+- **Consistencia**: Las columnas clave (Producto, Plataforma, SO, Etapa, Tipo de Fricción) se calculan de forma estricta.
+- **IA como orquestador**: Gemini actúa en el Paso 2 (visual), Paso 3 (consolidado) y Paso 4 (feedback humano).
 
 ## Estructura del Proyecto
 
@@ -54,8 +85,10 @@ El proyecto funciona en base a tres pasos principales orquestados:
 | `capture-screenshots.js` | Captura con Playwright y guarda collages en `Downloads` |
 | `capture-agent-browser.js` | Captura con agent-browser (alternativa Vercel) |
 | `gemini-visual.js` | Analiza capturas individualmente con la API de Gemini |
-| `analyze-consolidated.js` | Realiza el análisis consolidado cruzando metadata + capturas |
-| `process-comments.js` | **[NUEVO]** Ejecuta el ciclo Human-in-the-Loop re-analizando con feedback y guardando en "Revisiones" |
+| `analyze-consolidated.js` | Realiza el análisis consolidado cruzando metadata + capturas (soporta modelo tuneado via Vertex AI) |
+| `process-comments.js` | Ejecuta el ciclo Human-in-the-Loop re-analizando con feedback y guardando en "Revisiones" |
+| `export-training-data.js` | Exporta dataset JSONL de entrenamiento desde Revisiones + Tabla gral |
+| `launch-finetuning.js` | Guía interactiva y scripts para subir a GCS y lanzar fine-tuning en Vertex AI |
 | `google-sheets.js` | Sube los resultados finales a Google Sheets |
 | `.env` | Credenciales y configuración (no versionar) |
 
@@ -71,6 +104,12 @@ El proyecto funciona en base a tres pasos principales orquestados:
 | `GOOGLE_SHEETS_ID` | Sí | ID del Google Sheets destino |
 | `GOOGLE_SHEETS_TAB` | Sí | Nombre de la pestaña |
 | `GOOGLE_SERVICE_ACCOUNT_FILE` | Sí | Ruta al JSON de cuenta de servicio de Google |
+| `GCP_PROJECT_ID` | Solo fine-tuning | ID del proyecto de GCP para Vertex AI |
+| `GCS_BUCKET` | Solo fine-tuning | Nombre del bucket de GCS para archivos de entrenamiento |
+| `GCP_REGION` | No (default: us-central1) | Región de Vertex AI |
+| `TUNED_MODEL_ENDPOINT` | No | Endpoint del modelo fine-tuned (activa uso automático) |
+| `TUNING_BASE_MODEL` | No (default: gemini-2.0-flash-lite-001) | Modelo base para fine-tuning |
+| `TUNING_DISPLAY_NAME` | No (default: mouseflow-ux-analyzer-v1) | Nombre del modelo tuneado |
 
 ## Autenticación
 
@@ -127,5 +166,11 @@ npm run step1:metadata        # Ejecuta solo el Paso 1: Procesamiento de Metadat
 npm run step2:visual          # Ejecuta solo el Paso 2: Captura y Análisis Visual (Gemini)
 npm run step3:analysis        # Ejecuta solo el Paso 3: Análisis Consolidado y subida a Sheets
 npm run step4:comments        # Ejecuta el Paso 4: Ciclo Human-in-the-Loop de re-análisis
+npm run finetuning:export     # Exporta dataset JSONL (Revisiones + Aprobadas)
+npm run finetuning:export:reviews-only  # Exporta solo desde Revisiones
+npm run finetuning:check      # Verifica prerequisitos de GCP para fine-tuning
+npm run finetuning:upload     # Sube archivos JSONL a GCS
+npm run finetuning:launch     # Lanza el job de fine-tuning en Vertex AI
+npm run finetuning:guide      # Muestra guía paso a paso del fine-tuning
 ```
 

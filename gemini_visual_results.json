@@ -1,560 +1,247 @@
 {
-  "generatedAt": "2026-07-28T16:24:25.209Z",
-  "model": "gemini-3.1-flash-lite",
-  "totalCaptures": 24,
-  "processed": 24,
+  "generatedAt": "2026-09-01T15:57:57.952Z",
+  "model": "gemini-2.5-flash",
+  "totalCaptures": 10,
+  "processed": 10,
   "errors": 0,
   "results": [
     {
-      "sessionId": "077e212b70ce6826cccf4c37c5e1ed50",
+      "sessionId": "29822d160c7a4f72e6f4ae3ea4ce51a9",
       "geminiOutput": {
-        "sessionId": "077e212b70ce6826cccf4c37c5e1ed50",
-        "producto": "No identificado",
-        "plataforma": "Movil",
-        "so": "Android",
-        "etapa": "Después de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "Usuario intenta interactuar con elementos no funcionales en la home, reflejado por múltiples dead clicks y page-friction detectados.",
-        "visualSummary": "La interfaz muestra una navegación estándar, pero los eventos de Mouseflow confirman que los usuarios hacen clics ineficaces constantemente.",
-        "confidence": "alta",
-        "evidence": [
-          "dead-click events",
-          "page-friction tags",
-          "bounce rates in navigation",
-          "captura de pantalla (home app woow)"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"077e212b70ce6826cccf4c37c5e1ed50\",\n  \"producto\": \"No identificado\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Después de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta interactuar con elementos no funcionales en la home, reflejado por múltiples dead clicks y page-friction detectados.\",\n  \"visualSummary\": \"La interfaz muestra una navegación estándar, pero los eventos de Mouseflow confirman que los usuarios hacen clics ineficaces constantemente.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"dead-click events\",\n    \"page-friction tags\",\n    \"bounce rates in navigation\",\n    \"captura de pantalla (home app woow)\"\n  ]\n}",
-      "screenshot": "capturas\\077e212b70ce6826cccf4c37c5e1ed50_recording_collage.png",
-      "processedAt": "2026-07-28T16:21:15.447Z"
-    },
-    {
-      "sessionId": "60a291003f6970f4303960428c9b3d34",
-      "geminiOutput": {
-        "sessionId": "60a291003f6970f4303960428c9b3d34",
-        "producto": "Seguro Medico",
-        "plataforma": "Movil",
-        "so": "iOS",
-        "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "Usuario intenta hacer clic en 'COTIZAR AHORA', pero el botón no responde, generando múltiples eventos de 'dead-click' y alta fricción.",
-        "visualSummary": "El botón principal de acción (CTA 'COTIZAR AHORA') es visualmente obstruido o ignorado por el sistema, resultando en clics infructuosos.",
-        "confidence": "alta",
-        "evidence": [
-          "FrictionScore: 5",
-          "Tags: dead-click",
-          "Clics repetidos sobre el botón COTIZAR AHORA sin cambio de estado",
-          "Logs de sesión indican múltiples dead-click"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"60a291003f6970f4303960428c9b3d34\",\n  \"producto\": \"Seguro Medico\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta hacer clic en 'COTIZAR AHORA', pero el botón no responde, generando múltiples eventos de 'dead-click' y alta fricción.\",\n  \"visualSummary\": \"El botón principal de acción (CTA 'COTIZAR AHORA') es visualmente obstruido o ignorado por el sistema, resultando en clics infructuosos.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"FrictionScore: 5\",\n    \"Tags: dead-click\",\n    \"Clics repetidos sobre el botón COTIZAR AHORA sin cambio de estado\",\n    \"Logs de sesión indican múltiples dead-click\"\n  ]\n}",
-      "screenshot": "capturas\\60a291003f6970f4303960428c9b3d34_recording_collage.png",
-      "processedAt": "2026-07-28T16:21:26.808Z"
-    },
-    {
-      "sessionId": "1d667220180ffbcac0a9222026805acd",
-      "geminiOutput": {
-        "sessionId": "1d667220180ffbcac0a9222026805acd",
-        "producto": "Mascotas",
-        "plataforma": "Movil",
-        "so": "Android",
-        "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "Usuario intenta interactuar con el formulario sin éxito, múltiples dead clicks en secciones críticas del flujo de mascota.",
-        "visualSummary": "El diseño muestra un formulario de edad con checkboxes que podrían confundir al usuario al permitir selecciones múltiples simultáneas.",
-        "confidence": "media",
-        "evidence": [
-          "dead-click en URL /paquetes",
-          "dead-click en URL /detalles",
-          "FrictionScore: 2",
-          "Tags: dead-click",
-          "Checkboxes de 'Años' y 'Meses' activos simultáneamente"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"1d667220180ffbcac0a9222026805acd\",\n  \"producto\": \"Mascotas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta interactuar con el formulario sin éxito, múltiples dead clicks en secciones críticas del flujo de mascota.\",\n  \"visualSummary\": \"El diseño muestra un formulario de edad con checkboxes que podrían confundir al usuario al permitir selecciones múltiples simultáneas.\",\n  \"confidence\": \"media\",\n  \"evidence\": [\n    \"dead-click en URL /paquetes\",\n    \"dead-click en URL /detalles\",\n    \"FrictionScore: 2\",\n    \"Tags: dead-click\",\n    \"Checkboxes de 'Años' y 'Meses' activos simultáneamente\"\n  ]\n}",
-      "screenshot": "capturas\\1d667220180ffbcac0a9222026805acd_recording_collage.png",
-      "processedAt": "2026-07-28T16:21:38.376Z"
-    },
-    {
-      "sessionId": "bf239d3b8929397efb1e6e7f68fb92de",
-      "geminiOutput": {
-        "sessionId": "bf239d3b8929397efb1e6e7f68fb92de",
-        "producto": "Seguro Medico",
-        "platform": "Movil",
-        "so": "Android",
-        "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "El usuario hace clics repetitivos en elementos informativos o botones de beneficios sin respuesta, indicando frustración y confusión.",
-        "visualSummary": "Los elementos de lista con íconos de interrogación (tooltips) o botones de llamada a la acción no responden al toque del usuario.",
-        "confidence": "Alta",
-        "evidence": [
-          "dead-click events",
-          "frecuentes intentos de clic en áreas de beneficios",
-          "tags: dead-click",
-          "frictionScore: 11"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"bf239d3b8929397efb1e6e7f68fb92de\",\n  \"producto\": \"Seguro Medico\",\n  \"platform\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El usuario hace clics repetitivos en elementos informativos o botones de beneficios sin respuesta, indicando frustración y confusión.\",\n  \"visualSummary\": \"Los elementos de lista con íconos de interrogación (tooltips) o botones de llamada a la acción no responden al toque del usuario.\",\n  \"confidence\": \"Alta\",\n  \"evidence\": [\n    \"dead-click events\",\n    \"frecuentes intentos de clic en áreas de beneficios\",\n    \"tags: dead-click\",\n    \"frictionScore: 11\"\n  ]\n}",
-      "screenshot": "capturas\\bf239d3b8929397efb1e6e7f68fb92de_recording_collage.png",
-      "processedAt": "2026-07-28T16:21:58.038Z"
-    },
-    {
-      "sessionId": "bd3e8d931f9b5d3374284dc2d8155ae7",
-      "geminiOutput": {
-        "sessionId": "bd3e8d931f9b5d3374284dc2d8155ae7",
-        "producto": "No identificado",
-        "plataforma": "Movil",
-        "so": "iOS",
-        "etapa": "Después de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "Usuario intenta interactuar con elementos dentro de 'Mi Woow' sin respuesta, generando múltiples eventos de dead click en navegación.",
-        "visualSummary": "La interfaz muestra un área de 'Mi Woow' con un enlace 'Ver más detalles' que parece no responder ante los clics.",
-        "confidence": "media",
-        "evidence": [
-          "tags: dead-click",
-          "frictionEvents: dead-click en múltiples URLs de seguro",
-          "FrictionScore: 3",
-          "captura muestra navegación en sección de membresía activa"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"bd3e8d931f9b5d3374284dc2d8155ae7\",\n  \"producto\": \"No identificado\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Después de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta interactuar con elementos dentro de 'Mi Woow' sin respuesta, generando múltiples eventos de dead click en navegación.\",\n  \"visualSummary\": \"La interfaz muestra un área de 'Mi Woow' con un enlace 'Ver más detalles' que parece no responder ante los clics.\",\n  \"confidence\": \"media\",\n  \"evidence\": [\n    \"tags: dead-click\",\n    \"frictionEvents: dead-click en múltiples URLs de seguro\",\n    \"FrictionScore: 3\",\n    \"captura muestra navegación en sección de membresía activa\"\n  ]\n}",
-      "screenshot": "capturas\\bd3e8d931f9b5d3374284dc2d8155ae7_recording_collage.png",
-      "processedAt": "2026-07-28T16:22:05.222Z"
-    },
-    {
-      "sessionId": "c83ae0a1c033f5b261d52bc966421058",
-      "geminiOutput": {
-        "sessionId": "c83ae0a1c033f5b261d52bc966421058",
-        "producto": "Seguro Medico",
-        "plataforma": "Movil",
-        "so": "Android",
-        "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "El usuario hace clics inefectivos en la interfaz, posiblemente intentando interactuar con elementos informativos que no son botones.",
-        "visualSummary": "El botón flotante de WhatsApp se superpone con información relevante, causando confusión y clics accidentales o inefectivos.",
-        "confidence": "media",
-        "evidence": [
-          "Tag: dead-click",
-          "Tag: form-interact",
-          "Captura visual del botón de WhatsApp flotante sobre el contenido",
-          "FrictionScore: 2"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"c83ae0a1c033f5b261d52bc966421058\",\n  \"producto\": \"Seguro Medico\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El usuario hace clics inefectivos en la interfaz, posiblemente intentando interactuar con elementos informativos que no son botones.\",\n  \"visualSummary\": \"El botón flotante de WhatsApp se superpone con información relevante, causando confusión y clics accidentales o inefectivos.\",\n  \"confidence\": \"media\",\n  \"evidence\": [\n    \"Tag: dead-click\",\n    \"Tag: form-interact\",\n    \"Captura visual del botón de WhatsApp flotante sobre el contenido\",\n    \"FrictionScore: 2\"\n  ]\n}",
-      "screenshot": "capturas\\c83ae0a1c033f5b261d52bc966421058_recording_collage.png",
-      "processedAt": "2026-07-28T16:22:08.958Z"
-    },
-    {
-      "sessionId": "4606a8978e8d5d96e1b229171054a384",
-      "geminiOutput": {
-        "sessionId": "4606a8978e8d5d96e1b229171054a384",
-        "producto": "Mascotas",
-        "plataforma": "Movil",
-        "so": "iOS",
-        "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "Múltiples dead clicks en el proceso de registro sugieren fallos en la interacción con botones de formulario o navegación.",
-        "visualSummary": "El formulario de registro presenta elementos densos y superposición con botones de chat que podrían dificultar la interacción táctil.",
-        "confidence": "media",
-        "evidence": [
-          "dead-click tag",
-          "form-interact tag",
-          "page-friction events",
-          "capturas muestran formulario interactivo en móvil"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"4606a8978e8d5d96e1b229171054a384\",\n  \"producto\": \"Mascotas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Múltiples dead clicks en el proceso de registro sugieren fallos en la interacción con botones de formulario o navegación.\",\n  \"visualSummary\": \"El formulario de registro presenta elementos densos y superposición con botones de chat que podrían dificultar la interacción táctil.\",\n  \"confidence\": \"media\",\n  \"evidence\": [\n    \"dead-click tag\",\n    \"form-interact tag\",\n    \"page-friction events\",\n    \"capturas muestran formulario interactivo en móvil\"\n  ]\n}",
-      "screenshot": "capturas\\4606a8978e8d5d96e1b229171054a384_recording_collage.png",
-      "processedAt": "2026-07-28T16:22:12.066Z"
-    },
-    {
-      "sessionId": "7a25254c913498e989cfa4ef54918af8",
-      "geminiOutput": {
-        "sessionId": "7a25254c913498e989cfa4ef54918af8",
-        "producto": "Mascotas",
-        "plataforma": "Movil",
-        "so": "iOS",
-        "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "Usuario intenta hacer clic repetidamente en elementos informativos o botones no interactivos, indicando confusión o fallo de respuesta.",
-        "visualSummary": "El usuario interactúa con una tarjeta informativa de beneficios que no parece ofrecer acción, generando eventos de 'dead-click' frustrantes.",
-        "confidence": "media",
-        "evidence": [
-          "dead-click",
-          "page-friction",
-          "Captura muestra interacción en área sin botones de acción inmediata"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"7a25254c913498e989cfa4ef54918af8\",\n  \"producto\": \"Mascotas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta hacer clic repetidamente en elementos informativos o botones no interactivos, indicando confusión o fallo de respuesta.\",\n  \"visualSummary\": \"El usuario interactúa con una tarjeta informativa de beneficios que no parece ofrecer acción, generando eventos de 'dead-click' frustrantes.\",\n  \"confidence\": \"media\",\n  \"evidence\": [\n    \"dead-click\",\n    \"page-friction\",\n    \"Captura muestra interacción en área sin botones de acción inmediata\"\n  ]\n}",
-      "screenshot": "capturas\\7a25254c913498e989cfa4ef54918af8_recording_collage.png",
-      "processedAt": "2026-07-28T16:22:49.956Z"
-    },
-    {
-      "sessionId": "8706eedca28fd0de61c01ef44a05c87f",
-      "geminiOutput": {
-        "sessionId": "8706eedca28fd0de61c01ef44a05c87f",
-        "producto": "Mascotas",
-        "plataforma": "Movil",
-        "so": "Android",
-        "etapa": "Antes de registro",
-        "tipoFriccion": "Scroll excesivo",
-        "detalles": "El usuario hace scroll rápido sin interactuar. La página es informativa, pero no facilita la conversión inmediata tras el aterrizaje.",
-        "visualSummary": "Página con contenido largo que requiere scroll vertical, sin elementos de UI rotos, pero con navegación poco optimizada para conversión.",
-        "confidence": "media",
-        "evidence": [
-          "speed-browsing tag",
-          "page-friction event",
-          "FrictionScore: 1",
-          "Captura visual muestra scroll profundo en landing page de seguros"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"8706eedca28fd0de61c01ef44a05c87f\",\n  \"producto\": \"Mascotas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Scroll excesivo\",\n  \"detalles\": \"El usuario hace scroll rápido sin interactuar. La página es informativa, pero no facilita la conversión inmediata tras el aterrizaje.\",\n  \"visualSummary\": \"Página con contenido largo que requiere scroll vertical, sin elementos de UI rotos, pero con navegación poco optimizada para conversión.\",\n  \"confidence\": \"media\",\n  \"evidence\": [\n    \"speed-browsing tag\",\n    \"page-friction event\",\n    \"FrictionScore: 1\",\n    \"Captura visual muestra scroll profundo en landing page de seguros\"\n  ]\n}",
-      "screenshot": "capturas\\8706eedca28fd0de61c01ef44a05c87f_recording_collage.png",
-      "processedAt": "2026-07-28T16:22:52.875Z"
-    },
-    {
-      "sessionId": "cf5f817946b6bc873e22ca9809702520",
-      "geminiOutput": {
-        "sessionId": "cf5f817946b6bc873e22ca9809702520",
+        "sessionId": "29822d160c7a4f72e6f4ae3ea4ce51a9",
         "producto": "Moto",
-        "plataforma": "Desktop",
-        "so": "Windows",
-        "etapa": "Antes de registro",
-        "tipoFriccion": "Formulario confuso",
-        "detalles": "El usuario experimenta frustración en el login/registro, evidenciado por dead-clicks y mouse-out repetitivos en formularios de cotización.",
-        "visualSummary": "El formulario muestra campos de entrada con etiquetas y validaciones que parecen no procesar correctamente el input del usuario.",
-        "confidence": "media",
-        "evidence": [
-          "dead-click",
-          "mouse-out",
-          "form-interact",
-          "FrictionScore 5",
-          "Captura muestra campos de entrada y botones de acción en landing de login/registro"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"cf5f817946b6bc873e22ca9809702520\",\n  \"producto\": \"Moto\",\n  \"plataforma\": \"Desktop\",\n  \"so\": \"Windows\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Formulario confuso\",\n  \"detalles\": \"El usuario experimenta frustración en el login/registro, evidenciado por dead-clicks y mouse-out repetitivos en formularios de cotización.\",\n  \"visualSummary\": \"El formulario muestra campos de entrada con etiquetas y validaciones que parecen no procesar correctamente el input del usuario.\",\n  \"confidence\": \"media\",\n  \"evidence\": [\n    \"dead-click\",\n    \"mouse-out\",\n    \"form-interact\",\n    \"FrictionScore 5\",\n    \"Captura muestra campos de entrada y botones de acción en landing de login/registro\"\n  ]\n}",
-      "screenshot": "capturas\\cf5f817946b6bc873e22ca9809702520_recording_collage.png",
-      "processedAt": "2026-07-28T16:22:55.998Z"
-    },
-    {
-      "sessionId": "a4f7b7612b63ccca0fd0d11ce02e75bc",
-      "geminiOutput": {
-        "sessionId": "a4f7b7612b63ccca0fd0d11ce02e75bc",
-        "producto": "Autos",
         "plataforma": "Movil",
         "so": "Android",
-        "etapa": "Después de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "La pantalla de cotización está en blanco, impidiendo el flujo tras el registro, generando frustración y clics muertos.",
-        "visualSummary": "El área principal de contenido del formulario aparece completamente vacía o en blanco, bloqueando la interacción del usuario.",
-        "confidence": "alta",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "No concluyente",
+        "detalles": "El usuario explora la landing de Moto e interactúa con acordeones y formulario sin patrones claros de frustración.",
+        "visualSummary": "La interfaz móvil del seguro de Moto se despliega correctamente, permitiendo interactuar con los acordeones de 'Pago por KM' y 'Tradicional'.",
+        "confidence": "baja",
         "evidence": [
-          "Captura visual muestra pantalla en blanco",
-          "dead-click tag",
-          "page-friction event",
-          "URL de cotización persistente en blanco"
+          "Encabezado visual 'SEGURO DE MOTO' y utm_campaign=Moto",
+          "Viewport de 390x844 en Facebook App sobre Android",
+          "FrictionScore bajo (3) con 1 dead-click aislado en /notificaciones (menor al umbral de 8)",
+          "Renderizado visual correcto sin elementos desalineados o cortados"
         ]
       },
-      "rawText": "{\n  \"sessionId\": \"a4f7b7612b63ccca0fd0d11ce02e75bc\",\n  \"producto\": \"Autos\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Después de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"La pantalla de cotización está en blanco, impidiendo el flujo tras el registro, generando frustración y clics muertos.\",\n  \"visualSummary\": \"El área principal de contenido del formulario aparece completamente vacía o en blanco, bloqueando la interacción del usuario.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Captura visual muestra pantalla en blanco\",\n    \"dead-click tag\",\n    \"page-friction event\",\n    \"URL de cotización persistente en blanco\"\n  ]\n}",
-      "screenshot": "capturas\\a4f7b7612b63ccca0fd0d11ce02e75bc_recording_collage.png",
-      "processedAt": "2026-07-28T16:22:59.171Z"
+      "rawText": "```json\n{\n  \"sessionId\": \"29822d160c7a4f72e6f4ae3ea4ce51a9\",\n  \"producto\": \"Moto\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"No concluyente\",\n  \"detalles\": \"El usuario explora la landing de Moto e interactúa con acordeones y formulario sin patrones claros de frustración.\",\n  \"visualSummary\": \"La interfaz móvil del seguro de Moto se despliega correctamente, permitiendo interactuar con los acordeones de 'Pago por KM' y 'Tradicional'.\",\n  \"confidence\": \"baja\",\n  \"evidence\": [\n    \"Encabezado visual 'SEGURO DE MOTO' y utm_campaign=Moto\",\n    \"Viewport de 390x844 en Facebook App sobre Android\",\n    \"FrictionScore bajo (3) con 1 dead-click aislado en /notificaciones (menor al umbral de 8)\",\n    \"Renderizado visual correcto sin elementos desalineados o cortados\"\n  ]\n}\n```",
+      "screenshot": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_e51a9.png",
+      "processedAt": "2026-09-01T15:50:07.155Z"
     },
     {
-      "sessionId": "0ebbd646118f01e4f58009e95f14a5f0",
+      "sessionId": "5cf06286eba44e6cdc3c8a7b5805d560",
       "geminiOutput": {
-        "sessionId": "0ebbd646118f01e4f58009e95f14a5f0",
+        "sessionId": "5cf06286eba44e6cdc3c8a7b5805d560",
         "producto": "Ciclistas",
         "plataforma": "Movil",
-        "so": "Android",
+        "so": "iOS",
         "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "Usuario intenta interactuar con elementos no clickeables, posiblemente esperando una respuesta inmediata o acceso rápido al formulario.",
-        "visualSummary": "El botón de llamado a la acción principal es poco intuitivo y el usuario hace clics muertos en áreas no interactivas.",
-        "confidence": "media",
-        "evidence": [
-          "Tag: dead-click",
-          "FrictionEvents: dead-click",
-          "Captura muestra intención de usuario en zona de formulario sin respuesta visual"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"0ebbd646118f01e4f58009e95f14a5f0\",\n  \"producto\": \"Ciclistas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta interactuar con elementos no clickeables, posiblemente esperando una respuesta inmediata o acceso rápido al formulario.\",\n  \"visualSummary\": \"El botón de llamado a la acción principal es poco intuitivo y el usuario hace clics muertos en áreas no interactivas.\",\n  \"confidence\": \"media\",\n  \"evidence\": [\n    \"Tag: dead-click\",\n    \"FrictionEvents: dead-click\",\n    \"Captura muestra intención de usuario en zona de formulario sin respuesta visual\"\n  ]\n}",
-      "screenshot": "capturas\\0ebbd646118f01e4f58009e95f14a5f0_recording_collage.png",
-      "processedAt": "2026-07-28T16:23:02.448Z"
-    },
-    {
-      "sessionId": "38733681defa3861a75c4580d718fc1f",
-      "geminiOutput": {
-        "sessionId": "38733681defa3861a75c4580d718fc1f",
-        "producto": "Autos",
-        "plataforma": "Movil",
-        "so": "Android",
-        "etapa": "Después de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "El usuario se queda en una pantalla blanca vacía tras el registro, provocando múltiples clics fallidos sin respuesta del sistema.",
-        "visualSummary": "La página web muestra un contenedor de contenido vacío (pantalla en blanco) después de completar el formulario, impidiendo avanzar en el proceso.",
+        "tipoFriccion": "Error visual",
+        "detalles": "Error de renderizado visual con menús desalineados y textos superpuestos sobre el contenido principal en iOS.",
+        "visualSummary": "Los menús de navegación y listas de categorías se despliegan de forma rota, mostrando fondos negros y textos superpuestos que tapan por completo la landing page.",
         "confidence": "alta",
         "evidence": [
-          "dead-click",
-          "page-friction",
-          "Captura muestra pantalla principal sin carga de datos",
-          "FrictionScore 2"
+          "Textos de menús y categorías desalineados y encimados sobre la interfaz en las capturas",
+          "Fallo visual detectado en navegador in-app de Instagram (viewport 390x844)",
+          "URL navegada: /seguros/ciclistas",
+          "FrictionScore: 3 con tag 'dead-click'",
+          "Los elementos desconfigurados podrían ser un fallo de renderizado CSS en el in-app browser o un artefacto de grabación de Mouseflow."
         ]
       },
-      "rawText": "{\n  \"sessionId\": \"38733681defa3861a75c4580d718fc1f\",\n  \"producto\": \"Autos\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Después de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El usuario se queda en una pantalla blanca vacía tras el registro, provocando múltiples clics fallidos sin respuesta del sistema.\",\n  \"visualSummary\": \"La página web muestra un contenedor de contenido vacío (pantalla en blanco) después de completar el formulario, impidiendo avanzar en el proceso.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"dead-click\",\n    \"page-friction\",\n    \"Captura muestra pantalla principal sin carga de datos\",\n    \"FrictionScore 2\"\n  ]\n}",
-      "screenshot": "capturas\\38733681defa3861a75c4580d718fc1f_recording_collage.png",
-      "processedAt": "2026-07-28T16:23:05.241Z"
+      "rawText": "```json\n{\n  \"sessionId\": \"5cf06286eba44e6cdc3c8a7b5805d560\",\n  \"producto\": \"Ciclistas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Error visual\",\n  \"detalles\": \"Error de renderizado visual con menús desalineados y textos superpuestos sobre el contenido principal en iOS.\",\n  \"visualSummary\": \"Los menús de navegación y listas de categorías se despliegan de forma rota, mostrando fondos negros y textos superpuestos que tapan por completo la landing page.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Textos de menús y categorías desalineados y encimados sobre la interfaz en las capturas\",\n    \"Fallo visual detectado en navegador in-app de Instagram (viewport 390x844)\",\n    \"URL navegada: /seguros/ciclistas\",\n    \"FrictionScore: 3 con tag 'dead-click'\",\n    \"Los elementos desconfigurados podrían ser un fallo de renderizado CSS en el in-app browser o un artefacto de grabación de Mouseflow.\"\n  ]\n}\n```",
+      "screenshot": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_5d560.png",
+      "processedAt": "2026-09-01T15:50:29.972Z"
     },
     {
-      "sessionId": "4f2a79cd8fce47470344cfaefbcd803e",
+      "sessionId": "f6fbe59b8b2915d844bad4228e8c29c4",
       "geminiOutput": {
-        "sessionId": "4f2a79cd8fce47470344cfaefbcd803e",
-        "producto": "Autos",
-        "plataforma": "Movil",
-        "so": "Android",
-        "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "Usuario intenta interactuar con elementos informativos que no son clicables, generando dead clicks en el proceso de emisión.",
-        "visualSummary": "El diseño presenta elementos visuales con iconografía que parecen botones o tarjetas interactivas pero no responden al toque.",
-        "confidence": "alta",
-        "evidence": [
-          "Tag: dead-click",
-          "FrictionScore: 1",
-          "URL de emisión de autos",
-          "Captura muestra interacción sobre sección informativa"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"4f2a79cd8fce47470344cfaefbcd803e\",\n  \"producto\": \"Autos\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta interactuar con elementos informativos que no son clicables, generando dead clicks en el proceso de emisión.\",\n  \"visualSummary\": \"El diseño presenta elementos visuales con iconografía que parecen botones o tarjetas interactivas pero no responden al toque.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Tag: dead-click\",\n    \"FrictionScore: 1\",\n    \"URL de emisión de autos\",\n    \"Captura muestra interacción sobre sección informativa\"\n  ]\n}",
-      "screenshot": "capturas\\4f2a79cd8fce47470344cfaefbcd803e_recording_collage.png",
-      "processedAt": "2026-07-28T16:23:07.927Z"
-    },
-    {
-      "sessionId": "9b24830b8ea1c4a01f4ee3bf16853726",
-      "geminiOutput": {
-        "sessionId": "9b24830b8ea1c4a01f4ee3bf16853726",
+        "sessionId": "f6fbe59b8b2915d844bad4228e8c29c4",
         "producto": "Ciclistas",
-        "platform": "Movil",
-        "so": "iOS",
-        "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "El usuario interactúa repetidamente con elementos de registro que no responden, evidenciado por dead-clicks y friction events en el formulario.",
-        "visualSummary": "La interfaz parece funcional, pero el usuario experimenta clics muertos al intentar avanzar en el proceso de registro dentro del widget.",
-        "confidence": "alta",
-        "evidence": [
-          "dead-click tag",
-          "form-interact events",
-          "comportamiento de frustración en widget-login",
-          "frictionScore: 1"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"9b24830b8ea1c4a01f4ee3bf16853726\",\n  \"producto\": \"Ciclistas\",\n  \"platform\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El usuario interactúa repetidamente con elementos de registro que no responden, evidenciado por dead-clicks y friction events en el formulario.\",\n  \"visualSummary\": \"La interfaz parece funcional, pero el usuario experimenta clics muertos al intentar avanzar en el proceso de registro dentro del widget.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"dead-click tag\",\n    \"form-interact events\",\n    \"comportamiento de frustración en widget-login\",\n    \"frictionScore: 1\"\n  ]\n}",
-      "screenshot": "capturas\\9b24830b8ea1c4a01f4ee3bf16853726_recording_collage.png",
-      "processedAt": "2026-07-28T16:23:50.363Z"
-    },
-    {
-      "sessionId": "91750015edede4ab729990a514dfe48a",
-      "geminiOutput": {
-        "sessionId": "91750015edede4ab729990a514dfe48a",
-        "producto": "Mascotas",
         "plataforma": "Movil",
         "so": "iOS",
-        "etapa": "Después de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "Usuario atrapado en bucles de navegación y clics sin respuesta tras intentar retomar o finalizar su proceso de registro.",
-        "visualSummary": "La interfaz muestra múltiples puntos de entrada/login, pero el usuario experimenta dead clicks recurrentes al intentar navegar por las secciones del sitio.",
-        "confidence": "alta",
-        "evidence": [
-          "Tags: dead-click, bounce, form-interact",
-          "Multitud de eventos dead-click en rutas de login y agradecimiento",
-          "Fricción extrema tras el envío del formulario inicial",
-          "Comportamiento errático de navegación entre secciones de seguros"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"91750015edede4ab729990a514dfe48a\",\n  \"producto\": \"Mascotas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Después de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario atrapado en bucles de navegación y clics sin respuesta tras intentar retomar o finalizar su proceso de registro.\",\n  \"visualSummary\": \"La interfaz muestra múltiples puntos de entrada/login, pero el usuario experimenta dead clicks recurrentes al intentar navegar por las secciones del sitio.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Tags: dead-click, bounce, form-interact\",\n    \"Multitud de eventos dead-click en rutas de login y agradecimiento\",\n    \"Fricción extrema tras el envío del formulario inicial\",\n    \"Comportamiento errático de navegación entre secciones de seguros\"\n  ]\n}",
-      "screenshot": "capturas\\91750015edede4ab729990a514dfe48a_recording_collage.png",
-      "processedAt": "2026-07-28T16:23:53.332Z"
-    },
-    {
-      "sessionId": "89f9ae70dee6f072b02f8863976e57b6",
-      "geminiOutput": {
-        "sessionId": "89f9ae70dee6f072b02f8863976e57b6",
-        "producto": "Autos",
-        "plataforma": "Movil",
-        "so": "Android",
         "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "El usuario interactúa repetidamente con elementos no clicables o banners en el carrusel sin respuesta, generando click-rage y frustración.",
-        "visualSummary": "Se observa un carrusel de productos interactivo donde el usuario hace clicks reiterados en áreas que no disparan la navegación esperada.",
+        "tipoFriccion": "Error visual",
+        "detalles": "Menú desplegable móvil totalmente desconfigurado con superposición de texto y bloques negros, dificultando la navegación en iOS.",
+        "visualSummary": "El menú de navegación móvil presenta un fallo grave de maquetación CSS en iOS Safari: los textos de las categorías y productos se superponen desordenadamente sobre fondos negros sin estilos visuales correctos.",
         "confidence": "alta",
         "evidence": [
-          "Tags: dead-click",
-          "Tags: click-rage",
-          "FrictionScore: 7",
-          "Comportamiento de usuario en carrusel de capturas de pantalla"
+          "Fallo visual crítico de maquetación del menú desplegable capturado en frames 2 y 3",
+          "Superposición de textos en la lista de navegación (/seguros/ciclistas)",
+          "FrictionEvents registrados: dead-click, page-friction y speed-browsing",
+          "Viewport móvil 390x844 en Safari iOS"
         ]
       },
-      "rawText": "{\n  \"sessionId\": \"89f9ae70dee6f072b02f8863976e57b6\",\n  \"producto\": \"Autos\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El usuario interactúa repetidamente con elementos no clicables o banners en el carrusel sin respuesta, generando click-rage y frustración.\",\n  \"visualSummary\": \"Se observa un carrusel de productos interactivo donde el usuario hace clicks reiterados en áreas que no disparan la navegación esperada.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Tags: dead-click\",\n    \"Tags: click-rage\",\n    \"FrictionScore: 7\",\n    \"Comportamiento de usuario en carrusel de capturas de pantalla\"\n  ]\n}",
-      "screenshot": "capturas\\89f9ae70dee6f072b02f8863976e57b6_recording_collage.png",
-      "processedAt": "2026-07-28T16:23:56.404Z"
+      "rawText": "```json\n{\n  \"sessionId\": \"f6fbe59b8b2915d844bad4228e8c29c4\",\n  \"producto\": \"Ciclistas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Error visual\",\n  \"detalles\": \"Menú desplegable móvil totalmente desconfigurado con superposición de texto y bloques negros, dificultando la navegación en iOS.\",\n  \"visualSummary\": \"El menú de navegación móvil presenta un fallo grave de maquetación CSS en iOS Safari: los textos de las categorías y productos se superponen desordenadamente sobre fondos negros sin estilos visuales correctos.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Fallo visual crítico de maquetación del menú desplegable capturado en frames 2 y 3\",\n    \"Superposición de textos en la lista de navegación (/seguros/ciclistas)\",\n    \"FrictionEvents registrados: dead-click, page-friction y speed-browsing\",\n    \"Viewport móvil 390x844 en Safari iOS\"\n  ]\n}\n```",
+      "screenshot": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_c29c4.png",
+      "processedAt": "2026-09-01T15:51:25.055Z"
     },
     {
-      "sessionId": "e2c016648671a7722c3b29fd50feb35e",
+      "sessionId": "d72dcad38a8a52db8700469deab2c4dd",
       "geminiOutput": {
-        "sessionId": "e2c016648671a7722c3b29fd50feb35e",
+        "sessionId": "d72dcad38a8a52db8700469deab2c4dd",
         "producto": "Seguro Medico",
         "plataforma": "Movil",
-        "so": "iOS",
-        "etapa": "Después de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "El usuario intenta seleccionar deportes sin éxito, generando dead clicks recurrentes en el formulario tras interactuar con el dropdown.",
-        "visualSummary": "El menú desplegable de selección de deportes no parece confirmar la opción seleccionada o bloquea el flujo, impidiendo avanzar al usuario.",
-        "confidence": "alta",
+        "so": "Android",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "No concluyente",
+        "detalles": "Sesión móvil corta con 2 dead clicks. La pantalla en blanco final es probablemente un artefacto de Mouseflow.",
+        "visualSummary": "Visualización desajustada en el reproductor móvil y un frame final en blanco. Los espacios en blanco o elementos no renderizados podrían ser artefactos de la grabación de Mouseflow, no necesariamente errores del sitio.",
+        "confidence": "baja",
         "evidence": [
-          "Tags: dead-click, form-interact",
-          "FrictionEvents: multiples eventos de dead-click en rutas de cotización",
-          "Captura visual: visualización de lista desplegable de deportes sin confirmación de estado"
+          "FrictionScore: 2 con solo 2 dead-clicks (inferior al umbral de 8 para fricción real)",
+          "URL /seguros/gastos-medicos-hospitalarios",
+          "Tercer frame totalmente en blanco (artefacto de grabación)",
+          "Navegación exploratoria breve en Android WebView"
         ]
       },
-      "rawText": "{\n  \"sessionId\": \"e2c016648671a7722c3b29fd50feb35e\",\n  \"producto\": \"Seguro Medico\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Después de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El usuario intenta seleccionar deportes sin éxito, generando dead clicks recurrentes en el formulario tras interactuar con el dropdown.\",\n  \"visualSummary\": \"El menú desplegable de selección de deportes no parece confirmar la opción seleccionada o bloquea el flujo, impidiendo avanzar al usuario.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"Tags: dead-click, form-interact\",\n    \"FrictionEvents: multiples eventos de dead-click en rutas de cotización\",\n    \"Captura visual: visualización de lista desplegable de deportes sin confirmación de estado\"\n  ]\n}",
-      "screenshot": "capturas\\e2c016648671a7722c3b29fd50feb35e_recording_collage.png",
-      "processedAt": "2026-07-28T16:24:01.748Z"
+      "rawText": "```json\n{\n  \"sessionId\": \"d72dcad38a8a52db8700469deab2c4dd\",\n  \"producto\": \"Seguro Medico\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"No concluyente\",\n  \"detalles\": \"Sesión móvil corta con 2 dead clicks. La pantalla en blanco final es probablemente un artefacto de Mouseflow.\",\n  \"visualSummary\": \"Visualización desajustada en el reproductor móvil y un frame final en blanco. Los espacios en blanco o elementos no renderizados podrían ser artefactos de la grabación de Mouseflow, no necesariamente errores del sitio.\",\n  \"confidence\": \"baja\",\n  \"evidence\": [\n    \"FrictionScore: 2 con solo 2 dead-clicks (inferior al umbral de 8 para fricción real)\",\n    \"URL /seguros/gastos-medicos-hospitalarios\",\n    \"Tercer frame totalmente en blanco (artefacto de grabación)\",\n    \"Navegación exploratoria breve en Android WebView\"\n  ]\n}\n```",
+      "screenshot": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_2c4dd.png",
+      "processedAt": "2026-09-01T15:51:37.524Z"
     },
     {
-      "sessionId": "c111c475e5748dfa044a3c3abf459781",
+      "sessionId": "3f585951391d579d22ed234748d89ffe",
       "geminiOutput": {
-        "sessionId": "c111c475e5748dfa044a3c3abf459781",
-        "producto": "No identificado",
-        "plataforma": "Movil",
-        "so": "iOS",
-        "etapa": "Después de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "Usuario atrapado en flujo de validación OTP con múltiples dead clicks y reintentos, indicando posible fallo técnico o bloqueo.",
-        "visualSummary": "El formulario de verificación muestra inconsistencias de renderizado (inputs de código desalineados) y el usuario clics repetidos sin respuesta.",
-        "confidence": "alta",
-        "evidence": [
-          "FrictionScore: 14",
-          "dead-click events",
-          "page-friction events",
-          "Captura visual que muestra inputs de verificación mal renderizados",
-          "URL: /confirmar-registro"
-        ]
-      },
-      "rawText": "{\n  \"sessionId\": \"c111c475e5748dfa044a3c3abf459781\",\n  \"producto\": \"No identificado\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Después de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario atrapado en flujo de validación OTP con múltiples dead clicks y reintentos, indicando posible fallo técnico o bloqueo.\",\n  \"visualSummary\": \"El formulario de verificación muestra inconsistencias de renderizado (inputs de código desalineados) y el usuario clics repetidos sin respuesta.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"FrictionScore: 14\",\n    \"dead-click events\",\n    \"page-friction events\",\n    \"Captura visual que muestra inputs de verificación mal renderizados\",\n    \"URL: /confirmar-registro\"\n  ]\n}",
-      "screenshot": "capturas\\c111c475e5748dfa044a3c3abf459781_recording_collage.png",
-      "processedAt": "2026-07-28T16:24:04.800Z"
-    },
-    {
-      "sessionId": "6ef76f617be91fd55087e3547745ae84",
-      "geminiOutput": {
-        "sessionId": "6ef76f617be91fd55087e3547745ae84",
+        "sessionId": "3f585951391d579d22ed234748d89ffe",
         "producto": "Mascotas",
         "plataforma": "Movil",
         "so": "iOS",
-        "etapa": "Después de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "El usuario experimenta dead clicks tras registrarse con Apple. Fallo en la redirección o validación en página de gracias.",
-        "visualSummary": "La pantalla muestra la página de agradecimiento donde los eventos de 'dead-click' sugieren que los elementos de UI no responden tras el registro.",
-        "confidence": "alta",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "No concluyente",
+        "detalles": "El usuario despliega acordeones informativos y consulta la comparativa de coberturas. Comportamiento de exploración natural sin fricción real.",
+        "visualSummary": "Visualmente se observa al usuario interactuando con acordones desplegables de coberturas (GNP/GMX) y leyendo información comparativa sin mostrar signos de frustración.",
+        "confidence": "baja",
         "evidence": [
-          "dead-click en URL app.woowtodobien.com/gracias_registro",
-          "FrictionScore: 3",
-          "Tags: dead-click, submit",
-          "Parámetros nulos en URL (correo=null)"
+          "URL correspondiente a landing de seguros de mascotas (/seguros/mascotas)",
+          "Clicks en listas desplegables y acordeones informativos que Mouseflow suele registrar erróneamente como dead clicks",
+          "FrictionScore extremadamente bajo (1) con solo 1 registro puntual"
         ]
       },
-      "rawText": "{\n  \"sessionId\": \"6ef76f617be91fd55087e3547745ae84\",\n  \"producto\": \"Mascotas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Después de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El usuario experimenta dead clicks tras registrarse con Apple. Fallo en la redirección o validación en página de gracias.\",\n  \"visualSummary\": \"La pantalla muestra la página de agradecimiento donde los eventos de 'dead-click' sugieren que los elementos de UI no responden tras el registro.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"dead-click en URL app.woowtodobien.com/gracias_registro\",\n    \"FrictionScore: 3\",\n    \"Tags: dead-click, submit\",\n    \"Parámetros nulos en URL (correo=null)\"\n  ]\n}",
-      "screenshot": "capturas\\6ef76f617be91fd55087e3547745ae84_recording_collage.png",
-      "processedAt": "2026-07-28T16:24:08.064Z"
+      "rawText": "```json\n{\n  \"sessionId\": \"3f585951391d579d22ed234748d89ffe\",\n  \"producto\": \"Mascotas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"No concluyente\",\n  \"detalles\": \"El usuario despliega acordeones informativos y consulta la comparativa de coberturas. Comportamiento de exploración natural sin fricción real.\",\n  \"visualSummary\": \"Visualmente se observa al usuario interactuando con acordones desplegables de coberturas (GNP/GMX) y leyendo información comparativa sin mostrar signos de frustración.\",\n  \"confidence\": \"baja\",\n  \"evidence\": [\n    \"URL correspondiente a landing de seguros de mascotas (/seguros/mascotas)\",\n    \"Clicks en listas desplegables y acordeones informativos que Mouseflow suele registrar erróneamente como dead clicks\",\n    \"FrictionScore extremadamente bajo (1) con solo 1 registro puntual\"\n  ]\n}\n```",
+      "screenshot": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_89ffe.png",
+      "processedAt": "2026-09-01T15:52:30.387Z"
     },
     {
-      "sessionId": "9bc53aa218614f1697e2fa20d8688704",
+      "sessionId": "d7b4826c9b10c1ceaa87372443a9f832",
       "geminiOutput": {
-        "sessionId": "9bc53aa218614f1697e2fa20d8688704",
+        "sessionId": "d7b4826c9b10c1ceaa87372443a9f832",
+        "producto": "Seguro Medico",
+        "plataforma": "Movil",
+        "so": "Android",
+        "etapa": "Antes de registro",
+        "tipoFriccion": "No concluyente",
+        "detalles": "El usuario hizo clic en un icono de información (?), lo cual Mouseflow marcó como dead click. Es navegación exploratoria.",
+        "visualSummary": "El cursor de Mouseflow indica un clic en el icono de información (?) junto a 'Consultas Médicas a precio preferencial'. No se observan elementos cortados, superpuestos o errores de UI.",
+        "confidence": "baja",
+        "evidence": [
+          "La metadata de Mouseflow reporta un 'dead-click' y un 'page-friction' event con un frictionScore de 1.",
+          "La captura de pantalla muestra claramente al usuario interactuando con un icono de signo de interrogación (?), cuyo propósito es ofrecer más información.",
+          "Según el CRITERIO WOOW v1 (Regla 7), los clicks en iconos de información (?) son comportamiento exploratorio esperado, no fricción.",
+          "Según el CRITERIO WOOW v1 (Regla 9), se requieren más de 8 dead clicks en el mismo elemento para considerarlo fricción real, y aquí solo se registra uno."
+        ]
+      },
+      "rawText": "```json\n{\n  \"sessionId\": \"d7b4826c9b10c1ceaa87372443a9f832\",\n  \"producto\": \"Seguro Medico\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"No concluyente\",\n  \"detalles\": \"El usuario hizo clic en un icono de información (?), lo cual Mouseflow marcó como dead click. Es navegación exploratoria.\",\n  \"visualSummary\": \"El cursor de Mouseflow indica un clic en el icono de información (?) junto a 'Consultas Médicas a precio preferencial'. No se observan elementos cortados, superpuestos o errores de UI.\",\n  \"confidence\": \"baja\",\n  \"evidence\": [\n    \"La metadata de Mouseflow reporta un 'dead-click' y un 'page-friction' event con un frictionScore de 1.\",\n    \"La captura de pantalla muestra claramente al usuario interactuando con un icono de signo de interrogación (?), cuyo propósito es ofrecer más información.\",\n    \"Según el CRITERIO WOOW v1 (Regla 7), los clicks en iconos de información (?) son comportamiento exploratorio esperado, no fricción.\",\n    \"Según el CRITERIO WOOW v1 (Regla 9), se requieren más de 8 dead clicks en el mismo elemento para considerarlo fricción real, y aquí solo se registra uno.\"\n  ]\n}\n```",
+      "screenshot": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_9f832.png",
+      "processedAt": "2026-09-01T15:56:15.459Z"
+    },
+    {
+      "sessionId": "d08cebfce44b8902b9ac68d91dedd2ad",
+      "geminiOutput": {
+        "sessionId": "d08cebfce44b8902b9ac68d91dedd2ad",
         "producto": "Autos",
         "plataforma": "Movil",
         "so": "Android",
         "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "Usuario intenta interactuar con elementos no clicables en páginas informativas, resultando en dead clicks registrados por Mouseflow.",
-        "visualSummary": "La interfaz parece funcional, pero los usuarios hacen clic en elementos no interactivos, sugiriendo expectativas de navegación no cumplidas.",
-        "confidence": "media",
+        "tipoFriccion": "No concluyente",
+        "detalles": "El usuario hizo un clic en la sección 'Asistencia' que Mouseflow registró como dead click, pero parece ser una interacción exploratoria funcional.",
+        "visualSummary": "La captura muestra un cursor haciendo clic sobre el encabezado de la sección 'Asistencia' (identificado por un icono de tabla/rejilla) en la página de cotización de seguro de auto.",
+        "confidence": "baja",
         "evidence": [
-          "Tags: dead-click",
-          "FrictionEvents: dead-click en navegación hacia Términos y Condiciones y Gastos Médicos",
-          "FrictionScore: 2"
+          "frictionEvents registra un 'dead-click' en la URL de cotización de Autos.",
+          "El 'frictionScore' es bajo (1).",
+          "La URL de la sesión es 'https://app.woowtodobien.com/vertical/autos/cotizacion...'.",
+          "La captura de pantalla muestra un clic sobre un elemento interactivo tipo acordeón para 'Asistencia'.",
+          "Según el Criterio WOOW v1 (Reglas 6, 7, 8 y 9), interacciones con elementos desplegables/informativos y un solo dead-click no son fricción real."
         ]
       },
-      "rawText": "{\n  \"sessionId\": \"9bc53aa218614f1697e2fa20d8688704\",\n  \"producto\": \"Autos\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"Usuario intenta interactuar con elementos no clicables en páginas informativas, resultando en dead clicks registrados por Mouseflow.\",\n  \"visualSummary\": \"La interfaz parece funcional, pero los usuarios hacen clic en elementos no interactivos, sugiriendo expectativas de navegación no cumplidas.\",\n  \"confidence\": \"media\",\n  \"evidence\": [\n    \"Tags: dead-click\",\n    \"FrictionEvents: dead-click en navegación hacia Términos y Condiciones y Gastos Médicos\",\n    \"FrictionScore: 2\"\n  ]\n}",
-      "screenshot": "capturas\\9bc53aa218614f1697e2fa20d8688704_recording_collage.png",
-      "processedAt": "2026-07-28T16:24:11.251Z"
+      "rawText": "```json\n{\n  \"sessionId\": \"d08cebfce44b8902b9ac68d91dedd2ad\",\n  \"producto\": \"Autos\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"No concluyente\",\n  \"detalles\": \"El usuario hizo un clic en la sección 'Asistencia' que Mouseflow registró como dead click, pero parece ser una interacción exploratoria funcional.\",\n  \"visualSummary\": \"La captura muestra un cursor haciendo clic sobre el encabezado de la sección 'Asistencia' (identificado por un icono de tabla/rejilla) en la página de cotización de seguro de auto.\",\n  \"confidence\": \"baja\",\n  \"evidence\": [\n    \"frictionEvents registra un 'dead-click' en la URL de cotización de Autos.\",\n    \"El 'frictionScore' es bajo (1).\",\n    \"La URL de la sesión es 'https://app.woowtodobien.com/vertical/autos/cotizacion...'.\",\n    \"La captura de pantalla muestra un clic sobre un elemento interactivo tipo acordeón para 'Asistencia'.\",\n    \"Según el Criterio WOOW v1 (Reglas 6, 7, 8 y 9), interacciones con elementos desplegables/informativos y un solo dead-click no son fricción real.\"\n  ]\n}\n```",
+      "screenshot": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_dd2ad.png",
+      "processedAt": "2026-09-01T15:56:55.603Z"
     },
     {
-      "sessionId": "c4432680d8711c53a81d0e7e8a759cff",
+      "sessionId": "9f7df7cfd71e81242005e8b5b4378621",
       "geminiOutput": {
-        "sessionId": "c4432680d8711c53a81d0e7e8a759cff",
-        "producto": "Autos",
+        "sessionId": "9f7df7cfd71e81242005e8b5b4378621",
+        "producto": "Mascotas",
         "plataforma": "Movil",
         "so": "iOS",
         "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "El usuario intenta interactuar con elementos que no responden (dead clicks) durante el flujo de login y recuperación de contraseña.",
-        "visualSummary": "Los formularios muestran etiquetas de entrada con texto genérico o incompleto y botones de acción que generan clics muertos.",
+        "tipoFriccion": "Error visual",
+        "detalles": "El tooltip de WhatsApp cubre contenido importante en la landing de Seguros de Mascotas, generando un dead-click.",
+        "visualSummary": "Un callout flotante con el texto 'Cotiza en 1 minuto por WhatsApp' se superpone y oculta parcialmente descripciones de coberturas ('Desparición y/o estética') y texto promocional en la parte inferior de la página, impidiendo su lectura y potencial interacción. Este elemento está sobre el contenido principal.",
         "confidence": "alta",
         "evidence": [
-          "dead-click",
-          "frictionScore: 6",
-          "form-interact",
-          "Captura muestra formulario de login y recuperación de contraseña con posibles errores de validación"
+          "URL: https://www.woowtodobien.com/seguros/mascotas?utm_campaign=Mascota+%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=...",
+          "Captura de pantalla: El elemento flotante verde 'Cotiza en 1 minuto por WhatsApp' oculta parte de la información de 'Asistencias incluidas' y otros textos.",
+          "Tags: dead-click",
+          "FrictionEvents: dead-click, page-friction",
+          "FrictionScore: 1"
         ]
       },
-      "rawText": "{\n  \"sessionId\": \"c4432680d8711c53a81d0e7e8a759cff\",\n  \"producto\": \"Autos\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El usuario intenta interactuar con elementos que no responden (dead clicks) durante el flujo de login y recuperación de contraseña.\",\n  \"visualSummary\": \"Los formularios muestran etiquetas de entrada con texto genérico o incompleto y botones de acción que generan clics muertos.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"dead-click\",\n    \"frictionScore: 6\",\n    \"form-interact\",\n    \"Captura muestra formulario de login y recuperación de contraseña con posibles errores de validación\"\n  ]\n}",
-      "screenshot": "capturas\\c4432680d8711c53a81d0e7e8a759cff_recording_collage.png",
-      "processedAt": "2026-07-28T16:24:18.226Z"
+      "rawText": "```json\n{\n  \"sessionId\": \"9f7df7cfd71e81242005e8b5b4378621\",\n  \"producto\": \"Mascotas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Error visual\",\n  \"detalles\": \"El tooltip de WhatsApp cubre contenido importante en la landing de Seguros de Mascotas, generando un dead-click.\",\n  \"visualSummary\": \"Un callout flotante con el texto 'Cotiza en 1 minuto por WhatsApp' se superpone y oculta parcialmente descripciones de coberturas ('Desparición y/o estética') y texto promocional en la parte inferior de la página, impidiendo su lectura y potencial interacción. Este elemento está sobre el contenido principal.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"URL: https://www.woowtodobien.com/seguros/mascotas?utm_campaign=Mascota+%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=...\",\n    \"Captura de pantalla: El elemento flotante verde 'Cotiza en 1 minuto por WhatsApp' oculta parte de la información de 'Asistencias incluidas' y otros textos.\",\n    \"Tags: dead-click\",\n    \"FrictionEvents: dead-click, page-friction\",\n    \"FrictionScore: 1\"\n  ]\n}\n```",
+      "screenshot": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_78621.png",
+      "processedAt": "2026-09-01T15:57:15.934Z"
     },
     {
-      "sessionId": "02eaffdcdef093f12460c733d985a138",
+      "sessionId": "72080ed16bc6084f75786bf45c35529a",
       "geminiOutput": {
-        "sessionId": "02eaffdcdef093f12460c733d985a138",
-        "producto": "Moto",
+        "sessionId": "72080ed16bc6084f75786bf45c35529a",
+        "producto": "Seguro Medico",
         "plataforma": "Movil",
         "so": "Android",
         "etapa": "Antes de registro",
-        "tipoFriccion": "Formulario confuso",
-        "detalles": "El usuario intenta registrarse sin éxito; hay clics muertos en secciones de navegación y abandono tras la interacción.",
-        "visualSummary": "El formulario de registro no valida correctamente el campo de teléfono, causando clics ineficaces y frustración al intentar avanzar.",
-        "confidence": "Alta",
+        "tipoFriccion": "No concluyente",
+        "detalles": "Usuario exploró productos en menú móvil y vio detalles de Gastos Médicos. Se registró un dead click y una interacción de formulario, pero sin patrón de frustración real.",
+        "visualSummary": "La captura muestra la navegación por el menú lateral móvil abierto y la visualización de la ficha de un seguro de Gastos Médicos Hospitalarios. No se observan problemas visuales evidentes como elementos cortados o superpuestos en la captura de pantalla.",
+        "confidence": "baja",
         "evidence": [
-          "FrictionScore: 6",
-          "Tags: dead-click, bounce",
-          "URL: login-provider (retomarRegistro=true)",
-          "Eventos de clic ineficaces en /seguros y /faqs"
+          "Device: Phone, Viewport: 390x844 (plataforma Movil)",
+          "OS: Android",
+          "URL: https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios (producto Seguro Medico)",
+          "Contenido visual: 'Seguro de Gastos Médicos Hospitalarios' visible en la captura (producto Seguro Medico)",
+          "Tags: ['form-interact', 'dead-click']",
+          "FrictionScore: 1 (bajo, no indica fricción significativa)",
+          "FrictionEvents: Se registra un 'dead-click' y una 'form-interact'. El 'dead-click' no cumple el umbral de 8+ para ser fricción real según los criterios WOOW v1. La interacción con '#wregistro' (form-interact) es un comportamiento esperado (regla 5).",
+          "Páginas visitadas: El usuario navegó por 7 páginas y exploró el menú lateral, lo que sugiere navegación exploratoria normal (regla 8)."
         ]
       },
-      "rawText": "{\n  \"sessionId\": \"02eaffdcdef093f12460c733d985a138\",\n  \"producto\": \"Moto\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Formulario confuso\",\n  \"detalles\": \"El usuario intenta registrarse sin éxito; hay clics muertos en secciones de navegación y abandono tras la interacción.\",\n  \"visualSummary\": \"El formulario de registro no valida correctamente el campo de teléfono, causando clics ineficaces y frustración al intentar avanzar.\",\n  \"confidence\": \"Alta\",\n  \"evidence\": [\n    \"FrictionScore: 6\",\n    \"Tags: dead-click, bounce\",\n    \"URL: login-provider (retomarRegistro=true)\",\n    \"Eventos de clic ineficaces en /seguros y /faqs\"\n  ]\n}",
-      "screenshot": "capturas\\02eaffdcdef093f12460c733d985a138_recording_collage.png",
-      "processedAt": "2026-07-28T16:24:21.390Z"
+      "rawText": "```json\n{\n  \"sessionId\": \"72080ed16bc6084f75786bf45c35529a\",\n  \"producto\": \"Seguro Medico\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"No concluyente\",\n  \"detalles\": \"Usuario exploró productos en menú móvil y vio detalles de Gastos Médicos. Se registró un dead click y una interacción de formulario, pero sin patrón de frustración real.\",\n  \"visualSummary\": \"La captura muestra la navegación por el menú lateral móvil abierto y la visualización de la ficha de un seguro de Gastos Médicos Hospitalarios. No se observan problemas visuales evidentes como elementos cortados o superpuestos en la captura de pantalla.\",\n  \"confidence\": \"baja\",\n  \"evidence\": [\n    \"Device: Phone, Viewport: 390x844 (plataforma Movil)\",\n    \"OS: Android\",\n    \"URL: https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios (producto Seguro Medico)\",\n    \"Contenido visual: 'Seguro de Gastos Médicos Hospitalarios' visible en la captura (producto Seguro Medico)\",\n    \"Tags: ['form-interact', 'dead-click']\",\n    \"FrictionScore: 1 (bajo, no indica fricción significativa)\",\n    \"FrictionEvents: Se registra un 'dead-click' y una 'form-interact'. El 'dead-click' no cumple el umbral de 8+ para ser fricción real según los criterios WOOW v1. La interacción con '#wregistro' (form-interact) es un comportamiento esperado (regla 5).\",\n    \"Páginas visitadas: El usuario navegó por 7 páginas y exploró el menú lateral, lo que sugiere navegación exploratoria normal (regla 8).\"\n  ]\n}\n```",
+      "screenshot": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_5529a.png",
+      "processedAt": "2026-09-01T15:57:39.652Z"
     },
     {
-      "sessionId": "57e458ed8d64c43c5337cbae959959c7",
+      "sessionId": "32e5f52072da9b044029405672f28a31",
       "geminiOutput": {
-        "sessionId": "57e458ed8d64c43c5337cbae959959c7",
-        "producto": "Moto",
+        "sessionId": "32e5f52072da9b044029405672f28a31",
+        "producto": "Ciclistas",
         "plataforma": "Movil",
-        "so": "Android",
+        "so": "iOS",
         "etapa": "Antes de registro",
-        "tipoFriccion": "Dead click",
-        "detalles": "El usuario intenta avanzar en el flujo de registro, pero experimenta clics muertos y fricción en la navegación móvil.",
-        "visualSummary": "El flujo de validación de registro solicita un código OTP. La sesión muestra intentos repetidos (dead clicks) en la interacción con la plataforma de registro.",
-        "confidence": "alta",
+        "tipoFriccion": "Error visual",
+        "detalles": "La captura muestra la página de Ciclistas cortada con gran área sin renderizar, un dead click registrado podría ser sobre esta zona.",
+        "visualSummary": "La captura de pantalla está incompleta, mostrando solo el lado derecho de la interfaz móvil. Gran parte del contenido izquierdo aparece como un patrón de tablero de ajedrez (no renderizado). Los espacios en blanco o elementos no renderizados podrían ser artefactos de la grabación de Mouseflow, no necesariamente errores del sitio.",
+        "confidence": "media",
         "evidence": [
-          "dead-click",
-          "form-interact",
-          "FrictionScore: 2",
-          "URL: app.woowtodobien.com/vertical/autos?tipo=moto"
+          "Captura de pantalla mostrando una interfaz móvil recortada y un gran área de fondo 'checkerboard' sin renderizar.",
+          "FrictionEvents incluye 'dead-click' en la URL de la página (https://www.woowtodobien.com/seguros/ciclistas).",
+          "FrictionScore: 1",
+          "Tags: ['dead-click']",
+          "URL: https://www.woowtodobien.com/seguros/ciclistas",
+          "Viewport: 390x844 (móvil)"
         ]
       },
-      "rawText": "{\n  \"sessionId\": \"57e458ed8d64c43c5337cbae959959c7\",\n  \"producto\": \"Moto\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"Android\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Dead click\",\n  \"detalles\": \"El usuario intenta avanzar en el flujo de registro, pero experimenta clics muertos y fricción en la navegación móvil.\",\n  \"visualSummary\": \"El flujo de validación de registro solicita un código OTP. La sesión muestra intentos repetidos (dead clicks) en la interacción con la plataforma de registro.\",\n  \"confidence\": \"alta\",\n  \"evidence\": [\n    \"dead-click\",\n    \"form-interact\",\n    \"FrictionScore: 2\",\n    \"URL: app.woowtodobien.com/vertical/autos?tipo=moto\"\n  ]\n}",
-      "screenshot": "capturas\\57e458ed8d64c43c5337cbae959959c7_recording_collage.png",
-      "processedAt": "2026-07-28T16:24:25.209Z"
+      "rawText": "```json\n{\n  \"sessionId\": \"32e5f52072da9b044029405672f28a31\",\n  \"producto\": \"Ciclistas\",\n  \"plataforma\": \"Movil\",\n  \"so\": \"iOS\",\n  \"etapa\": \"Antes de registro\",\n  \"tipoFriccion\": \"Error visual\",\n  \"detalles\": \"La captura muestra la página de Ciclistas cortada con gran área sin renderizar, un dead click registrado podría ser sobre esta zona.\",\n  \"visualSummary\": \"La captura de pantalla está incompleta, mostrando solo el lado derecho de la interfaz móvil. Gran parte del contenido izquierdo aparece como un patrón de tablero de ajedrez (no renderizado). Los espacios en blanco o elementos no renderizados podrían ser artefactos de la grabación de Mouseflow, no necesariamente errores del sitio.\",\n  \"confidence\": \"media\",\n  \"evidence\": [\n    \"Captura de pantalla mostrando una interfaz móvil recortada y un gran área de fondo 'checkerboard' sin renderizar.\",\n    \"FrictionEvents incluye 'dead-click' en la URL de la página (https://www.woowtodobien.com/seguros/ciclistas).\",\n    \"FrictionScore: 1\",\n    \"Tags: ['dead-click']\",\n    \"URL: https://www.woowtodobien.com/seguros/ciclistas\",\n    \"Viewport: 390x844 (móvil)\"\n  ]\n}\n```",
+      "screenshot": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_28a31.png",
+      "processedAt": "2026-09-01T15:57:57.951Z"
     }
   ],
   "errorLog": []

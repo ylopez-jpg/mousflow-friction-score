@@ -11,7 +11,7 @@ const SPREADSHEET_ID = process.env.GOOGLE_SHEETS_ID;
 const SHEET_NAME = process.env.GOOGLE_SHEETS_TAB || 'Tabla gral';
 const SERVICE_ACCOUNT_PATH = './service-account.json';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.1-flash-lite';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.6-flash';
 const META_FILE = 'capturas/capturas_metadata.json'; // Metadata de screenshots
 
 if (!SPREADSHEET_ID || !GEMINI_API_KEY) {

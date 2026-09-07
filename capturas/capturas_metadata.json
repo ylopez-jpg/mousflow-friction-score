@@ -1,287 +1,71 @@
 {
-  "generatedAt": "2026-07-28T16:19:32.417Z",
-  "totalSessions": 24,
-  "collagesCreated": 24,
+  "generatedAt": "2026-09-01T15:47:32.611Z",
+  "totalSessions": 10,
+  "collagesCreated": 10,
   "errors": 0,
   "captures": [
     {
-      "sessionId": "077e212b70ce6826cccf4c37c5e1ed50",
+      "sessionId": "29822d160c7a4f72e6f4ae3ea4ce51a9",
       "device": "Phone",
       "os": "Android",
-      "browser": "Microsoft Edge mobile 149.0.0.0",
+      "browser": "Facebook App 576.0.0.42.73",
       "screenshotsCount": 3,
-      "collagePath": "capturas\\077e212b70ce6826cccf4c37c5e1ed50_recording_collage.png",
-      "collageWidth": 1920,
-      "collageHeight": 2928,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/077e212b70ce6826cccf4c37c5e1ed50/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/077e212b70ce6826cccf4c37c5e1ed50/play",
-      "frictionScore": 14,
+      "collagePath": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_e51a9.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/29822d160c7a4f72e6f4ae3ea4ce51a9/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/29822d160c7a4f72e6f4ae3ea4ce51a9/play",
+      "frictionScore": 3,
       "frictionEvents": [
         {
+          "type": "submit",
+          "page": "https://app.woowtodobien.com/login?external=true&provider=google&utm_source=facebook&utm_medium=paid&utm_campaign=Moto%20%5BConversion%5D%20V2&utm_content=120257059522890151&utm_term=120251960199480151&utm_id=120237685181480151&fbclid=IwcGRvZgVleHRuA2FlbQEwAGFkaWQBqz0o5CjfV3NydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHgbIr9Zz-JNGY00k9YaA17cxMHA7QfeO6B1Vf88OShpF_jui20sqjVXFtgRW_aem_QG5ogvYp95qoDQzv0jM_Jw&hsa_acc=257341229371909&hsa_cam=120237685181480151&hsa_grp=120251960199480151&hsa_ad=120257059522890151&hsa_src=fb&hsa_net=facebook&hsa_ver=3",
+          "source": "pageView"
+        },
+        {
+          "type": "form-interact",
+          "page": "https://app.woowtodobien.com/login?external=true&provider=google&utm_source=facebook&utm_medium=paid&utm_campaign=Moto%20%5BConversion%5D%20V2&utm_content=120257059522890151&utm_term=120251960199480151&utm_id=120237685181480151&fbclid=IwcGRvZgVleHRuA2FlbQEwAGFkaWQBqz0o5CjfV3NydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHgbIr9Zz-JNGY00k9YaA17cxMHA7QfeO6B1Vf88OShpF_jui20sqjVXFtgRW_aem_QG5ogvYp95qoDQzv0jM_Jw&hsa_acc=257341229371909&hsa_cam=120237685181480151&hsa_grp=120251960199480151&hsa_ad=120257059522890151&hsa_src=fb&hsa_net=facebook&hsa_ver=3",
+          "source": "pageView"
+        },
+        {
+          "type": "bounce",
+          "page": "https://app.woowtodobien.com/notificaciones",
+          "source": "pageView"
+        },
+        {
           "type": "dead-click",
-          "page": "https://app.woowtodobien.com/",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://app.woowtodobien.com/seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 2,
-          "page": "https://app.woowtodobien.com/seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "speed-browsing",
-          "page": "https://app.woowtodobien.com/seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://app.woowtodobien.com/seguros",
+          "page": "https://app.woowtodobien.com/notificaciones",
           "source": "pageView"
         },
         {
           "type": "page-friction",
           "score": 3,
-          "page": "https://app.woowtodobien.com/seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/seguro?poliza=98074&id_servicio=3&id_subservicio=21",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/seguro?poliza=98074&id_servicio=3&id_subservicio=21",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/seguro?poliza=98074&id_servicio=3&id_subservicio=21",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/seguro?poliza=98074&id_servicio=3&id_subservicio=21",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://app.woowtodobien.com/seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 2,
-          "page": "https://app.woowtodobien.com/seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://asistencias.woowtodobien.com/viales",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/seguro?poliza=98074&id_servicio=3&id_subservicio=21",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/seguro?poliza=98074&id_servicio=3&id_subservicio=21",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://app.woowtodobien.com/perfil/mis-seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 2,
-          "page": "https://app.woowtodobien.com/perfil/mis-seguros",
+          "page": "https://app.woowtodobien.com/notificaciones",
           "source": "pageView"
         }
       ],
       "eventTimestamps": [
         {
-          "time": 17242,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/"
+          "time": 76840,
+          "type": "submit",
+          "page": "https://app.woowtodobien.com/login?external=true&provider=google&utm_source=facebook&utm_medium=paid&utm_campaign=Moto%20%5BConversion%5D%20V2&utm_content=120257059522890151&utm_term=120251960199480151&utm_id=120237685181480151&fbclid=IwcGRvZgVleHRuA2FlbQEwAGFkaWQBqz0o5CjfV3NydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHgbIr9Zz-JNGY00k9YaA17cxMHA7QfeO6B1Vf88OShpF_jui20sqjVXFtgRW_aem_QG5ogvYp95qoDQzv0jM_Jw&hsa_acc=257341229371909&hsa_cam=120237685181480151&hsa_grp=120251960199480151&hsa_ad=120257059522890151&hsa_src=fb&hsa_net=facebook&hsa_ver=3"
         },
         {
-          "time": 31103,
+          "time": 122994,
           "type": "bounce",
-          "page": "https://app.woowtodobien.com/seguros"
-        },
-        {
-          "time": 464678,
-          "type": "form-interact",
-          "page": "https://asistencias.woowtodobien.com/viales"
+          "page": "https://app.woowtodobien.com/notificaciones"
         }
       ],
       "screenshotLabels": [
-        "antes_12s",
-        "durante_17s_dead-click",
-        "despues_22s"
+        "antes_72s",
+        "durante_77s_submit",
+        "despues_82s"
       ],
       "tags": [
         "form-interact",
-        "bounce",
-        "speed-browsing",
-        "dead-click"
-      ],
-      "pagesCount": 30,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "60a291003f6970f4303960428c9b3d34",
-      "device": "Phone",
-      "os": "iOS",
-      "browser": "Safari mobile",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\60a291003f6970f4303960428c9b3d34_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/60a291003f6970f4303960428c9b3d34/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/60a291003f6970f4303960428c9b3d34/play",
-      "frictionScore": 5,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_campaign=Salud%5BConversion%5D+V2&utm_source=facebook&utm_medium=paid&utm_id=120239638505360151&hsa_acc=257341229371909&hsa_cam=120239638505360151&hsa_grp=120251950859510151&hsa_ad=120251950859480151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwcGRvZgVmZGlkFlCvqu_Lh3WQ7x4nQUcqQtJ1NngNanhleHRuA2FlbQEwAGFkaWQBqzwkOtNeh3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR4EBGzuXZuVRorlLlyvSd050IuBAtvF2XZU7LCRc2dI8m56GnAIB67E0O5fBg_aem_-4CvMMB82VAhbfxxdCtmSw&utm_content=120251950859480151&utm_term=120251950859510151",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_campaign=Salud%5BConversion%5D+V2&utm_source=facebook&utm_medium=paid&utm_id=120239638505360151&hsa_acc=257341229371909&hsa_cam=120239638505360151&hsa_grp=120251950859510151&hsa_ad=120251950859480151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwcGRvZgVmZGlkFlCvqu_Lh3WQ7x4nQUcqQtJ1NngNanhleHRuA2FlbQEwAGFkaWQBqzwkOtNeh3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR4EBGzuXZuVRorlLlyvSd050IuBAtvF2XZU7LCRc2dI8m56GnAIB67E0O5fBg_aem_-4CvMMB82VAhbfxxdCtmSw&utm_content=120251950859480151&utm_term=120251950859510151",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/login?external=true&provider=google&utm_source=facebook&utm_medium=paid&utm_campaign=Salud%5BConversion%5D%20V2&utm_content=120251950859480151&utm_term=120251950859510151&utm_id=120239638505360151&fbclid=IwcGRvZgVmZGlkFlCvqu_Lh3WQ7x4nQUcqQtJ1NngNanhleHRuA2FlbQEwAGFkaWQBqzwkOtNeh3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR4EBGzuXZuVRorlLlyvSd050IuBAtvF2XZU7LCRc2dI8m56GnAIB67E0O5fBg_aem_-4CvMMB82VAhbfxxdCtmSw&hsa_acc=257341229371909&hsa_cam=120239638505360151&hsa_grp=120251950859510151&hsa_ad=120251950859480151&hsa_src=fb&hsa_net=facebook&hsa_ver=3",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/login?external=true&provider=google&utm_source=facebook&utm_medium=paid&utm_campaign=Salud%5BConversion%5D%20V2&utm_content=120251950859480151&utm_term=120251950859510151&utm_id=120239638505360151&fbclid=IwcGRvZgVmZGlkFlCvqu_Lh3WQ7x4nQUcqQtJ1NngNanhleHRuA2FlbQEwAGFkaWQBqzwkOtNeh3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR4EBGzuXZuVRorlLlyvSd050IuBAtvF2XZU7LCRc2dI8m56GnAIB67E0O5fBg_aem_-4CvMMB82VAhbfxxdCtmSw&hsa_acc=257341229371909&hsa_cam=120239638505360151&hsa_grp=120251950859510151&hsa_ad=120251950859480151&hsa_src=fb&hsa_net=facebook&hsa_ver=3",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/login?external=true&provider=google&utm_source=facebook&utm_medium=paid&utm_campaign=Salud%5BConversion%5D%20V2&utm_content=120251950859480151&utm_term=120251950859510151&utm_id=120239638505360151&fbclid=IwcGRvZgVmZGlkFlCvqu_Lh3WQ7x4nQUcqQtJ1NngNanhleHRuA2FlbQEwAGFkaWQBqzwkOtNeh3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR4EBGzuXZuVRorlLlyvSd050IuBAtvF2XZU7LCRc2dI8m56GnAIB67E0O5fBg_aem_-4CvMMB82VAhbfxxdCtmSw&hsa_acc=257341229371909&hsa_cam=120239638505360151&hsa_grp=120251950859510151&hsa_ad=120251950859480151&hsa_src=fb&hsa_net=facebook&hsa_ver=3",
-          "source": "pageView"
-        },
-        {
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=AppleUser&phone=&lastNamePaternal=&lastNameMaternal=&email=dramosordo%40hotmail.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=AppleUser&phone=&lastNamePaternal=&lastNameMaternal=&email=dramosordo%40hotmail.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/gracias_registro?correo=null&telefono=3311260144",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/gracias_registro?correo=null&telefono=3311260144",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/sgmh",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/sgmh",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/vertical/sgmh/step2",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/sgmh/step2",
-          "source": "pageView"
-        },
-        {
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/vertical/sgmh/step2",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/sgmh/step2",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 374131,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/login?external=true&provider=google&utm_source=facebook&utm_medium=paid&utm_campaign=Salud%5BConversion%5D%20V2&utm_content=120251950859480151&utm_term=120251950859510151&utm_id=120239638505360151&fbclid=IwcGRvZgVmZGlkFlCvqu_Lh3WQ7x4nQUcqQtJ1NngNanhleHRuA2FlbQEwAGFkaWQBqzwkOtNeh3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR4EBGzuXZuVRorlLlyvSd050IuBAtvF2XZU7LCRc2dI8m56GnAIB67E0O5fBg_aem_-4CvMMB82VAhbfxxdCtmSw&hsa_acc=257341229371909&hsa_cam=120239638505360151&hsa_grp=120251950859510151&hsa_ad=120251950859480151&hsa_src=fb&hsa_net=facebook&hsa_ver=3"
-        },
-        {
-          "time": 457238,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/gracias_registro?correo=null&telefono=3311260144"
-        },
-        {
-          "time": 488001,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/sgmh"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_369s",
-        "durante_374s_dead-click",
-        "despues_379s"
-      ],
-      "tags": [
-        "form-interact",
+        "submit",
         "dead-click",
-        "submit"
+        "bounce"
       ],
       "pagesCount": 9,
       "viewport": {
@@ -291,435 +75,57 @@
       }
     },
     {
-      "sessionId": "1d667220180ffbcac0a9222026805acd",
-      "device": "Phone",
-      "os": "Android",
-      "browser": "Android WebView",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\1d667220180ffbcac0a9222026805acd_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/1d667220180ffbcac0a9222026805acd/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/1d667220180ffbcac0a9222026805acd/play",
-      "frictionScore": 2,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/paquetes",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://mascotas.woowtodobien.com/paquetes",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/detalles",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://mascotas.woowtodobien.com/detalles",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 58093,
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/paquetes"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_53s",
-        "durante_58s_dead-click",
-        "despues_63s"
-      ],
-      "tags": [
-        "dead-click"
-      ],
-      "pagesCount": 7,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "bf239d3b8929397efb1e6e7f68fb92de",
-      "device": "Phone",
-      "os": "Android",
-      "browser": "Android WebView",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\bf239d3b8929397efb1e6e7f68fb92de_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/bf239d3b8929397efb1e6e7f68fb92de/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/bf239d3b8929397efb1e6e7f68fb92de/play",
-      "frictionScore": 11,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/sgmh?mode=dark",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/sgmh?mode=dark",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=balance&tipo_vehiculo=AUT&titular_nombre=Elizabeth+&titular_apellido_paterno=Bustos&titular_apellido_materno=Hern%C3%A1ndez+&titular_codigo_postal=55885&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=1978-01-27&titular_celular=7711740229&titular_correo=ing.espinola78%40gmail.com&vehiculo=2005%2CCHRYSLER%2CVOYAGER+TOWN+%26+COUNT%2C3.8L+LIMITED+AUT.++07+OCUP.%2CCRAUT0250012005",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=balance&tipo_vehiculo=AUT&titular_nombre=Elizabeth+&titular_apellido_paterno=Bustos&titular_apellido_materno=Hern%C3%A1ndez+&titular_codigo_postal=55885&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=1978-01-27&titular_celular=7711740229&titular_correo=ing.espinola78%40gmail.com&vehiculo=2005%2CCHRYSLER%2CVOYAGER+TOWN+%26+COUNT%2C3.8L+LIMITED+AUT.++07+OCUP.%2CCRAUT0250012005",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/paquetes",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://mascotas.woowtodobien.com/paquetes",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/paquetes",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://mascotas.woowtodobien.com/paquetes",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://mascotas.woowtodobien.com/",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 2,
-          "page": "https://mascotas.woowtodobien.com/",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://mascotas.woowtodobien.com/paquetes",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 2,
-          "page": "https://mascotas.woowtodobien.com/paquetes",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://asistencias.woowtodobien.com/memberships/membership_buy",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://asistencias.woowtodobien.com/memberships/membership_buy",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 3,
-          "page": "https://asistencias.woowtodobien.com/memberships/membership_buy",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 109365,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=balance&tipo_vehiculo=AUT&titular_nombre=Elizabeth+&titular_apellido_paterno=Bustos&titular_apellido_materno=Hern%C3%A1ndez+&titular_codigo_postal=55885&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=1978-01-27&titular_celular=7711740229&titular_correo=ing.espinola78%40gmail.com&vehiculo=2005%2CCHRYSLER%2CVOYAGER+TOWN+%26+COUNT%2C3.8L+LIMITED+AUT.++07+OCUP.%2CCRAUT0250012005"
-        },
-        {
-          "time": 800583,
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/paquetes"
-        },
-        {
-          "time": 1765680,
-          "type": "dead-click",
-          "page": "https://asistencias.woowtodobien.com/memberships/membership_buy"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_104s",
-        "durante_109s_dead-click",
-        "despues_114s"
-      ],
-      "tags": [
-        "dead-click",
-        "bounce"
-      ],
-      "pagesCount": 19,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "bd3e8d931f9b5d3374284dc2d8155ae7",
+      "sessionId": "5cf06286eba44e6cdc3c8a7b5805d560",
       "device": "Phone",
       "os": "iOS",
-      "browser": "Safari mobile 16.6.2",
+      "browser": "Instagram App 441.0.0.29.79",
       "screenshotsCount": 3,
-      "collagePath": "capturas\\bd3e8d931f9b5d3374284dc2d8155ae7_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/bd3e8d931f9b5d3374284dc2d8155ae7/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/bd3e8d931f9b5d3374284dc2d8155ae7/play",
+      "collagePath": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_5d560.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/5cf06286eba44e6cdc3c8a7b5805d560/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/5cf06286eba44e6cdc3c8a7b5805d560/play",
       "frictionScore": 3,
       "frictionEvents": [
         {
           "type": "dead-click",
-          "page": "https://app.woowtodobien.com/",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas?utm_campaign=Ciclistas%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120215911714390151&hsa_acc=257341229371909&hsa_cam=120215911714390151&hsa_grp=120251960411090151&hsa_ad=120251960411210151&hsa_src=ig&hsa_net=facebook&hsa_ver=3&fbclid=PAcGRvZgJmZGlkFlDZGDvy3_TgJ6PjARanIga_VkM59uNleHRuA2FlbQEwAGFkaWQBqztAVzvp93NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp3EurCQAI3lHpx4UvfkqLB5hJjMyc7XguqyUo3qKoAyIUmaynzm6nT7ji0Sd_aem_oNrsCIEvXKuAaJS7Hx-fVg&utm_content=120251960411210151&utm_term=120251960411090151",
           "source": "pageView"
         },
         {
           "type": "page-friction",
           "score": 1,
-          "page": "https://app.woowtodobien.com/",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas?utm_campaign=Ciclistas%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120215911714390151&hsa_acc=257341229371909&hsa_cam=120215911714390151&hsa_grp=120251960411090151&hsa_ad=120251960411210151&hsa_src=ig&hsa_net=facebook&hsa_ver=3&fbclid=PAcGRvZgJmZGlkFlDZGDvy3_TgJ6PjARanIga_VkM59uNleHRuA2FlbQEwAGFkaWQBqztAVzvp93NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp3EurCQAI3lHpx4UvfkqLB5hJjMyc7XguqyUo3qKoAyIUmaynzm6nT7ji0Sd_aem_oNrsCIEvXKuAaJS7Hx-fVg&utm_content=120251960411210151&utm_term=120251960411090151",
           "source": "pageView"
         },
         {
           "type": "dead-click",
-          "page": "https://app.woowtodobien.com/seguro?poliza=121006&id_servicio=3&id_subservicio=21",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas",
           "source": "pageView"
         },
         {
           "type": "page-friction",
           "score": 1,
-          "page": "https://app.woowtodobien.com/seguro?poliza=121006&id_servicio=3&id_subservicio=21",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas",
           "source": "pageView"
         },
         {
           "type": "dead-click",
-          "page": "https://app.woowtodobien.com/seguro?poliza=128-MM-836-1000005&id_servicio=38&id_subservicio=120",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas/clupp",
           "source": "pageView"
         },
         {
           "type": "page-friction",
           "score": 1,
-          "page": "https://app.woowtodobien.com/seguro?poliza=128-MM-836-1000005&id_servicio=38&id_subservicio=120",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas/clupp",
           "source": "pageView"
         }
       ],
       "eventTimestamps": [],
       "screenshotLabels": [
         "momento1_0s",
-        "momento2_166s",
-        "momento3_332s"
-      ],
-      "tags": [
-        "dead-click"
-      ],
-      "pagesCount": 7,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "c83ae0a1c033f5b261d52bc966421058",
-      "device": "Phone",
-      "os": "Android",
-      "browser": "Facebook App 570.0.0.24.72",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\c83ae0a1c033f5b261d52bc966421058_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/c83ae0a1c033f5b261d52bc966421058/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/c83ae0a1c033f5b261d52bc966421058/play",
-      "frictionScore": 2,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_campaign=Salud%5BConversion%5D+V2&utm_source=facebook&utm_medium=paid&utm_id=120239638505360151&hsa_acc=257341229371909&hsa_cam=120239638505360151&hsa_grp=120251950859510151&hsa_ad=120251950859480151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwZXh0bgNhZW0BMABhZGlkAas8JDrTXodzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR5cUaixtSAlsz6Zpyg8B2FTgqrT0KJLYqecqFJH9mDDvZJs_381cI7BmiXV1Q_aem_Q0N5NpT-n_fPTc17nf5gcA&utm_content=120251950859480151&utm_term=120251950859510151#wregistro",
-          "source": "pageView"
-        },
-        {
-          "type": "speed-browsing",
-          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_campaign=Salud%5BConversion%5D+V2&utm_source=facebook&utm_medium=paid&utm_id=120239638505360151&hsa_acc=257341229371909&hsa_cam=120239638505360151&hsa_grp=120251950859510151&hsa_ad=120251950859480151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwZXh0bgNhZW0BMABhZGlkAas8JDrTXodzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR5cUaixtSAlsz6Zpyg8B2FTgqrT0KJLYqecqFJH9mDDvZJs_381cI7BmiXV1Q_aem_Q0N5NpT-n_fPTc17nf5gcA&utm_content=120251950859480151&utm_term=120251950859510151#wregistro",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_campaign=Salud%5BConversion%5D+V2&utm_source=facebook&utm_medium=paid&utm_id=120239638505360151&hsa_acc=257341229371909&hsa_cam=120239638505360151&hsa_grp=120251950859510151&hsa_ad=120251950859480151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwZXh0bgNhZW0BMABhZGlkAas8JDrTXodzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR5cUaixtSAlsz6Zpyg8B2FTgqrT0KJLYqecqFJH9mDDvZJs_381cI7BmiXV1Q_aem_Q0N5NpT-n_fPTc17nf5gcA&utm_content=120251950859480151&utm_term=120251950859510151#wregistro",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 2,
-          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_campaign=Salud%5BConversion%5D+V2&utm_source=facebook&utm_medium=paid&utm_id=120239638505360151&hsa_acc=257341229371909&hsa_cam=120239638505360151&hsa_grp=120251950859510151&hsa_ad=120251950859480151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwZXh0bgNhZW0BMABhZGlkAas8JDrTXodzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR5cUaixtSAlsz6Zpyg8B2FTgqrT0KJLYqecqFJH9mDDvZJs_381cI7BmiXV1Q_aem_Q0N5NpT-n_fPTc17nf5gcA&utm_content=120251950859480151&utm_term=120251950859510151#wregistro",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [],
-      "screenshotLabels": [
-        "momento1_0s",
-        "momento2_52s",
-        "momento3_104s"
-      ],
-      "tags": [
-        "speed-browsing",
-        "form-interact",
-        "dead-click"
-      ],
-      "pagesCount": 7,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "4606a8978e8d5d96e1b229171054a384",
-      "device": "Phone",
-      "os": "iOS",
-      "browser": "Safari mobile",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\4606a8978e8d5d96e1b229171054a384_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/4606a8978e8d5d96e1b229171054a384/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/4606a8978e8d5d96e1b229171054a384/play",
-      "frictionScore": 4,
-      "frictionEvents": [
-        {
-          "type": "form-interact",
-          "page": "https://www.woowtodobien.com/seguros/mascotas/gnp#wregistro",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/mascotas/gnp#wregistro",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/mascotas/gnp#wregistro",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTY1NjU2LCJlbWFpbCI6ImhlZGVuYW9mZWZhQGdtYWlsLmNvbSIsImNlbHVsYXIiOiI2MjQxOTgxMjYyIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiNjI0MTk4MTI2MiIsIm5vbWJyZSI6ImhlbGdhIiwiYXBlbGxpZG9NYXRlcm5vIjoiUmFtb3MiLCJhcGVsbGlkb1BhdGVybm8iOiJwZcOxYWZsb3IiLCJpYXQiOjE3ODQ3ODQzNDEsImV4cCI6MTc4NjA4MDM0MX0.o7LbQe2ApV2Iws0Nshqcb6vVehYwXe0VyCDipcIeD5E&dealId=63049289619&especie=perro",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://mascotas.woowtodobien.com/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTY1NjU2LCJlbWFpbCI6ImhlZGVuYW9mZWZhQGdtYWlsLmNvbSIsImNlbHVsYXIiOiI2MjQxOTgxMjYyIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiNjI0MTk4MTI2MiIsIm5vbWJyZSI6ImhlbGdhIiwiYXBlbGxpZG9NYXRlcm5vIjoiUmFtb3MiLCJhcGVsbGlkb1BhdGVybm8iOiJwZcOxYWZsb3IiLCJpYXQiOjE3ODQ3ODQzNDEsImV4cCI6MTc4NjA4MDM0MX0.o7LbQe2ApV2Iws0Nshqcb6vVehYwXe0VyCDipcIeD5E&dealId=63049289619&especie=perro",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/paquetes",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://mascotas.woowtodobien.com/paquetes",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/detalles",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://mascotas.woowtodobien.com/detalles",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 166501,
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTY1NjU2LCJlbWFpbCI6ImhlZGVuYW9mZWZhQGdtYWlsLmNvbSIsImNlbHVsYXIiOiI2MjQxOTgxMjYyIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiNjI0MTk4MTI2MiIsIm5vbWJyZSI6ImhlbGdhIiwiYXBlbGxpZG9NYXRlcm5vIjoiUmFtb3MiLCJhcGVsbGlkb1BhdGVybm8iOiJwZcOxYWZsb3IiLCJpYXQiOjE3ODQ3ODQzNDEsImV4cCI6MTc4NjA4MDM0MX0.o7LbQe2ApV2Iws0Nshqcb6vVehYwXe0VyCDipcIeD5E&dealId=63049289619&especie=perro"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_162s",
-        "durante_167s_dead-click",
-        "despues_172s"
-      ],
-      "tags": [
-        "dead-click",
-        "form-interact"
-      ],
-      "pagesCount": 6,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "7a25254c913498e989cfa4ef54918af8",
-      "device": "Phone",
-      "os": "iOS",
-      "browser": "Safari mobile",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\7a25254c913498e989cfa4ef54918af8_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/7a25254c913498e989cfa4ef54918af8/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/7a25254c913498e989cfa4ef54918af8/play",
-      "frictionScore": 2,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/mascotas?utm_campaign=Mascota+%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120237685310640151&hsa_acc=257341229371909&hsa_cam=120237685310640151&hsa_grp=120251956374230151&hsa_ad=120251956374250151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwcGRvZgVmZGlkFlCxck__IBQ26ICKfnDPhh_501tlZT9leHRuA2FlbQEwAGFkaWQBqzs5sVrqB3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR5P3WxXPYDRi-lB7SMKJwvPik_hBHz2Y7KieRFK2XkW-cR4m4BZZ6Ptu9gIMA_aem_Zs-Enc3PZg41OqHHN6sqPw&utm_content=120251956374250151&utm_term=120251956374230151",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/mascotas?utm_campaign=Mascota+%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120237685310640151&hsa_acc=257341229371909&hsa_cam=120237685310640151&hsa_grp=120251956374230151&hsa_ad=120251956374250151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwcGRvZgVmZGlkFlCxck__IBQ26ICKfnDPhh_501tlZT9leHRuA2FlbQEwAGFkaWQBqzs5sVrqB3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR5P3WxXPYDRi-lB7SMKJwvPik_hBHz2Y7KieRFK2XkW-cR4m4BZZ6Ptu9gIMA_aem_Zs-Enc3PZg41OqHHN6sqPw&utm_content=120251956374250151&utm_term=120251956374230151",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/mascotas/gnp",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/mascotas/gnp",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [],
-      "screenshotLabels": [
-        "momento1_0s",
-        "momento2_83s",
-        "momento3_165s"
+        "momento2_45s",
+        "momento3_91s"
       ],
       "tags": [
         "dead-click"
@@ -732,259 +138,146 @@
       }
     },
     {
-      "sessionId": "8706eedca28fd0de61c01ef44a05c87f",
+      "sessionId": "f6fbe59b8b2915d844bad4228e8c29c4",
       "device": "Phone",
-      "os": "Android",
-      "browser": "Chrome Mobile 151.0.0.0",
+      "os": "iOS",
+      "browser": "Safari mobile",
       "screenshotsCount": 3,
-      "collagePath": "capturas\\8706eedca28fd0de61c01ef44a05c87f_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/8706eedca28fd0de61c01ef44a05c87f/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/8706eedca28fd0de61c01ef44a05c87f/play",
-      "frictionScore": 1,
+      "collagePath": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_c29c4.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/f6fbe59b8b2915d844bad4228e8c29c4/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/f6fbe59b8b2915d844bad4228e8c29c4/play",
+      "frictionScore": 2,
       "frictionEvents": [
         {
           "type": "speed-browsing",
-          "page": "https://mascotas.woowtodobien.com/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTE5MTA1LCJlbWFpbCI6InRlcml5YXF1aTIuMUBnbWFpbC5jb20iLCJjZWx1bGFyIjoiNDQyMzc0MjkyOSIsInByZWZlcnJlZF91c2VybmFtZSI6IjQ0MjM3NDI5MjkiLCJub21icmUiOiJEYXZpZCIsImFwZWxsaWRvTWF0ZXJubyI6IlRyZWpvIiwiYXBlbGxpZG9QYXRlcm5vIjoiTWFydMOtbmV6IiwiaWF0IjoxNzg0NzgwNDk4LCJleHAiOjE3ODYwNzY0OTh9.Qa_Xk00S2J3hSuwbCRCjJ69DYxnqG6Ur0PDtFUy1yXc&dealId=63032335930&especie=perro",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://mascotas.woowtodobien.com/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTE5MTA1LCJlbWFpbCI6InRlcml5YXF1aTIuMUBnbWFpbC5jb20iLCJjZWx1bGFyIjoiNDQyMzc0MjkyOSIsInByZWZlcnJlZF91c2VybmFtZSI6IjQ0MjM3NDI5MjkiLCJub21icmUiOiJEYXZpZCIsImFwZWxsaWRvTWF0ZXJubyI6IlRyZWpvIiwiYXBlbGxpZG9QYXRlcm5vIjoiTWFydMOtbmV6IiwiaWF0IjoxNzg0NzgwNDk4LCJleHAiOjE3ODYwNzY0OTh9.Qa_Xk00S2J3hSuwbCRCjJ69DYxnqG6Ur0PDtFUy1yXc&dealId=63032335930&especie=perro",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 85354,
-          "type": "speed-browsing",
-          "page": "https://mascotas.woowtodobien.com/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTE5MTA1LCJlbWFpbCI6InRlcml5YXF1aTIuMUBnbWFpbC5jb20iLCJjZWx1bGFyIjoiNDQyMzc0MjkyOSIsInByZWZlcnJlZF91c2VybmFtZSI6IjQ0MjM3NDI5MjkiLCJub21icmUiOiJEYXZpZCIsImFwZWxsaWRvTWF0ZXJubyI6IlRyZWpvIiwiYXBlbGxpZG9QYXRlcm5vIjoiTWFydMOtbmV6IiwiaWF0IjoxNzg0NzgwNDk4LCJleHAiOjE3ODYwNzY0OTh9.Qa_Xk00S2J3hSuwbCRCjJ69DYxnqG6Ur0PDtFUy1yXc&dealId=63032335930&especie=perro"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_80s",
-        "durante_85s_speed-browsing",
-        "despues_90s"
-      ],
-      "tags": [
-        "speed-browsing"
-      ],
-      "pagesCount": 11,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "cf5f817946b6bc873e22ca9809702520",
-      "device": "Desktop",
-      "os": "Windows",
-      "browser": "Chrome 150.0.0.0",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\cf5f817946b6bc873e22ca9809702520_recording_collage.png",
-      "collageWidth": 2380,
-      "collageHeight": 957,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/cf5f817946b6bc873e22ca9809702520/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/cf5f817946b6bc873e22ca9809702520/play",
-      "frictionScore": 5,
-      "frictionEvents": [
-        {
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/login?external=true&provider=google&utm_source=adwords&utm_medium=ppc&utm_campaign=Moto%20%5BSearch%5D%20V2&utm_term=coppel%20seguro%20moto&gclid=Cj0KCQjw94bTBhDQARIsAN3vv0z-sRm3YPW43Evj4EluTN_xBy_f3_nhL4XiccGri2F5PQWGOi6AmQMaAtRAEALw_wcB&gad_source=1&gad_campaignid=22427555901&gbraid=0AAAAABc5nLP3IrIkZa3sQCeOZQ7KR7Uz3&hsa_acc=1110895927&hsa_cam=22427555901&hsa_grp=177231547825&hsa_ad=808596848050&hsa_src=g&hsa_net=adwords&hsa_ver=3",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=Estudio+fotogr%C3%A1fico&phone=&lastNamePaternal=Espejo&lastNameMaternal=de&email=espejodeaguafoto%40gmail.com&emailReadonly=true",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas",
           "source": "pageView"
         },
         {
           "type": "form-interact",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=Estudio+fotogr%C3%A1fico&phone=&lastNamePaternal=Espejo&lastNameMaternal=de&email=espejodeaguafoto%40gmail.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=Estudio+fotogr%C3%A1fico&phone=&lastNamePaternal=Espejo&lastNameMaternal=de&email=espejodeaguafoto%40gmail.com&emailReadonly=true",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas",
           "source": "pageView"
         },
         {
           "type": "page-friction",
           "score": 1,
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=Estudio+fotogr%C3%A1fico&phone=&lastNamePaternal=Espejo&lastNameMaternal=de&email=espejodeaguafoto%40gmail.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "mouse-out",
-          "page": "https://app.woowtodobien.com/confirmar-registro?celular=5527579727&type=provider",
-          "source": "pageView"
-        },
-        {
-          "type": "mouse-out",
-          "page": "https://app.woowtodobien.com/vertical/autos?tipo=moto",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas",
           "source": "pageView"
         },
         {
           "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=balance&tipo_vehiculo=MOT&titular_nombre=mar&titular_apellido_paterno=ca&titular_apellido_materno=pe&titular_codigo_postal=07970&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=1979-11-05&titular_celular=5527579727&titular_correo=espejodeaguafoto%40gmail.com&vehiculo=2026%2CVENTO%2CCOUGAR%2C250+250CC+STD.+02+OCUP.%2CVEMOT0870012026",
-          "source": "pageView"
-        },
-        {
-          "type": "mouse-out",
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=balance&tipo_vehiculo=MOT&titular_nombre=mar&titular_apellido_paterno=ca&titular_apellido_materno=pe&titular_codigo_postal=07970&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=1979-11-05&titular_celular=5527579727&titular_correo=espejodeaguafoto%40gmail.com&vehiculo=2026%2CVENTO%2CCOUGAR%2C250+250CC+STD.+02+OCUP.%2CVEMOT0870012026",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas",
           "source": "pageView"
         },
         {
           "type": "page-friction",
           "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=balance&tipo_vehiculo=MOT&titular_nombre=mar&titular_apellido_paterno=ca&titular_apellido_materno=pe&titular_codigo_postal=07970&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=1979-11-05&titular_celular=5527579727&titular_correo=espejodeaguafoto%40gmail.com&vehiculo=2026%2CVENTO%2CCOUGAR%2C250+250CC+STD.+02+OCUP.%2CVEMOT0870012026",
-          "source": "pageView"
-        },
-        {
-          "type": "speed-browsing",
-          "page": "https://app.woowtodobien.com/vertical/autos?tipo=moto",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/autos?tipo=moto",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://app.woowtodobien.com/promos",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 2,
-          "page": "https://app.woowtodobien.com/promos",
-          "source": "pageView"
-        },
-        {
-          "type": "mouse-out",
-          "page": "https://app.woowtodobien.com/tyc",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 9813,
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/login?external=true&provider=google&utm_source=adwords&utm_medium=ppc&utm_campaign=Moto%20%5BSearch%5D%20V2&utm_term=coppel%20seguro%20moto&gclid=Cj0KCQjw94bTBhDQARIsAN3vv0z-sRm3YPW43Evj4EluTN_xBy_f3_nhL4XiccGri2F5PQWGOi6AmQMaAtRAEALw_wcB&gad_source=1&gad_campaignid=22427555901&gbraid=0AAAAABc5nLP3IrIkZa3sQCeOZQ7KR7Uz3&hsa_acc=1110895927&hsa_cam=22427555901&hsa_grp=177231547825&hsa_ad=808596848050&hsa_src=g&hsa_net=adwords&hsa_ver=3"
-        },
-        {
-          "time": 76013,
-          "type": "mouse-out",
-          "page": "https://app.woowtodobien.com/confirmar-registro?celular=5527579727&type=provider"
-        },
-        {
-          "time": 195181,
-          "type": "mouse-out",
-          "page": "https://app.woowtodobien.com/vertical/autos?tipo=moto"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_5s",
-        "durante_10s_submit",
-        "despues_15s"
-      ],
-      "tags": [
-        "mouse-out",
-        "dead-click",
-        "submit",
-        "form-interact",
-        "speed-browsing",
-        "bounce"
-      ],
-      "pagesCount": 24,
-      "viewport": {
-        "width": 1920,
-        "height": 1080,
-        "isMobile": false
-      }
-    },
-    {
-      "sessionId": "a4f7b7612b63ccca0fd0d11ce02e75bc",
-      "device": "Phone",
-      "os": "Android",
-      "browser": "Chrome Mobile 150.0.0.0",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\a4f7b7612b63ccca0fd0d11ce02e75bc_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/a4f7b7612b63ccca0fd0d11ce02e75bc/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/a4f7b7612b63ccca0fd0d11ce02e75bc/play",
-      "frictionScore": 1,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=proteccion&tipo_vehiculo=AUT&titular_nombre=Angel+&titular_apellido_paterno=Cabrera+&titular_apellido_materno=Guti%C3%A9rrez+&titular_codigo_postal=55635&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=1990-07-26&titular_celular=7292591368&titular_correo=angel7292591368%40gmail.com&vehiculo=2018%2CCHEVROLET%2CAVEO%2CE+LTZ+4P+L4+1.6L+ABS+BA+CD+MP3+AC+R15+AUT+5+OCUP%2CCHAUT0030132018",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=proteccion&tipo_vehiculo=AUT&titular_nombre=Angel+&titular_apellido_paterno=Cabrera+&titular_apellido_materno=Guti%C3%A9rrez+&titular_codigo_postal=55635&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=1990-07-26&titular_celular=7292591368&titular_correo=angel7292591368%40gmail.com&vehiculo=2018%2CCHEVROLET%2CAVEO%2CE+LTZ+4P+L4+1.6L+ABS+BA+CD+MP3+AC+R15+AUT+5+OCUP%2CCHAUT0030132018",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 401720,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=proteccion&tipo_vehiculo=AUT&titular_nombre=Angel+&titular_apellido_paterno=Cabrera+&titular_apellido_materno=Guti%C3%A9rrez+&titular_codigo_postal=55635&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=1990-07-26&titular_celular=7292591368&titular_correo=angel7292591368%40gmail.com&vehiculo=2018%2CCHEVROLET%2CAVEO%2CE+LTZ+4P+L4+1.6L+ABS+BA+CD+MP3+AC+R15+AUT+5+OCUP%2CCHAUT0030132018"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_397s",
-        "durante_402s_dead-click",
-        "despues_407s"
-      ],
-      "tags": [
-        "dead-click"
-      ],
-      "pagesCount": 2,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "0ebbd646118f01e4f58009e95f14a5f0",
-      "device": "Phone",
-      "os": "Android",
-      "browser": "Facebook App 521.0.0.6.104",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\0ebbd646118f01e4f58009e95f14a5f0_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/0ebbd646118f01e4f58009e95f14a5f0/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/0ebbd646118f01e4f58009e95f14a5f0/play",
-      "frictionScore": 1,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/ciclistas?utm_campaign=Ciclistas%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120215911714390151&hsa_acc=257341229371909&hsa_cam=120215911714390151&hsa_grp=120251960411090151&hsa_ad=120251960411300151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwZXh0bgNhZW0BMABhZGlkAas7ObC6FidzcnRjBmFwcF9pZA8yNzUyNTQ2OTI1OTgyNzkAAR7KzXBtIuxeL6-FJjZRd8dAwq_08QW9CD3tc7cVp6B8rwdNbEfxMtc0gmm8Hg_aem_ZH85Nt5ZtNhwBoq_Q2yMmw&utm_content=120251960411300151&utm_term=120251960411090151",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/ciclistas?utm_campaign=Ciclistas%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120215911714390151&hsa_acc=257341229371909&hsa_cam=120215911714390151&hsa_grp=120251960411090151&hsa_ad=120251960411300151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwZXh0bgNhZW0BMABhZGlkAas7ObC6FidzcnRjBmFwcF9pZA8yNzUyNTQ2OTI1OTgyNzkAAR7KzXBtIuxeL6-FJjZRd8dAwq_08QW9CD3tc7cVp6B8rwdNbEfxMtc0gmm8Hg_aem_ZH85Nt5ZtNhwBoq_Q2yMmw&utm_content=120251960411300151&utm_term=120251960411090151",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas",
           "source": "pageView"
         }
       ],
       "eventTimestamps": [],
       "screenshotLabels": [
         "momento1_0s",
-        "momento2_45s",
-        "momento3_90s"
+        "momento2_14s",
+        "momento3_27s"
+      ],
+      "tags": [
+        "form-interact",
+        "speed-browsing",
+        "dead-click"
+      ],
+      "pagesCount": 6,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true
+      }
+    },
+    {
+      "sessionId": "d72dcad38a8a52db8700469deab2c4dd",
+      "device": "Phone",
+      "os": "Android",
+      "browser": "Android WebView",
+      "screenshotsCount": 3,
+      "collagePath": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_2c4dd.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/d72dcad38a8a52db8700469deab2c4dd/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/d72dcad38a8a52db8700469deab2c4dd/play",
+      "frictionScore": 2,
+      "frictionEvents": [
+        {
+          "type": "dead-click",
+          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_medium=paid&utm_source=an&utm_id=23854899631400150_v2_s04_i97937678&utm_content=23854899631420150&utm_term=23854899631400150&utm_campaign=23854899631410150&fbclid=IwY2xjawUDtrVwZG9mA2V4dG4DYWVtATAAYWRpZAGrN7ao4qBndXNybQAAAAAAAAAOc3J0YwZhcHBfaWQPMjQ1NzkwODE4OTU1ODY4AAEeT9ozXSPF5X7ELOKJK4oKA8yihbRxEEZvyhlqFFOUetRvDKL4i4Cn5IUE4Q4_aem_BwIpxPxMTrKKXKtz8UYWIA",
+          "source": "pageView"
+        },
+        {
+          "type": "page-friction",
+          "score": 1,
+          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_medium=paid&utm_source=an&utm_id=23854899631400150_v2_s04_i97937678&utm_content=23854899631420150&utm_term=23854899631400150&utm_campaign=23854899631410150&fbclid=IwY2xjawUDtrVwZG9mA2V4dG4DYWVtATAAYWRpZAGrN7ao4qBndXNybQAAAAAAAAAOc3J0YwZhcHBfaWQPMjQ1NzkwODE4OTU1ODY4AAEeT9ozXSPF5X7ELOKJK4oKA8yihbRxEEZvyhlqFFOUetRvDKL4i4Cn5IUE4Q4_aem_BwIpxPxMTrKKXKtz8UYWIA",
+          "source": "pageView"
+        },
+        {
+          "type": "dead-click",
+          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_medium=paid&utm_source=an&utm_id=23854899631400150_v2_s04_i97937678&utm_content=23854899631420150&utm_term=23854899631400150&utm_campaign=23854899631410150&fbclid=IwY2xjawUDt7pwZG9mA2V4dG4DYWVtATAAYWRpZAGrN7ao4qBndXNybQAAAAAAAAAOc3J0YwZhcHBfaWQPMjQ1NzkwODE4OTU1ODY4AAEe9CNJx6VHTrndyTFJND7zPe4eZifmrEznqkcvINjUNJM2ni9R3qrhha7WZ40_aem_mys8Is4v3ad_qortc6KDBw",
+          "source": "pageView"
+        },
+        {
+          "type": "page-friction",
+          "score": 1,
+          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?utm_medium=paid&utm_source=an&utm_id=23854899631400150_v2_s04_i97937678&utm_content=23854899631420150&utm_term=23854899631400150&utm_campaign=23854899631410150&fbclid=IwY2xjawUDt7pwZG9mA2V4dG4DYWVtATAAYWRpZAGrN7ao4qBndXNybQAAAAAAAAAOc3J0YwZhcHBfaWQPMjQ1NzkwODE4OTU1ODY4AAEe9CNJx6VHTrndyTFJND7zPe4eZifmrEznqkcvINjUNJM2ni9R3qrhha7WZ40_aem_mys8Is4v3ad_qortc6KDBw",
+          "source": "pageView"
+        }
+      ],
+      "eventTimestamps": [],
+      "screenshotLabels": [
+        "momento1_0s",
+        "momento2_86s",
+        "momento3_173s"
+      ],
+      "tags": [
+        "dead-click"
+      ],
+      "pagesCount": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true
+      }
+    },
+    {
+      "sessionId": "3f585951391d579d22ed234748d89ffe",
+      "device": "Phone",
+      "os": "iOS",
+      "browser": "Threads App 445.0.0.31.44",
+      "screenshotsCount": 3,
+      "collagePath": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_89ffe.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/3f585951391d579d22ed234748d89ffe/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/3f585951391d579d22ed234748d89ffe/play",
+      "frictionScore": 1,
+      "frictionEvents": [
+        {
+          "type": "dead-click",
+          "page": "https://www.woowtodobien.com/seguros/mascotas?utm_campaign=Mascota+%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120237685310640151&hsa_acc=257341229371909&hsa_cam=120237685310640151&hsa_grp=120251956374230151&hsa_ad=120251956374260151&hsa_src=%5BSITE_SOURCE_NAME%5D&hsa_net=facebook&hsa_ver=3",
+          "source": "pageView"
+        },
+        {
+          "type": "page-friction",
+          "score": 1,
+          "page": "https://www.woowtodobien.com/seguros/mascotas?utm_campaign=Mascota+%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120237685310640151&hsa_acc=257341229371909&hsa_cam=120237685310640151&hsa_grp=120251956374230151&hsa_ad=120251956374260151&hsa_src=%5BSITE_SOURCE_NAME%5D&hsa_net=facebook&hsa_ver=3",
+          "source": "pageView"
+        }
+      ],
+      "eventTimestamps": [],
+      "screenshotLabels": [
+        "momento1_0s",
+        "momento2_73s",
+        "momento3_146s"
       ],
       "tags": [
         "dead-click"
@@ -997,663 +290,40 @@
       }
     },
     {
-      "sessionId": "38733681defa3861a75c4580d718fc1f",
+      "sessionId": "d7b4826c9b10c1ceaa87372443a9f832",
       "device": "Phone",
       "os": "Android",
-      "browser": "Chrome Mobile 150.0.0.0",
+      "browser": "Android WebView",
       "screenshotsCount": 3,
-      "collagePath": "capturas\\38733681defa3861a75c4580d718fc1f_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/38733681defa3861a75c4580d718fc1f/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/38733681defa3861a75c4580d718fc1f/play",
-      "frictionScore": 2,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=proteccion&tipo_vehiculo=CAM&titular_nombre=Luis+Alberto+&titular_apellido_paterno=Hern%C3%A1ndez+&titular_apellido_materno=Canche&titular_codigo_postal=86270&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=2006-06-05&titular_celular=9932165697&titular_correo=luisalbertocanche06%40gmail.com&vehiculo=2011%2CFORD%2CRANGER%2CL4+XL+PICK-UP+CREW+CAB+C%2FA+AC+STD.+05+OCUP.%2CFOCAM0110212011",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=proteccion&tipo_vehiculo=CAM&titular_nombre=Luis+Alberto+&titular_apellido_paterno=Hern%C3%A1ndez+&titular_apellido_materno=Canche&titular_codigo_postal=86270&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=2006-06-05&titular_celular=9932165697&titular_correo=luisalbertocanche06%40gmail.com&vehiculo=2011%2CFORD%2CRANGER%2CL4+XL+PICK-UP+CREW+CAB+C%2FA+AC+STD.+05+OCUP.%2CFOCAM0110212011",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=proteccion&tipo_vehiculo=CAM&titular_nombre=Luis+Alberto+&titular_apellido_paterno=Hern%C3%A1ndez+&titular_apellido_materno=Canche&titular_codigo_postal=86270&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=2006-06-05&titular_celular=9932165697&titular_correo=luisalbertocanche06%40gmail.com&vehiculo=2011%2CFORD%2CRANGER%2CL4+XL+PICK-UP+CREW+CAB+C%2FA+AC+STD.+05+OCUP.%2CFOCAM0110212011",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=proteccion&tipo_vehiculo=CAM&titular_nombre=Luis+Alberto+&titular_apellido_paterno=Hern%C3%A1ndez+&titular_apellido_materno=Canche&titular_codigo_postal=86270&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=2006-06-05&titular_celular=9932165697&titular_correo=luisalbertocanche06%40gmail.com&vehiculo=2011%2CFORD%2CRANGER%2CL4+XL+PICK-UP+CREW+CAB+C%2FA+AC+STD.+05+OCUP.%2CFOCAM0110212011",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 78338,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=proteccion&tipo_vehiculo=CAM&titular_nombre=Luis+Alberto+&titular_apellido_paterno=Hern%C3%A1ndez+&titular_apellido_materno=Canche&titular_codigo_postal=86270&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=2006-06-05&titular_celular=9932165697&titular_correo=luisalbertocanche06%40gmail.com&vehiculo=2011%2CFORD%2CRANGER%2CL4+XL+PICK-UP+CREW+CAB+C%2FA+AC+STD.+05+OCUP.%2CFOCAM0110212011"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_73s",
-        "durante_78s_dead-click",
-        "despues_83s"
-      ],
-      "tags": [
-        "dead-click"
-      ],
-      "pagesCount": 5,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "4f2a79cd8fce47470344cfaefbcd803e",
-      "device": "Phone",
-      "os": "Android",
-      "browser": "Chrome Mobile 150.0.0.0",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\4f2a79cd8fce47470344cfaefbcd803e_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/4f2a79cd8fce47470344cfaefbcd803e/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/4f2a79cd8fce47470344cfaefbcd803e/play",
+      "collagePath": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_9f832.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/d7b4826c9b10c1ceaa87372443a9f832/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/d7b4826c9b10c1ceaa87372443a9f832/play",
       "frictionScore": 1,
       "frictionEvents": [
         {
           "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos/emision/chubb/69FFA248-90BE-4754-9C7E-3A58256006DE?aseguradora=CHUBB&paquete=Amplia&tipo_pago=Mensual&prima_total=10930.6696&primer_pago=1882.8&pagos_subsecuentes=822.53&descuento=20",
+          "page": "https://app.woowtodobien.com/vertical/sgmh?mode=dark",
           "source": "pageView"
         },
         {
           "type": "page-friction",
           "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/autos/emision/chubb/69FFA248-90BE-4754-9C7E-3A58256006DE?aseguradora=CHUBB&paquete=Amplia&tipo_pago=Mensual&prima_total=10930.6696&primer_pago=1882.8&pagos_subsecuentes=822.53&descuento=20",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 701976,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos/emision/chubb/69FFA248-90BE-4754-9C7E-3A58256006DE?aseguradora=CHUBB&paquete=Amplia&tipo_pago=Mensual&prima_total=10930.6696&primer_pago=1882.8&pagos_subsecuentes=822.53&descuento=20"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_697s",
-        "durante_702s_dead-click",
-        "despues_707s"
-      ],
-      "tags": [
-        "dead-click"
-      ],
-      "pagesCount": 6,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "9b24830b8ea1c4a01f4ee3bf16853726",
-      "device": "Phone",
-      "os": "iOS",
-      "browser": "Safari mobile 26.5.2",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\9b24830b8ea1c4a01f4ee3bf16853726_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/9b24830b8ea1c4a01f4ee3bf16853726/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/9b24830b8ea1c4a01f4ee3bf16853726/play",
-      "frictionScore": 1,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/ciclistas?_gl=1*1i3pgm8*_up*MQ..*_gs*MQ..&gclid=CjwKCAjwmozTBhAeEiwAkEGZzteDsBQgE7zkSD53gwlcIbvl5qdCCLHh5DN9Nj1i0rv_MGQnjjNG9xoC-xUQAvD_BwE&gbraid=0AAAAABc5nLOP7Ml9YkJrUXaGp94GL2cpI#wregistro",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://www.woowtodobien.com/seguros/ciclistas?_gl=1*1i3pgm8*_up*MQ..*_gs*MQ..&gclid=CjwKCAjwmozTBhAeEiwAkEGZzteDsBQgE7zkSD53gwlcIbvl5qdCCLHh5DN9Nj1i0rv_MGQnjjNG9xoC-xUQAvD_BwE&gbraid=0AAAAABc5nLOP7Ml9YkJrUXaGp94GL2cpI#wregistro",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/ciclistas?_gl=1*1i3pgm8*_up*MQ..*_gs*MQ..&gclid=CjwKCAjwmozTBhAeEiwAkEGZzteDsBQgE7zkSD53gwlcIbvl5qdCCLHh5DN9Nj1i0rv_MGQnjjNG9xoC-xUQAvD_BwE&gbraid=0AAAAABc5nLOP7Ml9YkJrUXaGp94GL2cpI#wregistro",
-          "source": "pageView"
-        },
-        {
-          "type": "submit",
-          "page": "https://widget-login.woowtodobien.com/?vertical=70&sponsor=Sirilo&titulo=%C2%A1Contin%C3%BAa%20tu%20compra!&boton=CONTINUAR&theme=dark",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://widget-login.woowtodobien.com/?vertical=70&sponsor=Sirilo&titulo=%C2%A1Contin%C3%BAa%20tu%20compra!&boton=CONTINUAR&theme=dark",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 22408,
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/ciclistas?_gl=1*1i3pgm8*_up*MQ..*_gs*MQ..&gclid=CjwKCAjwmozTBhAeEiwAkEGZzteDsBQgE7zkSD53gwlcIbvl5qdCCLHh5DN9Nj1i0rv_MGQnjjNG9xoC-xUQAvD_BwE&gbraid=0AAAAABc5nLOP7Ml9YkJrUXaGp94GL2cpI#wregistro"
-        },
-        {
-          "time": 526417,
-          "type": "submit",
-          "page": "https://widget-login.woowtodobien.com/?vertical=70&sponsor=Sirilo&titulo=%C2%A1Contin%C3%BAa%20tu%20compra!&boton=CONTINUAR&theme=dark"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_17s",
-        "durante_22s_dead-click",
-        "despues_27s"
-      ],
-      "tags": [
-        "dead-click",
-        "submit",
-        "form-interact"
-      ],
-      "pagesCount": 10,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "91750015edede4ab729990a514dfe48a",
-      "device": "Phone",
-      "os": "iOS",
-      "browser": "Chrome Mobile 150.0.7871.113",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\91750015edede4ab729990a514dfe48a_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/91750015edede4ab729990a514dfe48a/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/91750015edede4ab729990a514dfe48a/play",
-      "frictionScore": 11,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/mascotas?utm_term=seguro%20bbva%20mascotas&utm_campaign=Mascotas%5BSearch,+M%C3%A9xico%5D+V2&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=23570107905&hsa_grp=194998368364&hsa_ad=808164228879&hsa_src=g&hsa_tgt=kwd-828348685827&hsa_kw=seguro%20bbva%20mascotas&hsa_mt=e&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=23570107905&gbraid=0AAAAABc5nLOh8E4f-g7XBYt7TUP-1E5f6&gclid=CjwKCAjwvZHTBhAlEiwA1ug5P-InJz-UOlx53NNURXpqt-N6SPW5di1PETZ01xXIxn8YxneIVcukuxoCTXYQAvD_BwE#wregistro",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/mascotas?utm_term=seguro%20bbva%20mascotas&utm_campaign=Mascotas%5BSearch,+M%C3%A9xico%5D+V2&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=23570107905&hsa_grp=194998368364&hsa_ad=808164228879&hsa_src=g&hsa_tgt=kwd-828348685827&hsa_kw=seguro%20bbva%20mascotas&hsa_mt=e&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=23570107905&gbraid=0AAAAABc5nLOh8E4f-g7XBYt7TUP-1E5f6&gclid=CjwKCAjwvZHTBhAlEiwA1ug5P-InJz-UOlx53NNURXpqt-N6SPW5di1PETZ01xXIxn8YxneIVcukuxoCTXYQAvD_BwE#wregistro",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/login?external=true&provider=google&utm_source=adwords&utm_medium=ppc&utm_campaign=Mascotas%5BSearch%2C%20M%C3%A9xico%5D%20V2&utm_term=seguro%20veterinario%20para%20mascotas&gclid=CjwKCAjwvZHTBhAlEiwA1ug5Py5s7R40laEDUxDRy2_oZ6VEUfn4UrXawvrs8OSiqV9jB3hgXM9rihoClFMQAvD_BwE&gad_source=1&gad_campaignid=23570107905&gbraid=0AAAAABc5nLOh8E4f-g7XBYt7TUP-1E5f6&hsa_acc=1110895927&hsa_cam=23570107905&hsa_grp=194998368444&hsa_ad=808164228882&hsa_src=g&hsa_net=adwords&hsa_ver=3",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/login?external=true&provider=google&utm_source=adwords&utm_medium=ppc&utm_campaign=Mascotas%5BSearch%2C%20M%C3%A9xico%5D%20V2&utm_term=seguro%20veterinario%20para%20mascotas&gclid=CjwKCAjwvZHTBhAlEiwA1ug5Py5s7R40laEDUxDRy2_oZ6VEUfn4UrXawvrs8OSiqV9jB3hgXM9rihoClFMQAvD_BwE&gad_source=1&gad_campaignid=23570107905&gbraid=0AAAAABc5nLOh8E4f-g7XBYt7TUP-1E5f6&hsa_acc=1110895927&hsa_cam=23570107905&hsa_grp=194998368444&hsa_ad=808164228882&hsa_src=g&hsa_net=adwords&hsa_ver=3",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=jessica&phone=&lastNamePaternal=bravo&lastNameMaternal=de&email=jessica2.bravo%40gmail.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=jessica&phone=&lastNamePaternal=bravo&lastNameMaternal=de&email=jessica2.bravo%40gmail.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/gracias_registro?correo=null&telefono=4776340065",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/gracias_registro?correo=null&telefono=4776340065",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/paquetes",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://mascotas.woowtodobien.com/paquetes",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/?_gl=1*hrjjr0*_gcl_aw*R0NMLjE3ODUwNDQ5MTAuQ2p3S0NBand2WkhUQmhBbEVpd0ExdWc1UHk1czdSNDBsYUVEVXhEUnkyX29aNlZFVWZuNFVyWGF3dnJzOE9TaXFWOWpCM2hnWE05cmlob0NsRk1RQXZEX0J3RQ..*_gcl_au*MjA1MDUyOTc3MS4xNzg1MDQ0MjYxLi0uLS4xNzg1MDQ0OTY0LjEyMDE1Mjk3NjEuMTc4NTA0NDk2NS4xNzg1MDQ0OTY0&_ga=2.93869465.581246681.1785044262-697128923.1785044260&_gac=1.225184360.1785044910.CjwKCAjwvZHTBhAlEiwA1ug5Py5s7R40laEDUxDRy2_oZ6VEUfn4UrXawvrs8OSiqV9jB3hgXM9rihoClFMQAvD_BwE",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/?_gl=1*hrjjr0*_gcl_aw*R0NMLjE3ODUwNDQ5MTAuQ2p3S0NBand2WkhUQmhBbEVpd0ExdWc1UHk1czdSNDBsYUVEVXhEUnkyX29aNlZFVWZuNFVyWGF3dnJzOE9TaXFWOWpCM2hnWE05cmlob0NsRk1RQXZEX0J3RQ..*_gcl_au*MjA1MDUyOTc3MS4xNzg1MDQ0MjYxLi0uLS4xNzg1MDQ0OTY0LjEyMDE1Mjk3NjEuMTc4NTA0NDk2NS4xNzg1MDQ0OTY0&_ga=2.93869465.581246681.1785044262-697128923.1785044260&_gac=1.225184360.1785044910.CjwKCAjwvZHTBhAlEiwA1ug5Py5s7R40laEDUxDRy2_oZ6VEUfn4UrXawvrs8OSiqV9jB3hgXM9rihoClFMQAvD_BwE",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/seguro?poliza=121311&id_servicio=3&id_subservicio=10001",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://app.woowtodobien.com/seguro?poliza=121311&id_servicio=3&id_subservicio=10001",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 3,
-          "page": "https://app.woowtodobien.com/seguro?poliza=121311&id_servicio=3&id_subservicio=10001",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 650166,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/login?external=true&provider=google&utm_source=adwords&utm_medium=ppc&utm_campaign=Mascotas%5BSearch%2C%20M%C3%A9xico%5D%20V2&utm_term=seguro%20veterinario%20para%20mascotas&gclid=CjwKCAjwvZHTBhAlEiwA1ug5Py5s7R40laEDUxDRy2_oZ6VEUfn4UrXawvrs8OSiqV9jB3hgXM9rihoClFMQAvD_BwE&gad_source=1&gad_campaignid=23570107905&gbraid=0AAAAABc5nLOh8E4f-g7XBYt7TUP-1E5f6&hsa_acc=1110895927&hsa_cam=23570107905&hsa_grp=194998368444&hsa_ad=808164228882&hsa_src=g&hsa_net=adwords&hsa_ver=3"
-        },
-        {
-          "time": 702189,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/gracias_registro?correo=null&telefono=4776340065"
-        },
-        {
-          "time": 718400,
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/paquetes"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_645s",
-        "durante_650s_dead-click",
-        "despues_655s"
-      ],
-      "tags": [
-        "bounce",
-        "dead-click",
-        "submit",
-        "form-interact"
-      ],
-      "pagesCount": 17,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "89f9ae70dee6f072b02f8863976e57b6",
-      "device": "Phone",
-      "os": "Android",
-      "browser": "Facebook App 571.0.0.44.73",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\89f9ae70dee6f072b02f8863976e57b6_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/89f9ae70dee6f072b02f8863976e57b6/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/89f9ae70dee6f072b02f8863976e57b6/play",
-      "frictionScore": 7,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/?utm_campaign=Social-Media-Post&utm_medium=social&utm_source=facebook&utm_content=Auto-More-Info&utm_id=120222323916990151_v2_s01&utm_term=120222323916990151",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/?utm_campaign=Social-Media-Post&utm_medium=social&utm_source=facebook&utm_content=Auto-More-Info&utm_id=120222323916990151_v2_s01&utm_term=120222323916990151",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/auto/crabi",
-          "source": "pageView"
-        },
-        {
-          "type": "click-rage",
-          "page": "https://www.woowtodobien.com/seguros/auto/crabi",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 6,
-          "page": "https://www.woowtodobien.com/seguros/auto/crabi",
+          "page": "https://app.woowtodobien.com/vertical/sgmh?mode=dark",
           "source": "pageView"
         }
       ],
       "eventTimestamps": [],
       "screenshotLabels": [
         "momento1_0s",
-        "momento2_156s",
-        "momento3_312s"
+        "momento2_29s",
+        "momento3_59s"
       ],
       "tags": [
-        "dead-click",
-        "click-rage"
-      ],
-      "pagesCount": 2,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "e2c016648671a7722c3b29fd50feb35e",
-      "device": "Phone",
-      "os": "iOS",
-      "browser": "Apple Mail",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\e2c016648671a7722c3b29fd50feb35e_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/e2c016648671a7722c3b29fd50feb35e/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/e2c016648671a7722c3b29fd50feb35e/play",
-      "frictionScore": 4,
-      "frictionEvents": [
-        {
-          "type": "submit",
-          "page": "https://cotizador-journey.woowtodobien.com/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTY1ODg5LCJlbWFpbCI6ImFsYmVydG8udmFtOTRAZ21haWwuY29tIiwiY2VsdWxhciI6IjcyMjU2NzQzMDkiLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiI3MjI1Njc0MzA5Iiwibm9tYnJlIjoiQWxiZXJ0byIsImFwZWxsaWRvTWF0ZXJubyI6IiIsImFwZWxsaWRvUGF0ZXJubyI6IlZhenF1ZXoiLCJpYXQiOjE3ODUwMTQ5OTEsImV4cCI6MTc4NjMxMDk5MX0.2TCJUsqPxiSggEWoKdt3L9GcCmKWw9RjSKXR7p9TtkQ&dealId=63142262279&theme=dark",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://cotizador-journey.woowtodobien.com/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTY1ODg5LCJlbWFpbCI6ImFsYmVydG8udmFtOTRAZ21haWwuY29tIiwiY2VsdWxhciI6IjcyMjU2NzQzMDkiLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiI3MjI1Njc0MzA5Iiwibm9tYnJlIjoiQWxiZXJ0byIsImFwZWxsaWRvTWF0ZXJubyI6IiIsImFwZWxsaWRvUGF0ZXJubyI6IlZhenF1ZXoiLCJpYXQiOjE3ODUwMTQ5OTEsImV4cCI6MTc4NjMxMDk5MX0.2TCJUsqPxiSggEWoKdt3L9GcCmKWw9RjSKXR7p9TtkQ&dealId=63142262279&theme=dark",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://cotizador-journey.woowtodobien.com/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTY1ODg5LCJlbWFpbCI6ImFsYmVydG8udmFtOTRAZ21haWwuY29tIiwiY2VsdWxhciI6IjcyMjU2NzQzMDkiLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiI3MjI1Njc0MzA5Iiwibm9tYnJlIjoiQWxiZXJ0byIsImFwZWxsaWRvTWF0ZXJubyI6IiIsImFwZWxsaWRvUGF0ZXJubyI6IlZhenF1ZXoiLCJpYXQiOjE3ODUwMTQ5OTEsImV4cCI6MTc4NjMxMDk5MX0.2TCJUsqPxiSggEWoKdt3L9GcCmKWw9RjSKXR7p9TtkQ&dealId=63142262279&theme=dark",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://cotizador-journey.woowtodobien.com/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTY1ODg5LCJlbWFpbCI6ImFsYmVydG8udmFtOTRAZ21haWwuY29tIiwiY2VsdWxhciI6IjcyMjU2NzQzMDkiLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiI3MjI1Njc0MzA5Iiwibm9tYnJlIjoiQWxiZXJ0byIsImFwZWxsaWRvTWF0ZXJubyI6IiIsImFwZWxsaWRvUGF0ZXJubyI6IlZhenF1ZXoiLCJpYXQiOjE3ODUwMTQ5OTEsImV4cCI6MTc4NjMxMDk5MX0.2TCJUsqPxiSggEWoKdt3L9GcCmKWw9RjSKXR7p9TtkQ&dealId=63142262279&theme=dark",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://cotizador-journey.woowtodobien.com/cotiza",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://cotizador-journey.woowtodobien.com/cotiza",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://cotizador-journey.woowtodobien.com/",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://cotizador-journey.woowtodobien.com/",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos?tipo=moto",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/autos?tipo=moto",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 170019,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos?tipo=moto"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_165s",
-        "durante_170s_dead-click",
-        "despues_175s"
-      ],
-      "tags": [
-        "dead-click",
-        "submit",
-        "form-interact"
-      ],
-      "pagesCount": 4,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "c111c475e5748dfa044a3c3abf459781",
-      "device": "Phone",
-      "os": "iOS",
-      "browser": "Safari mobile",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\c111c475e5748dfa044a3c3abf459781_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/c111c475e5748dfa044a3c3abf459781/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/c111c475e5748dfa044a3c3abf459781/play",
-      "frictionScore": 14,
-      "frictionEvents": [
-        {
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=AppleUser&phone=&lastNamePaternal=&lastNameMaternal=&email=mg475dwj7c%40privaterelay.appleid.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=AppleUser&phone=&lastNamePaternal=&lastNameMaternal=&email=mg475dwj7c%40privaterelay.appleid.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/confirmar-registro?celular=3313969444&type=provider",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/confirmar-registro?celular=3313969444&type=provider",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/registro?celular=3313969444",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://app.woowtodobien.com/registro?celular=3313969444",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 3,
-          "page": "https://app.woowtodobien.com/registro?celular=3313969444",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/confirmar-registro?celular=3313969444&type=provider",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://app.woowtodobien.com/confirmar-registro?celular=3313969444&type=provider",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 3,
-          "page": "https://app.woowtodobien.com/confirmar-registro?celular=3313969444&type=provider",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/registro?celular=3313969444",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/registro?celular=3313969444",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/registro?celular=3313969444",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://app.woowtodobien.com/confirmar-registro?celular=3313969444&type=provider",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/confirmar-registro?celular=3313969444&type=provider",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 3,
-          "page": "https://app.woowtodobien.com/confirmar-registro?celular=3313969444&type=provider",
-          "source": "pageView"
-        },
-        {
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/registro?celular=3313969444",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/registro?celular=3313969444",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/registro?celular=3313969444",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/registro?celular=3313969444",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/gracias_registro?correo=mg475dwj7c@privaterelay.appleid.com&telefono=3313968444",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/gracias_registro?correo=mg475dwj7c@privaterelay.appleid.com&telefono=3313968444",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://mascotas.woowtodobien.com/detalles",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://mascotas.woowtodobien.com/detalles",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 8135,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/confirmar-registro?celular=3313969444&type=provider"
-        },
-        {
-          "time": 13112,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/registro?celular=3313969444"
-        },
-        {
-          "time": 115273,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/gracias_registro?correo=mg475dwj7c@privaterelay.appleid.com&telefono=3313968444"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_3s",
-        "durante_8s_dead-click",
-        "despues_13s"
-      ],
-      "tags": [
-        "bounce",
-        "submit",
-        "form-interact",
         "dead-click"
       ],
-      "pagesCount": 14,
+      "pagesCount": 1,
       "viewport": {
         "width": 390,
         "height": 844,
@@ -1661,83 +331,132 @@
       }
     },
     {
-      "sessionId": "6ef76f617be91fd55087e3547745ae84",
+      "sessionId": "d08cebfce44b8902b9ac68d91dedd2ad",
       "device": "Phone",
-      "os": "iOS",
-      "browser": "Safari mobile",
+      "os": "Android",
+      "browser": "Chrome Mobile 151.0.0.0",
       "screenshotsCount": 3,
-      "collagePath": "capturas\\6ef76f617be91fd55087e3547745ae84_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/6ef76f617be91fd55087e3547745ae84/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/6ef76f617be91fd55087e3547745ae84/play",
-      "frictionScore": 3,
+      "collagePath": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_dd2ad.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/d08cebfce44b8902b9ac68d91dedd2ad/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/d08cebfce44b8902b9ac68d91dedd2ad/play",
+      "frictionScore": 1,
       "frictionEvents": [
         {
           "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/mascotas?utm_campaign=Mascota+%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120237685310640151&hsa_acc=257341229371909&hsa_cam=120237685310640151&hsa_grp=120251956374230151&hsa_ad=120251956374250151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwcGRvZgVmZGlkFlC1xG5eTk94PJ4ODbwke97nTEtcQV9leHRuA2FlbQEwAGFkaWQBqzs5sVrqB3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR4qJkjKzvZSpdJQt-Qa1nVZ9yQpcvzTQSndsw2MNblIJAdqA9nnToUn2hP39g_aem_CA-cod9Pzrdvfaa5xzDXlw&utm_content=120251956374250151&utm_term=120251956374230151",
+          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=proteccion&tipo_vehiculo=AUT&titular_nombre=Javier&titular_apellido_paterno=Loria&titular_apellido_materno=Rueda&titular_codigo_postal=97279&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=1996-05-12&titular_celular=9995106315&titular_correo=javierloria479%40gmail.com&vehiculo=2006%2CNISSAN%2CALTIMA%2CSL+AUT.+05+OCUP.%2CNIAUT0070352006",
           "source": "pageView"
         },
         {
           "type": "page-friction",
           "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/mascotas?utm_campaign=Mascota+%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120237685310640151&hsa_acc=257341229371909&hsa_cam=120237685310640151&hsa_grp=120251956374230151&hsa_ad=120251956374250151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwcGRvZgVmZGlkFlC1xG5eTk94PJ4ODbwke97nTEtcQV9leHRuA2FlbQEwAGFkaWQBqzs5sVrqB3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR4qJkjKzvZSpdJQt-Qa1nVZ9yQpcvzTQSndsw2MNblIJAdqA9nnToUn2hP39g_aem_CA-cod9Pzrdvfaa5xzDXlw&utm_content=120251956374250151&utm_term=120251956374230151",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/login?external=true&provider=apple&utm_source=facebook&utm_medium=paid&utm_campaign=Mascota%20%5BConversion%5D&utm_content=120251956374250151&utm_term=120251956374230151&utm_id=120237685310640151&fbclid=IwcGRvZgVmZGlkFlC1xG5eTk94PJ4ODbwke97nTEtcQV9leHRuA2FlbQEwAGFkaWQBqzs5sVrqB3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR4qJkjKzvZSpdJQt-Qa1nVZ9yQpcvzTQSndsw2MNblIJAdqA9nnToUn2hP39g_aem_CA-cod9Pzrdvfaa5xzDXlw&hsa_acc=257341229371909&hsa_cam=120237685310640151&hsa_grp=120251956374230151&hsa_ad=120251956374250151&hsa_src=fb&hsa_net=facebook&hsa_ver=3",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/login?external=true&provider=apple&utm_source=facebook&utm_medium=paid&utm_campaign=Mascota%20%5BConversion%5D&utm_content=120251956374250151&utm_term=120251956374230151&utm_id=120237685310640151&fbclid=IwcGRvZgVmZGlkFlC1xG5eTk94PJ4ODbwke97nTEtcQV9leHRuA2FlbQEwAGFkaWQBqzs5sVrqB3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR4qJkjKzvZSpdJQt-Qa1nVZ9yQpcvzTQSndsw2MNblIJAdqA9nnToUn2hP39g_aem_CA-cod9Pzrdvfaa5xzDXlw&hsa_acc=257341229371909&hsa_cam=120237685310640151&hsa_grp=120251956374230151&hsa_ad=120251956374250151&hsa_src=fb&hsa_net=facebook&hsa_ver=3",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=AppleUser&phone=&lastNamePaternal=&lastNameMaternal=&email=vs695rn9t8%40privaterelay.appleid.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=AppleUser&phone=&lastNamePaternal=&lastNameMaternal=&email=vs695rn9t8%40privaterelay.appleid.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/gracias_registro?correo=null&telefono=9211463713",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/gracias_registro?correo=null&telefono=9211463713",
+          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=proteccion&tipo_vehiculo=AUT&titular_nombre=Javier&titular_apellido_paterno=Loria&titular_apellido_materno=Rueda&titular_codigo_postal=97279&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=1996-05-12&titular_celular=9995106315&titular_correo=javierloria479%40gmail.com&vehiculo=2006%2CNISSAN%2CALTIMA%2CSL+AUT.+05+OCUP.%2CNIAUT0070352006",
           "source": "pageView"
         }
       ],
       "eventTimestamps": [
         {
-          "time": 202146,
+          "time": 289533,
           "type": "dead-click",
-          "page": "https://app.woowtodobien.com/login?external=true&provider=apple&utm_source=facebook&utm_medium=paid&utm_campaign=Mascota%20%5BConversion%5D&utm_content=120251956374250151&utm_term=120251956374230151&utm_id=120237685310640151&fbclid=IwcGRvZgVmZGlkFlC1xG5eTk94PJ4ODbwke97nTEtcQV9leHRuA2FlbQEwAGFkaWQBqzs5sVrqB3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR4qJkjKzvZSpdJQt-Qa1nVZ9yQpcvzTQSndsw2MNblIJAdqA9nnToUn2hP39g_aem_CA-cod9Pzrdvfaa5xzDXlw&hsa_acc=257341229371909&hsa_cam=120237685310640151&hsa_grp=120251956374230151&hsa_ad=120251956374250151&hsa_src=fb&hsa_net=facebook&hsa_ver=3"
-        },
-        {
-          "time": 282272,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/gracias_registro?correo=null&telefono=9211463713"
+          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=proteccion&tipo_vehiculo=AUT&titular_nombre=Javier&titular_apellido_paterno=Loria&titular_apellido_materno=Rueda&titular_codigo_postal=97279&titular_genero_id=B9804EA3-9F85-42C6-88BD-FACE4566BC1D&titular_fecha_nacimiento=1996-05-12&titular_celular=9995106315&titular_correo=javierloria479%40gmail.com&vehiculo=2006%2CNISSAN%2CALTIMA%2CSL+AUT.+05+OCUP.%2CNIAUT0070352006"
         }
       ],
       "screenshotLabels": [
-        "antes_197s",
-        "durante_202s_dead-click",
-        "despues_207s"
+        "antes_285s",
+        "durante_290s_dead-click",
+        "despues_295s"
       ],
       "tags": [
-        "dead-click",
-        "submit",
-        "form-interact"
+        "dead-click"
+      ],
+      "pagesCount": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true
+      }
+    },
+    {
+      "sessionId": "9f7df7cfd71e81242005e8b5b4378621",
+      "device": "Phone",
+      "os": "iOS",
+      "browser": "Safari mobile",
+      "screenshotsCount": 3,
+      "collagePath": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_78621.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/9f7df7cfd71e81242005e8b5b4378621/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/9f7df7cfd71e81242005e8b5b4378621/play",
+      "frictionScore": 1,
+      "frictionEvents": [
+        {
+          "type": "dead-click",
+          "page": "https://www.woowtodobien.com/seguros/mascotas?utm_campaign=Mascota+%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120237685310640151&hsa_acc=257341229371909&hsa_cam=120237685310640151&hsa_grp=120251956374230151&hsa_ad=120251956374260151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwcGRvZgVmZGlkFlDZzYa5MqCusoOzko5ZBVr8fuLhSelleHRuA2FlbQEwAGFkaWQBqztAV3gIl3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR5rgzGBgmgQob3hcjEhcSZ6FI1PeRkzMZJpuLU6SB3tx15Y4YJRHqdEbUOgxg_aem_aa6SGYJMCGXbDncXYztfQA&utm_content=120251956374260151&utm_term=120251956374230151",
+          "source": "pageView"
+        },
+        {
+          "type": "page-friction",
+          "score": 1,
+          "page": "https://www.woowtodobien.com/seguros/mascotas?utm_campaign=Mascota+%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120237685310640151&hsa_acc=257341229371909&hsa_cam=120237685310640151&hsa_grp=120251956374230151&hsa_ad=120251956374260151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwcGRvZgVmZGlkFlDZzYa5MqCusoOzko5ZBVr8fuLhSelleHRuA2FlbQEwAGFkaWQBqztAV3gIl3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR5rgzGBgmgQob3hcjEhcSZ6FI1PeRkzMZJpuLU6SB3tx15Y4YJRHqdEbUOgxg_aem_aa6SGYJMCGXbDncXYztfQA&utm_content=120251956374260151&utm_term=120251956374230151",
+          "source": "pageView"
+        }
+      ],
+      "eventTimestamps": [],
+      "screenshotLabels": [
+        "momento1_0s",
+        "momento2_42s",
+        "momento3_85s"
+      ],
+      "tags": [
+        "dead-click"
+      ],
+      "pagesCount": 1,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "isMobile": true
+      }
+    },
+    {
+      "sessionId": "72080ed16bc6084f75786bf45c35529a",
+      "device": "Phone",
+      "os": "Android",
+      "browser": "Chrome Mobile 151.0.0.0",
+      "screenshotsCount": 3,
+      "collagePath": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_5529a.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/72080ed16bc6084f75786bf45c35529a/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/72080ed16bc6084f75786bf45c35529a/play",
+      "frictionScore": 1,
+      "frictionEvents": [
+        {
+          "type": "dead-click",
+          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios",
+          "source": "pageView"
+        },
+        {
+          "type": "page-friction",
+          "score": 1,
+          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios",
+          "source": "pageView"
+        },
+        {
+          "type": "form-interact",
+          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios#wregistro",
+          "source": "pageView"
+        }
+      ],
+      "eventTimestamps": [],
+      "screenshotLabels": [
+        "momento1_0s",
+        "momento2_218s",
+        "momento3_437s"
+      ],
+      "tags": [
+        "form-interact",
+        "dead-click"
       ],
       "pagesCount": 7,
       "viewport": {
@@ -1747,391 +466,40 @@
       }
     },
     {
-      "sessionId": "9bc53aa218614f1697e2fa20d8688704",
+      "sessionId": "32e5f52072da9b044029405672f28a31",
       "device": "Phone",
-      "os": "Android",
-      "browser": "Facebook App 571.0.0.44.73",
+      "os": "iOS",
+      "browser": "Safari mobile",
       "screenshotsCount": 3,
-      "collagePath": "capturas\\9bc53aa218614f1697e2fa20d8688704_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/9bc53aa218614f1697e2fa20d8688704/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/9bc53aa218614f1697e2fa20d8688704/play",
-      "frictionScore": 2,
+      "collagePath": "C:\\Users\\DianaCruzRosales\\Downloads\\Mouseflow_Capturas_2026-09-01\\MF_collage_28a31.png",
+      "collageWidth": 1280,
+      "collageHeight": 2416,
+      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/32e5f52072da9b044029405672f28a31/play",
+      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/32e5f52072da9b044029405672f28a31/play",
+      "frictionScore": 1,
       "frictionEvents": [
         {
           "type": "dead-click",
-          "page": "https://www.woowtodobien.com/terminos-y-condiciones?_gl=1*1fdd17g*_up*MQ..*_gs*NQ..&gclid=EAIaIQobChMInYDToIzylQMVRbIDAB2YYyD6EAAYASACEgIAafD_BwE",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas?utm_campaign=Ciclistas%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120215911714390151&hsa_acc=257341229371909&hsa_cam=120215911714390151&hsa_grp=120251960411090151&hsa_ad=120251960411300151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwcGRvZgVmZGlkFlDZNkBF5MVkQQqRwggE0nZAn9gz3oZleHRuA2FlbQEwAGFkaWQBqzs5sLoWJ3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR7xmbycx8EXqpCWMQH56x_3gCKVcdEaOX7c76yOz-83R2uvNxiEla7d-WP4qg_aem_gB15ojHTJ0J7acRO6xL9Gw&utm_content=120251960411300151&utm_term=120251960411090151",
           "source": "pageView"
         },
         {
           "type": "page-friction",
           "score": 1,
-          "page": "https://www.woowtodobien.com/terminos-y-condiciones?_gl=1*1fdd17g*_up*MQ..*_gs*NQ..&gclid=EAIaIQobChMInYDToIzylQMVRbIDAB2YYyD6EAAYASACEgIAafD_BwE",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?_gl=1*1upxupz*_gcl_aw*R0NMLjE3ODUxMjk1ODkuRUFJYUlRb2JDaE1JbllEVG9JenlsUU1WUmJJREFCMllZeUQ2RUFBWUFTQUNFZ0lBYWZEX0J3RQ..*_gcl_au*MTY2NjMyNzYyMC4xNzg1MTI5MTU4&_ga=2.7340466.1024756846.1785129158-1567352230.1785129155&_gac=1.253939388.1785129339.EAIaIQobChMInYDToIzylQMVRbIDAB2YYyD6EAAYASACEgIAafD_BwE",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?_gl=1*1upxupz*_gcl_aw*R0NMLjE3ODUxMjk1ODkuRUFJYUlRb2JDaE1JbllEVG9JenlsUU1WUmJJREFCMllZeUQ2RUFBWUFTQUNFZ0lBYWZEX0J3RQ..*_gcl_au*MTY2NjMyNzYyMC4xNzg1MTI5MTU4&_ga=2.7340466.1024756846.1785129158-1567352230.1785129155&_gac=1.253939388.1785129339.EAIaIQobChMInYDToIzylQMVRbIDAB2YYyD6EAAYASACEgIAafD_BwE",
+          "page": "https://www.woowtodobien.com/seguros/ciclistas?utm_campaign=Ciclistas%5BConversion%5D&utm_source=facebook&utm_medium=paid&utm_id=120215911714390151&hsa_acc=257341229371909&hsa_cam=120215911714390151&hsa_grp=120251960411090151&hsa_ad=120251960411300151&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwcGRvZgVmZGlkFlDZNkBF5MVkQQqRwggE0nZAn9gz3oZleHRuA2FlbQEwAGFkaWQBqzs5sLoWJ3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR7xmbycx8EXqpCWMQH56x_3gCKVcdEaOX7c76yOz-83R2uvNxiEla7d-WP4qg_aem_gB15ojHTJ0J7acRO6xL9Gw&utm_content=120251960411300151&utm_term=120251960411090151",
           "source": "pageView"
         }
       ],
-      "eventTimestamps": [
-        {
-          "time": 181751,
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/terminos-y-condiciones?_gl=1*1fdd17g*_up*MQ..*_gs*NQ..&gclid=EAIaIQobChMInYDToIzylQMVRbIDAB2YYyD6EAAYASACEgIAafD_BwE"
-        },
-        {
-          "time": 463841,
-          "type": "dead-click",
-          "page": "https://www.woowtodobien.com/seguros/gastos-medicos-hospitalarios?_gl=1*1upxupz*_gcl_aw*R0NMLjE3ODUxMjk1ODkuRUFJYUlRb2JDaE1JbllEVG9JenlsUU1WUmJJREFCMllZeUQ2RUFBWUFTQUNFZ0lBYWZEX0J3RQ..*_gcl_au*MTY2NjMyNzYyMC4xNzg1MTI5MTU4&_ga=2.7340466.1024756846.1785129158-1567352230.1785129155&_gac=1.253939388.1785129339.EAIaIQobChMInYDToIzylQMVRbIDAB2YYyD6EAAYASACEgIAafD_BwE"
-        }
-      ],
+      "eventTimestamps": [],
       "screenshotLabels": [
-        "antes_177s",
-        "durante_182s_dead-click",
-        "despues_187s"
+        "momento1_0s",
+        "momento2_7s",
+        "momento3_13s"
       ],
       "tags": [
         "dead-click"
       ],
-      "pagesCount": 5,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "c4432680d8711c53a81d0e7e8a759cff",
-      "device": "Phone",
-      "os": "iOS",
-      "browser": "Safari mobile 26.5.2",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\c4432680d8711c53a81d0e7e8a759cff_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/c4432680d8711c53a81d0e7e8a759cff/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/c4432680d8711c53a81d0e7e8a759cff/play",
-      "frictionScore": 6,
-      "frictionEvents": [
-        {
-          "type": "dead-click",
-          "page": "https://widget-login.woowtodobien.com/?vertical=1&sponsor=Sirilo&titulo=%C2%A1Contin%C3%BAa%20tu%20compra!&boton=CONTINUAR&theme=dark",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://widget-login.woowtodobien.com/?vertical=1&sponsor=Sirilo&titulo=%C2%A1Contin%C3%BAa%20tu%20compra!&boton=CONTINUAR&theme=dark",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://widget-login.woowtodobien.com/?vertical=1&sponsor=Sirilo&titulo=%C2%A1Contin%C3%BAa%20tu%20compra!&boton=CONTINUAR&theme=dark",
-          "source": "pageView"
-        },
-        {
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/olvide-contrasena?paso=3&celular=7737392643&codigo=697600",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/olvide-contrasena?paso=3&celular=7737392643&codigo=697600",
-          "source": "pageView"
-        },
-        {
-          "type": "speed-browsing",
-          "page": "https://app.woowtodobien.com/olvide-contrasena?paso=3&celular=7737392643&codigo=697600",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/olvide-contrasena?paso=3&celular=7737392643&codigo=697600",
-          "source": "pageView"
-        },
-        {
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/login",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/login",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/seguro?poliza=005351228&id_servicio=1&id_subservicio=85",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/seguro?poliza=005351228&id_servicio=1&id_subservicio=85",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://widget-login.woowtodobien.com/?vertical=1&sponsor=Sirilo&titulo=%C2%A1Contin%C3%BAa%20tu%20compra!&boton=CONTINUAR&theme=dark",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos?tipo=auto",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/autos?tipo=auto",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=precio&tipo_vehiculo=AUT&titular_nombre=Diana+&titular_apellido_paterno=Rios+&titular_apellido_materno=Zarate&titular_codigo_postal=42807&titular_genero_id=0144765A-A731-4012-B062-2633DF318CC5&titular_fecha_nacimiento=1989-06-05&titular_celular=7737392643&titular_correo=dianarioszarate%40gmail.com&vehiculo=2025%2CZEEKR%2CX%2CFLAGSHIP+5P+ELECTRICO+AUT.+05+OCUP.%2CZEAUT0010022025",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/autos/cotizacion?uso=particular&prioridad=precio&tipo_vehiculo=AUT&titular_nombre=Diana+&titular_apellido_paterno=Rios+&titular_apellido_materno=Zarate&titular_codigo_postal=42807&titular_genero_id=0144765A-A731-4012-B062-2633DF318CC5&titular_fecha_nacimiento=1989-06-05&titular_celular=7737392643&titular_correo=dianarioszarate%40gmail.com&vehiculo=2025%2CZEEKR%2CX%2CFLAGSHIP+5P+ELECTRICO+AUT.+05+OCUP.%2CZEAUT0010022025",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://www.woowtodobien.com/seguros/auto/pago-por-kilometro",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 32219,
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/olvide-contrasena?paso=3&celular=7737392643&codigo=697600"
-        },
-        {
-          "time": 111696,
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/login"
-        },
-        {
-          "time": 123397,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/seguro?poliza=005351228&id_servicio=1&id_subservicio=85"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_27s",
-        "durante_32s_submit",
-        "despues_37s"
-      ],
-      "tags": [
-        "dead-click",
-        "submit",
-        "speed-browsing",
-        "form-interact"
-      ],
-      "pagesCount": 20,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "02eaffdcdef093f12460c733d985a138",
-      "device": "Phone",
-      "os": "Android",
-      "browser": "Chrome Mobile 150.0.0.0",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\02eaffdcdef093f12460c733d985a138_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/02eaffdcdef093f12460c733d985a138/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/02eaffdcdef093f12460c733d985a138/play",
-      "frictionScore": 6,
-      "frictionEvents": [
-        {
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=Jhair&phone=&lastNamePaternal=Guillen&lastNameMaternal=&email=jhairg24%40gmail.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=Jhair&phone=&lastNamePaternal=Guillen&lastNameMaternal=&email=jhairg24%40gmail.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/seguros",
-          "source": "pageView"
-        },
-        {
-          "type": "speed-browsing",
-          "page": "https://app.woowtodobien.com/faqs",
-          "source": "pageView"
-        },
-        {
-          "type": "bounce",
-          "page": "https://app.woowtodobien.com/faqs",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/faqs",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 4,
-          "page": "https://app.woowtodobien.com/faqs",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/promos",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/promos",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 42776,
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=Jhair&phone=&lastNamePaternal=Guillen&lastNameMaternal=&email=jhairg24%40gmail.com&emailReadonly=true"
-        },
-        {
-          "time": 529756,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/seguros"
-        },
-        {
-          "time": 609571,
-          "type": "speed-browsing",
-          "page": "https://app.woowtodobien.com/faqs"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_38s",
-        "durante_43s_form-interact",
-        "despues_48s"
-      ],
-      "tags": [
-        "submit",
-        "form-interact",
-        "bounce",
-        "dead-click",
-        "speed-browsing"
-      ],
-      "pagesCount": 13,
-      "viewport": {
-        "width": 390,
-        "height": 844,
-        "isMobile": true
-      }
-    },
-    {
-      "sessionId": "57e458ed8d64c43c5337cbae959959c7",
-      "device": "Phone",
-      "os": "Android",
-      "browser": "Chrome Mobile 150.0.0.0",
-      "screenshotsCount": 3,
-      "collagePath": "capturas\\57e458ed8d64c43c5337cbae959959c7_recording_collage.png",
-      "collageWidth": 788,
-      "collageHeight": 2887,
-      "url": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/57e458ed8d64c43c5337cbae959959c7/play",
-      "recordingUrl": "https://us.mouseflow.com/websites/24c1aed8-bcae-4d1e-9db0-0b0e5fdbcc19/recordings/57e458ed8d64c43c5337cbae959959c7/play",
-      "frictionScore": 2,
-      "frictionEvents": [
-        {
-          "type": "speed-browsing",
-          "page": "https://www.woowtodobien.com/seguros/moto?utm_term=seguro%20moto%20elektra&utm_campaign=Moto+%5BSearch%5D+V2&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=22427555901&hsa_grp=177231547825&hsa_ad=808596848050&hsa_src=g&hsa_tgt=kwd-563906212775&hsa_kw=seguro%20moto%20elektra&hsa_mt=e&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=22427555901&gbraid=0AAAAABc5nLN-tVONi_ySAjTv2uc7WfWs3&gclid=Cj0KCQjwg5zTBhCLARIsAP2AFU7rBMJEsdZ_o4uiOhZpA3h5XK2twsWL247eTKFBDDQQ5w_rIZSVWpsaAnTJEALw_wcB",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://www.woowtodobien.com/seguros/moto?utm_term=seguro%20moto%20elektra&utm_campaign=Moto+%5BSearch%5D+V2&utm_source=adwords&utm_medium=ppc&hsa_acc=1110895927&hsa_cam=22427555901&hsa_grp=177231547825&hsa_ad=808596848050&hsa_src=g&hsa_tgt=kwd-563906212775&hsa_kw=seguro%20moto%20elektra&hsa_mt=e&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=22427555901&gbraid=0AAAAABc5nLN-tVONi_ySAjTv2uc7WfWs3&gclid=Cj0KCQjwg5zTBhCLARIsAP2AFU7rBMJEsdZ_o4uiOhZpA3h5XK2twsWL247eTKFBDDQQ5w_rIZSVWpsaAnTJEALw_wcB",
-          "source": "pageView"
-        },
-        {
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=gerardo&phone=&lastNamePaternal=tovar&lastNameMaternal=&email=gorillaz.gerar%40gmail.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "submit",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=gerardo&phone=&lastNamePaternal=tovar&lastNameMaternal=&email=gorillaz.gerar%40gmail.com&emailReadonly=true",
-          "source": "pageView"
-        },
-        {
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos?tipo=moto",
-          "source": "pageView"
-        },
-        {
-          "type": "page-friction",
-          "score": 1,
-          "page": "https://app.woowtodobien.com/vertical/autos?tipo=moto",
-          "source": "pageView"
-        }
-      ],
-      "eventTimestamps": [
-        {
-          "time": 5818,
-          "type": "form-interact",
-          "page": "https://app.woowtodobien.com/login-provider?retomarRegistro=true&name=gerardo&phone=&lastNamePaternal=tovar&lastNameMaternal=&email=gorillaz.gerar%40gmail.com&emailReadonly=true"
-        },
-        {
-          "time": 68752,
-          "type": "dead-click",
-          "page": "https://app.woowtodobien.com/vertical/autos?tipo=moto"
-        }
-      ],
-      "screenshotLabels": [
-        "antes_1s",
-        "durante_6s_form-interact",
-        "despues_11s"
-      ],
-      "tags": [
-        "dead-click",
-        "form-interact",
-        "submit",
-        "speed-browsing"
-      ],
-      "pagesCount": 9,
+      "pagesCount": 1,
       "viewport": {
         "width": 390,
         "height": 844,

@@ -2,6 +2,7 @@ import dotenv from 'dotenv';
 import { normalizeMouseflowSessions } from './normalizeMouseflow.js';
 import { writeFileSync } from 'fs';
 
+process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
 dotenv.config();
 
 const API_URL    = process.env.MOUSEFLOW_API_URL    || process.env.API_URL;

@@ -34,6 +34,8 @@ const startDateStr  = getArg('start');
 const endDateStr    = getArg('end');
 const perDayArg     = getArg('per-day');
 const perDay        = perDayArg ? parseInt(perDayArg, 10) : 3;
+const totalLimitArg = getArg('total-limit');
+const totalLimit    = totalLimitArg ? parseInt(totalLimitArg, 10) : null;
 const skipCapture   = args.includes('--skip-capture');
 const noCiclistas   = args.includes('--no-ciclistas');
 
@@ -247,14 +249,20 @@ async function main() {
     process.exit(1);
   }
 
+  let sessionsToKeep = accumulatedSessions;
+  if (totalLimit && accumulatedSessions.length > totalLimit) {
+    console.log(`\nTruncando total de sesiones seleccionadas de ${accumulatedSessions.length} a ${totalLimit} por --total-limit`);
+    sessionsToKeep = accumulatedSessions.slice(0, totalLimit);
+  }
+
   // Guardar en last_sessions.json
   const sessionsOutput = {
     generatedAt:    new Date().toISOString(),
     sourceRange:    `${startDateStr} a ${endDateStr}`,
     perDay,
     totalRead:      totalRawRead,
-    sessionsKept:   accumulatedSessions.length,
-    sessions:       accumulatedSessions
+    sessionsKept:   sessionsToKeep.length,
+    sessions:       sessionsToKeep
   };
   writeFileSync('last_sessions.json', JSON.stringify(sessionsOutput, null, 2));
   console.log('Guardado en last_sessions.json\n');

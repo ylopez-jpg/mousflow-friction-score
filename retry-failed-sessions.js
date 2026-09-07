@@ -13,7 +13,7 @@ const ENRICHED_FILE = 'report_rows_enriched.json';
 const VISUAL_FILE = 'gemini_visual_results.json';
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.6-flash';
 const genAI = new GoogleGenAI({ apiKey: GEMINI_API_KEY });
 
 // Cargar datos

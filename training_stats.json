@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-08-18T14:42:33.899Z",
+  "totalExamples": 347,
+  "trainingExamples": 278,
+  "validationExamples": 69,
+  "sources": {
+    "revisiones": {
+      "total": 215,
+      "valid": 215,
+      "filtered": 0
+    },
+    "aprobadas": {
+      "total": 134,
+      "valid": 132,
+      "filtered": 2
+    }
+  },
+  "byProducto": {
+    "Seguro Medico": 28,
+    "Mascotas": 100,
+    "Ciclistas": 68,
+    "No identificado": 12,
+    "Moto": 49,
+    "Proteccion Celular": 11,
+    "Autos": 76,
+    "": 2,
+    "Vida": 1
+  },
+  "byTipoFriccion": {
+    "N/A": 8,
+    "Dead click": 261,
+    "Error visual": 38,
+    "Retroceso": 29,
+    "Mouse out": 10,
+    "Abandono": 1
+  },
+  "files": {
+    "training": "training_data.jsonl",
+    "validation": "validation_data.jsonl"
+  }
+}

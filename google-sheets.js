@@ -2,6 +2,7 @@ import dotenv from 'dotenv';
 import { readFileSync } from 'fs';
 import { google } from 'googleapis';
 
+process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
 dotenv.config();
 
 // --- Parsear argumentos ---

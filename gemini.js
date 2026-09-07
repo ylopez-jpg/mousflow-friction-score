@@ -45,7 +45,7 @@ if (allSessions.length === 0) {
 }
 
 // --- 3. Determinar límite de procesamiento ---
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.6-flash';
 const limitRaw = process.env.GEMINI_TEST_LIMIT || '3';
 const limit = limitRaw.toLowerCase() === 'all' ? Infinity : parseInt(limitRaw, 10);
 const sessionsToProcess = limitRaw.toLowerCase() === 'all'

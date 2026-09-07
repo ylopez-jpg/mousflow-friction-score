@@ -25,7 +25,7 @@ const SOURCE_TAB            = process.env.GOOGLE_SHEETS_TAB || 'Tabla gral';
 const REVIEWS_TAB           = 'Revisiones';
 const SERVICE_ACCOUNT_PATH  = process.env.GOOGLE_SERVICE_ACCOUNT_FILE || './service-account.json';
 const GEMINI_API_KEY        = process.env.GEMINI_API_KEY;
-const GEMINI_MODEL          = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const GEMINI_MODEL          = process.env.GEMINI_MODEL || 'gemini-3.6-flash';
 
 // Las columnas se detectan DINÁMICAMENTE desde el header de la hoja.
 // Mapeo de nombres esperados → alias posibles (case-insensitive).

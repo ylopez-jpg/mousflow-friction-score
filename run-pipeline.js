@@ -2,6 +2,7 @@ import { spawn } from 'child_process';
 import { existsSync, readFileSync } from 'fs';
 import dotenv from 'dotenv';
 
+process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
 dotenv.config();
 
 // --- Parsear argumentos ---
