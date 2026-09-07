@@ -64,11 +64,14 @@ Las reglas se construyen iterativamente a partir del feedback de revisores human
 Humanos revisan → Comentarios → Nuevas reglas WOOW → Actualizar prompts → Re-exportar training data → Re-entrenar modelo → IA más precisa
 ```
 
-### Reglas Operativas Adicionales
+### Reglas de Dominio y Operativas
+- **Clasificación de Producto por Color**: Rosa = Asistencias, Azul = Autos, Verde = Mascotas. Si las capturas muestran fondo rosa, es Asistencias aunque la URL diga autos. El color visual tiene precedencia sobre la metadata.
+- **Filtro de Testers Internos**: Descartar automáticamente sesiones de QA: `/woow-pass/soy-mas`, 5+ carritos idénticos, o alternancia masiva en segundos.
+- **Tono Profesional y Factual**: Lenguaje técnico, comparativo y sin adjetivos dramáticos.
 - **Enfoque de UX Experto**: El análisis debe dar por sentado que existió el registro, enfocándose en *qué pasó después del registro*, *qué hizo el usuario*, y *por qué abandonó*.
 - **Integridad de Datos**: Cruzar estrictamente la metadata con las capturas sin contradecirse. Si no hay capturas, informar explícitamente.
 - **Formato de Tiempo Legible**: Siempre formateado como `Xm Ys` (ej: `12m 13s`), nunca en segundos crudos.
-- **Auditoría Visual a la Mano**: Las capturas/collages se guardan en `Downloads/Mouseflow_Capturas_YYYY-MM-DD/`.
+- **Auditoría Visual**: Las capturas/collages se guardan en `Downloads/Mouseflow_Capturas_YYYY-MM-DD/`.
 - **Idioma del reporte**: Exclusivamente en español.
 - **Consistencia**: Las columnas clave (Producto, Plataforma, SO, Etapa, Tipo de Fricción) se calculan de forma estricta.
 - **IA como orquestador**: Gemini actúa en el Paso 2 (visual), Paso 3 (consolidado) y Paso 4 (feedback humano).

@@ -1,0 +1,12 @@
+{
+  "fdad634fe16d81781894b67226004c40": "El flujo de validación de placas falló repetidamente. Requiere simplificación.",
+  "37acbeea35ed9a6f5d425b211b8fb69a": "Abandono por delay en carga de cotización en iOS.",
+  "3bddaf27fe26139fdd8bf48bf33e53e6": "El formulario de ciclistas se ve recortado en resoluciones móviles de Android.",
+  "4ea30b79c340e58a0b2fb996325dd241": "El usuario se confundió con el campo de código postal.",
+  "17b3ee9ccbd3631b5493e8287b803d45": "Bucle en selección de tipo de mascota (perro vs gato).",
+  "0de827c392d8845bcb0324b7be001523": "Botón de cotizar congelado en WebView Android.",
+  "7e893c62f09c4e1b7d90f448292565ac": "Fallo de cookie entre subdominios de mascotas.",
+  "31d1665acbd8d9ef58fef3e723c5eec0": "Tarjetas de paquete de mascotas sin feedback táctil.",
+  "afb2a7ed396aca24bc25f69779648d72": "Formulario completado a pesar de la fricción.",
+  "8821f9e1ffce4aabbd42b3a9299cbc59": "Usuario convirtió en tiempo récord."
+}

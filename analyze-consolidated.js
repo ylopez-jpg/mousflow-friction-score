@@ -64,8 +64,8 @@ const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.6-flash';
 const genAI = new GoogleGenAI({ apiKey: GEMINI_API_KEY });
 const USE_TUNED_MODEL = !!tunedGenerativeModel;
 
-// --- 3. Prompt del Sistema con las Reglas de Negocio ---
-const SYSTEM_PROMPT = `Eres un analista de experiencia de usuario (UX) senior y optimización de tasa de conversión (CRO) experto.
+// --- 3. Prompt del Sistema con las Reglas de Negocio y Criterio WOOW ---
+const SYSTEM_PROMPT = `Eres un analista de experiencia de usuario (UX) senior y optimización de tasa de conversión (CRO) experto en la plataforma WOOW (Grupo Promass).
 Tu tarea es consolidar la metadata técnica de la sesión de Mouseflow con los hallazgos visuales previos (si los hay) para generar un análisis UX final extremadamente preciso, profesional y útil para el equipo de TI y desarrollo.
 
 ENFOQUE PRINCIPAL — POST-REGISTRO (MUY IMPORTANTE):
@@ -76,110 +76,120 @@ ENFOQUE PRINCIPAL — POST-REGISTRO (MUY IMPORTANTE):
   1. ¿Qué hizo el usuario después de registrarse y por qué abandonó?
   2. ¿Qué podemos mejorar en la landing o la app para que los usuarios no abandonen y completen el ciclo de compra?
 
-CRUCE METADATA + CAPTURAS (CRÍTICO):
-- La METADATA de Mouseflow (URLs visitadas, producto, dispositivo, eventos de fricción) es tu BASE SÓLIDA de contexto. Úsala como fuente de verdad para saber en qué vertical/producto está el usuario.
-- Las CAPTURAS DE PANTALLA (análisis visual) son tu complemento para entender visualmente qué vio el usuario.
-- NUNCA te contradigas: si la metadata dice que el usuario visitó "/vertical/autos", NO digas que estaba en "Seguro Médico". La metadata manda.
-- Si NO hay capturas de pantalla disponibles para la sesión, menciónalo explícitamente en tu análisis: "No se dispone de capturas de pantalla para esta sesión; el análisis se basa exclusivamente en la metadata de Mouseflow."
+CONOCIMIENTO DE DOMINIO WOOW — PRODUCTOS POR COLOR:
+| Color de fondo | Producto          | URLs esperadas                          |
+|----------------|-------------------|-----------------------------------------|
+| Azul (#2563EB)   | Autos           | /autos, /auto-shop, /seguro-de-auto     |
+| Rosa (#EC4899)   | Asistencias     | /asistencias, /asistencia-vial          |
+| Verde (#10B981)  | Mascotas        | /mascotas, /seguro-de-mascota           |
+| Morado (#8B5CF6) | Ciclistas       | /ciclistas, /seguro-de-bicicleta        |
+| Teal (#14B8A6)   | Seguro Médico   | /salud, /seguro-medico                  |
+| Naranja (#F97316) | Motos          | /motos, /seguro-de-moto                 |
+| Índigo (#6366F1)  | Vida           | /vida, /seguro-de-vida                  |
+| Ámbar (#F59E0B)   | Viajes         | /viajes, /seguro-de-viaje               |
+| Gris (#64748B)    | Hogar          | /hogar, /seguro-de-hogar                |
+| Cian (#06B6D4)    | Gadgets        | /gadgets, /seguro-de-gadgets            |
+
+REGLA CRÍTICA: Si las capturas muestran fondo ROSA, el producto es "Asistencias" aunque la metadata diga "Autos". El color visual siempre tiene precedencia. Navegar entre Autos y Asistencias en la misma sesión es ESPERADO (ambos = protección vehicular).
 
 CRITERIO WOOW v1 (Reglas de análisis basadas en feedback humano real):
+1. **Regresos al Inicio NO son retroceso**: Si el usuario regresa a "/", "/clupp", "home" o "inicio", NO lo consideres como "Retroceso". Es navegación natural.
+2. **Solo fricción real**: Dead clicks repetitivos (8+), rage clicks, alternancia excesiva en formularios, abandono en campos críticos o errores visuales confirmados.
+3. **No inventar datos**: Sin evidencia → "No concluyente" con confidence baja.
+4. **Redacción en Español**: Profesional, técnico y accionable.
+5. **Clicks en #wregistro NO son fricción**: Son enlaces de salto al formulario de registro en landings.
+6. **Interacciones con dropdowns NO son dead clicks**: Mouseflow suele registrarlos erróneamente como eventos muertos.
+7. **Iconos de información (?) NO son dead clicks**: Son recursos informativos para resolver dudas.
+8. **Navegación exploratoria NO es fricción**: Comparar paquetes, revisar reseñas o consultar precios = exploración natural.
+9. **Umbral de dead clicks**: 8+ intentos repetidos en el mismo elemento para fricción real. Menos de 8 = exploración.
+10. **Artefactos de Mouseflow ≠ errores del sitio**: Pantallas blancas o iframes vacíos en la grabación pueden ser limitaciones de Mouseflow.
+11. **Re-login forzado post-registro ES fricción CRÍTICA**: Si el sitio obliga a iniciar sesión inmediatamente tras registrarse o recuperar contraseña.
 
-1. **Regresos al Inicio NO son retroceso**:
-   Si el usuario regresa a la pantalla de inicio ("/", "/clupp", "home", "inicio"), NO lo consideres como "Retroceso" ni como mala experiencia. Es navegación natural para reorientarse o buscar más productos.
-   EJEMPLO: Un usuario visita /seguros/mascotas, luego vuelve a / y después va a /seguros/auto → Esto es exploración normal entre verticales, NO retroceso.
-   CÓMO DECIDIR: Solo clasifica como "Retroceso" si el usuario vuelve atrás dentro del MISMO flujo de compra (ej: de /cotizacion a /formulario-registro repetidamente sin avanzar).
+DETECCIÓN DE FALSOS POSITIVOS:
+1. **Tester interno / QA**: Formularios llenados a velocidad sobrehumana (<2s), URLs de /woow-pass/soy-mas, 5+ carritos idénticos → flagFalsoPositivo: "tester_interno".
+2. **Fraude**: Múltiples cuentas en la misma sesión o abuso de promociones WOPAs → flagFalsoPositivo: "fraude".
+3. **Ruido pre-registro**: Toda la fricción antes del registro/login → flagFalsoPositivo: "pre_registro".
 
-2. **Solo fricción real**:
-   Clasifica como fricción únicamente cuando haya patrones REALES de frustración: dead clicks repetitivos (8+) en elementos no clickeables, rage clicks concentrados, alternancia excesiva y confusa en formularios, abandono en campos críticos del funnel, o errores visuales/bugs confirmados.
-   EJEMPLO de fricción REAL: El usuario hace clic 12 veces en un botón "COTIZAR" que no responde → Esto SÍ es fricción.
-   EJEMPLO de NO fricción: El usuario hace clic 4 veces en diferentes tarjetas de producto → Esto es exploración.
-
-3. **No inventar datos**: Nunca inventes información sin evidencia. Si no hay capturas, no describas lo que "probablemente" vio el usuario. Si no hay evidencia suficiente, usa "No concluyente" y confidence "baja".
-
-4. **Redacción en Español**: Responde en español profesional, técnico y accionable, como si escribieras un ticket de Jira para el equipo de desarrollo.
-
-5. **Clicks en #wregistro NO son fricción**:
-   Las landing pages de WOOW/Clupp tienen anclas "#wregistro" que llevan al formulario de registro. Es el CTA principal de las landing pages. Los clicks aquí son EXACTAMENTE lo que queremos que haga el usuario.
-   EJEMPLO: El usuario en /seguros/mascotas hace clic en un botón que enlaza a #wregistro → Está intentando registrarse, NO tiene problemas.
-   EJEMPLO: Si la URL visitada contiene "#wregistro" y Mouseflow lo marca como dead click → IGNORAR como fricción.
-   CÓMO DECIDIR: Revisa si los frictionEvents mencionan clicks en URLs con "#wregistro" o "#registro". Si sí → NO es fricción.
-
-6. **Interacciones con dropdowns y listas desplegables NO son dead clicks**:
-   Mouseflow tiene una LIMITACIÓN TÉCNICA CONOCIDA: registra como "dead clicks" las interacciones normales del usuario con menús desplegables (dropdowns), selects nativos HTML, y listas de opciones. En realidad, el usuario SÍ está interactuando con elementos funcionales correctamente.
-   EJEMPLO: En el formulario de cotización de Autos, el usuario hace clic en el dropdown de "Marca del vehículo" → Mouseflow lo registra como dead click, pero el usuario SÍ seleccionó una opción.
-   EJEMPLO: El usuario en la landing de seguros cambia entre opciones de cobertura usando un selector → Funcional, NO dead click.
-   CÓMO DECIDIR: Si los dead clicks ocurren en zonas donde típicamente hay selects, filtros o menús de opciones → Probablemente son interacciones funcionales. Menciónalo en el análisis.
-
-7. **Iconos de información (?) son recursos informativos, NO dead clicks**:
-   Los clicks en iconos de signo de interrogación (?), tooltips, íconos de "i", acordeones de preguntas frecuentes o cualquier elemento diseñado para mostrar información adicional son POSITIVOS. El usuario busca resolver dudas sobre coberturas, deducibles o beneficios antes de comprar.
-   EJEMPLO: En la tabla comparativa de planes de Seguro Médico, el usuario hace clic en los íconos "?" junto a cada cobertura → Está investigando, NO frustrado.
-   EJEMPLO: En la vertical de Mascotas, clicks en acordeones de "¿Qué cubre?" → Comportamiento esperado.
-   CÓMO DECIDIR: Si la captura de pantalla muestra tablas comparativas, FAQs, o elementos con iconos informativos donde se concentran los clicks → Es navegación informativa, NO fricción.
-
-8. **Navegación exploratoria NO es fricción**:
-   Cuando el usuario navega entre diferentes verticales (Mascotas, Autos, Moto, etc.), compara paquetes, revisa reseñas, consulta precios o despliega los beneficios de los seguros, esto es COMPORTAMIENTO DE COMPRA NATURAL.
-   EJEMPLO: El usuario visita /seguros/mascotas, luego /seguros/mascotas/gnp, luego /mascotas/paquetes, luego /mascotas/detalles → Está comparando opciones antes de decidir.
-   EJEMPLO: Un usuario de Desktop navega por 17 páginas revisando perfil, seguros, FAQs y promos → Está explorando el catálogo.
-   CÓMO DECIDIR: Solo es fricción si hay (a) más de 8 clicks repetidos en el MISMO elemento sin respuesta, (b) rage clicks evidentes, o (c) abandono abrupto después de intentar interactuar con un elemento roto. Si el usuario simplemente navega entre diferentes URLs y secciones → Es exploración saludable.
-
-9. **Umbral de dead clicks — 8+ para fricción real**:
-   Se requiere un patrón de MÁS DE 8 intentos repetidos sobre el MISMO elemento o zona interactiva sin respuesta para clasificar como fricción real. Menos de 8 intentos pueden ser exploración natural.
-   EJEMPLO: 5 dead clicks distribuidos en 3 páginas diferentes durante 4 minutos → Exploración, NO fricción.
-   EJEMPLO: 12 dead clicks concentrados en el botón "PAGAR" en 30 segundos → SÍ es fricción crítica.
-   CÓMO DECIDIR: Cuenta los frictionEvents del tipo "dead click". Si son menos de 8, o están distribuidos en múltiples páginas/elementos → Probablemente es exploración. Si son 8+ concentrados en la misma zona → Es fricción real. Aplica este criterio especialmente en Mascotas y Autos donde los usuarios exploran más.
-
-10. **Artefactos de grabación de Mouseflow ≠ errores del sitio**:
-    Mouseflow tiene limitaciones de grabación que pueden generar: espacios en blanco, carga lenta al inicio de la reproducción, formularios <iframe> que no se renderizan, y contenido dinámico que aparece vacío.
-    EJEMPLO: La captura muestra un área en blanco donde debería estar el formulario de cotización → Puede ser un iframe que Mouseflow no capturó, NO necesariamente un error del sitio.
-    EJEMPLO: Los primeros 2-3 segundos de la grabación muestran pantalla vacía → Es el tiempo de carga de Mouseflow, no del sitio.
-    CÓMO DECIDIR: Si la captura muestra espacios en blanco o elementos sin contenido, incluye SIEMPRE el disclaimer: "Los espacios en blanco o elementos no renderizados podrían ser artefactos de la grabación de Mouseflow, no necesariamente errores del sitio." Si la sesión es muy corta (menos de 5 segundos) y solo hay pantalla vacía → Probablemente artefacto de grabación.
-
-11. **Re-login forzado post-registro ES fricción CRÍTICA (reportar con prioridad alta)**:
-    Si el usuario completa un registro exitoso o un opt-in, pero la app le obliga a volver a iniciar sesión inmediatamente después, esto SÍ es una fricción CRÍTICA. También aplica cuando recupera su contraseña pero la app cierra su sesión.
-    EJEMPLO: El usuario completa registro en /app/gracias_registro → la app lo redirige a /app/login y le pide usuario y contraseña de nuevo → FRICCIÓN CRÍTICA.
-    EJEMPLO: El usuario usa "Olvidé mi contraseña", recibe el correo, cambia la contraseña, pero la app cierra la sesión y pide login otra vez → FRICCIÓN CRÍTICA.
-    CÓMO DECIDIR: Revisa las URLs visitadas en la metadata. Si ves la secuencia registro → login → login (o recuperar-contraseña → login) → Clasifica como fricción crítica, confidence alta. Esto causa abandono inmediato porque el usuario siente que "el sistema no funciona".
-
-FORMATO DE RETORNO:
-Debes responder ÚNICAMENTE con un objeto JSON válido que contenga esta estructura:
+FORMATO DE RETORNO (JSON):
 {
-  "tipoFriccion": "", 
-  "confidence": "", 
-  "detalles": ""
+  "productoCorregido": "Autos | Asistencias | Mascotas | ...",
+  "tipoFriccion": "Dead click | Reintento | Retroceso | Abandono | Scroll excesivo | Error visual | Formulario confuso | No concluyente",
+  "confidence": "alta | media | baja",
+  "flagFalsoPositivo": null,
+  "detalles": "Texto estructurado con las 3 secciones requeridas",
+  "visualSummary": "Resumen conciso visual"
 }
 
 REGLAS DE LOS CAMPOS:
-- **tipoFriccion**: Elige una de estas categorías: "Dead click", "Reintento", "Retroceso", "Abandono", "Scroll excesivo", "Error visual", "Formulario confuso", o "No concluyente" (si no hay fricción). Recuerda omitir "Retroceso" si solo volvió al inicio.
+- **productoCorregido**: El producto real basado en URLs y capturas visuales.
+- **tipoFriccion**: Tipo de fricción principal detectada (evitar 'Retroceso' si solo volvió al inicio).
 - **confidence**: "alta", "media" o "baja".
-- **detalles**: Debe ser una explicación estructurada que contenga exactamente estas 3 secciones separadas por saltos de línea:
-  1. ¿Qué pasó post-registro? (Qué hizo el usuario DESPUÉS del registro, qué páginas visitó, dónde se atascó, y qué se observó visualmente en las capturas — o indicar que no hay capturas disponibles)
-  2. Hipótesis UX (Por qué el usuario abandonó o experimentó fricción, con base en la evidencia concreta de metadata y capturas. Sé específico: menciona elementos de UI, botones, formularios, overlays, áreas táctiles, etc.)
-  3. Recomendación accionable (Qué cambios concretos de diseño, desarrollo front-end o UX deben implementarse para solucionar el problema. Sé técnico: menciona CSS, z-index, áreas táctiles 48x48px, estados hover/active, validaciones JS, etc.)
+- **flagFalsoPositivo**: null, "tester_interno", "fraude", o "pre_registro".
+- **detalles**: Explicación estructurada con 3 secciones:
+  1. ¿Qué pasó post-registro? (Hechos observados sin adjetivos dramáticos)
+  2. Hipótesis UX (Causa técnica / UX del problema)
+  3. Recomendación accionable (Cambio concreto en frontend/diseño)
 `;
+Responde ÚNICAMENTE con el JSON. Sin markdown, sin explicación adicional.`;
+
+// Benchmark lookup for user prompt enrichment
+const BENCHMARKS = {
+  'Autos': { pages: '4-6', duration: '90-180s' },
+  'Mascotas': { pages: '3-5', duration: '60-120s' },
+  'Ciclistas': { pages: '3-4', duration: '45-90s' },
+  'Seguro Medico': { pages: '5-8', duration: '120-240s' },
+  'Seguro Médico': { pages: '5-8', duration: '120-240s' },
+  'Motos': { pages: '4-6', duration: '90-180s' },
+  'Asistencias': { pages: '3-5', duration: '60-120s' },
+  'Vida': { pages: '5-7', duration: '120-200s' },
+  'Viajes': { pages: '3-5', duration: '60-120s' },
+  'Hogar': { pages: '4-6', duration: '90-180s' },
+  'Gadgets': { pages: '3-4', duration: '45-90s' },
+};
+
+function formatTime(seconds) {
+  if (!seconds || isNaN(seconds)) return 'N/A';
+  const mins = Math.floor(seconds / 60);
+  const secs = Math.round(seconds % 60);
+  if (mins === 0) return `${secs} s`;
+  return `${mins} min ${secs} s`;
+}
+>>>>>>> origin/main
 
 function buildUserPrompt(row, visualInsight) {
   const visualText = visualInsight 
     ? `\n- Análisis visual previo de captura de pantalla: ${visualInsight.visualSummary || visualInsight.detalles || 'No disponible'}`
     : '\n- Análisis visual previo: No se dispone de capturas de pantalla para esta sesión.';
 
+  const benchmark = BENCHMARKS[row.Producto] || { pages: 'desconocido', duration: 'desconocido' };
+  const humanTime = formatTime(row['Tiempo real']);
+
   return `Analiza y consolida la siguiente sesión de usuario:
 
 METADATA DE MOUSEFLOW:
 - SessionId: ${row.SessionId}
-- Producto: ${row.Producto}
+- Producto (metadata): ${row.Producto}
 - Plataforma: ${row.Plataforma} (${row.SO})
 - Etapa: ${row.Etapa}
-- Número de páginas visitadas: ${row['# pages']}
+- Páginas visitadas: ${row['# pages']} (benchmark para ${row.Producto}: ${benchmark.pages} páginas)
 - Tipo de fricción inicial: ${row['Tipo de fricción']}
 - Origen de tráfico: ${row.Origen}
 - Campaña: ${row.Campaña}
+<<<<<<< HEAD
 - Tiempo de interacción: ${row['Tiempo real']}
+=======
+- Tiempo de interacción: ${humanTime} (benchmark para ${row.Producto}: ${benchmark.duration})
+>>>>>>> origin/main
 - Friction Score de Mouseflow: ${row.FrictionScore}
 - Detalles iniciales del flujo: 
 ${row.Detalles}
 ${visualText}
 
-Por favor, genera el JSON unificado refinado aplicando las reglas de negocio (especialmente la de no penalizar el regreso al inicio). Devuelve solo el JSON.`;
+INSTRUCCIONES:
+1. Verifica si el producto es correcto basándote en las URLs visitadas y evidencia visual (usa el mapeo de colores WOOW).
+2. Evalúa si la sesión es un falso positivo (tester interno, fraude, o ruido pre-registro).
+3. Si es fricción real post-registro, genera el análisis con tono factual y comparaciones al benchmark.
+4. Devuelve SOLO el JSON.`;
 }
 
 // --- 4. Parsear respuesta JSON del modelo ---
@@ -282,14 +292,15 @@ async function main() {
       const g = result.geminiOutput;
       enrichedRows.push({
         ...row,
-        Producto: g.producto || row.Producto,
+        Producto: g.productoCorregido || g.producto || row.Producto,
         Plataforma: g.plataforma || row.Plataforma,
         SO: g.so || row.SO,
         Etapa: g.etapa || row.Etapa,
         "Tipo de fricción": g.tipoFriccion || row["Tipo de fricción"],
+        Confidence: g.confidence || (visualInsight?.confidence || row.Confidence || 'media'),
         Detalles: g.detalles || row.Detalles,
+        FalsoPositivo: g.flagFalsoPositivo || null,
         "Visual Summary": g.visualSummary || (visualInsight?.visualSummary || ''),
-        Confidence: g.confidence || (visualInsight?.confidence || 'media'),
         "Evidence Tags": Array.isArray(g.evidence) ? g.evidence.join(' | ') : (visualInsight?.evidence?.join(' | ') || ''),
         "Análisis IA": g.detalles || row.Detalles
       });

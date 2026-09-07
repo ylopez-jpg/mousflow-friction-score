@@ -116,6 +116,24 @@ Notas rápidas sobre qué significa cada campo que extraemos de Mouseflow:
 - **Si `screenRes` es pequeño (ej: 360x800) y hay `frictionEvents`**: Posible problema de UX en móvil.
 - **Si `entryUrl` contiene `utm_campaign=...` pero `referrerType` es `Direct`**: Mouseflow perdió el referrer. El usuario probablemente vino de campaña.
 
+## Conocimiento de Dominio WOOW
+
+El skill `mouseflow-ux-analysis` (workspace `.agents/skills/`) contiene:
+- Mapeo de colores de UI a verticales de producto (Rosa = Asistencias, Azul = Autos, etc.)
+- Reglas de detección de falsos positivos (testers internos, fraude, ruido pre-registro)
+- Guía de tono para el análisis (factual, sin adjetivos dramáticos, tiempos en formato humano)
+- Benchmarks de duración y páginas esperadas por producto
+- Priorización de etapas del funnel (post-registro primero)
+
+## Campos Adicionales del Reporte Enriquecido
+
+| Campo | Fuente | Descripción |
+|-------|--------|-------------|
+| `FalsoPositivo` | Gemini (Paso 3) | `null`, `"tester_interno"`, `"fraude"`, o `"pre_registro"` |
+| `productoCorregido` | Gemini (Paso 3) | Producto real basado en evidencia visual (puede diferir del campo `Producto` original) |
+| `VisualSummaryUrl` | Cloudinary | URL de la miniatura/collage de evidencia visual |
+| `Comentario Humano` | Manual | Campo para notas del analista humano |
+
 ## Scripts npm
 
 ```bash
